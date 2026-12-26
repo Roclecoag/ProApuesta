@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="es-MX"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ProApuesta</title>
 <meta name="robots" content="noindex"><meta name="apple-mobile-web-app-title" content="ProApuesta"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#1d34d8">
 <link rel="apple-touch-icon" href="icono.png"><link rel="icon" href="icono.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1030);--ink:light-dark(#10143a,#eef0ff);--soft:light-dark(#555b80,#aab0d8);--line:light-dark(#d5d9f2,#2c3368);--tint:light-dark(#eef0ff,#171d4a);--blue:#1d34d8;--red:light-dark(#d92b14,#ff6a52);--mark:#e0301a}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1030);--ink:light-dark(#10143a,#eef0ff);--soft:light-dark(#555b80,#aab0d8);--line:light-dark(#d5d9f2,#2c3368);--tint:light-dark(#eef0ff,#171d4a);--blue:#1d34d8;--red:light-dark(#d92b14,#ff6a52);--mark:#e0301a;--ok:#14803c;--okt:light-dark(#14803c,#4fd07f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
@@ -29,7 +29,7 @@ summary{cursor:pointer}header details{margin-top:16px}header .adj{display:grid;g
 .n{font-weight:700;color:var(--soft)}.t{font-weight:700;line-height:1.25}.s{color:var(--soft);font-size:14px}
 .pk{display:flex;gap:6px}.pk button{width:48px;min-height:52px;padding:2px 0;border:1.5px solid var(--line);background:var(--bg);font-weight:700;line-height:1.1}
 .pk small{display:block;font-size:13px;font-weight:400}.pk [aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:#fff}
-.pk .ok{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}.pk button:disabled{cursor:default}
+.pk .ok{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}.pk .ok[aria-pressed=true]{background:var(--ok);border-color:var(--ok)}.pk button:disabled{cursor:default}.bien{color:var(--okt);font-weight:600}
 .m details{margin:4px 0 0 38px;font-size:15px}.m summary{color:var(--soft);min-height:32px;padding-top:4px}
 .m li{margin:3px 0}.m ul{padding-left:18px;margin:6px 0}
 .lk{border:0;background:none;text-decoration:underline;padding:0;color:var(--red);font-weight:600}
@@ -37,28 +37,33 @@ summary{cursor:pointer}header details{margin-top:16px}header .adj{display:grid;g
 .sec{background:none;border:1.5px solid var(--line);padding:0 18px;font-weight:600}
 .act{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
 .warn{color:var(--red);font-weight:600}.tint{background:var(--tint)}
-.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:8px 0}.bar i{display:block;height:18px;background:var(--mark)}.bar .x{position:relative}.bar .x u{position:absolute;top:-4px;height:26px;width:3px;margin-left:-1px;background:currentColor}#acier h3{margin:24px 0 4px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:8px 0}.bar i{display:block;height:18px;background:var(--ok)}.bar .x{position:relative}.bar .x u{position:absolute;top:-4px;height:26px;width:3px;margin-left:-1px;background:currentColor}#acier h3{margin:24px 0 4px}
 .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;border-bottom:1px solid var(--line);padding:10px 0}
 .tint .kpi{margin-bottom:20px}
-.viv{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0 0 38px}.viv a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);color:inherit;font-weight:600;text-decoration:none}.viv input{width:52px;text-align:center;font-size:20px;font-weight:700;background:var(--bg);border:1.5px solid var(--line)}.gol{font-size:20px;font-weight:700}.mk{font-size:28px;line-height:1.1}.tm{display:inline-flex;align-items:center;gap:8px}.tm b{font-size:20px}.pill{background:var(--mark);color:#fff;font-weight:600;font-size:14px;border-radius:99px;padding:2px 10px}.viv .si{font-weight:700}
+.viv{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0 0 38px}.viv a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);color:inherit;font-weight:600;text-decoration:none}.viv input{width:52px;text-align:center;font-size:20px;font-weight:700;background:var(--bg);border:1.5px solid var(--line)}.gol{font-size:20px;font-weight:700}.mk{font-size:28px;line-height:1.1}.tm{display:inline-flex;align-items:center;gap:8px}.tm b{font-size:20px}.pill{background:var(--mark);color:#fff;font-weight:600;font-size:14px;border-radius:99px;padding:2px 10px}.viv .si{font-weight:700;color:var(--okt)}
 .cam{background:var(--tint);border-radius:8px;padding:12px 16px;margin-top:16px}.cam li{margin:10px 0}.cam ul{padding-left:18px;margin:4px 0}.new{color:var(--red);font-weight:600}
 @media(max-width:560px){.row{grid-template-columns:24px minmax(0,1fr)}.pk{grid-column:2}.pk button{flex:1}.m details,.viv{margin-left:34px}}
-</style></head><body>
+nav{position:fixed;inset:auto 0 0;z-index:5;display:flex;justify-content:center;background:var(--bg);border-top:1px solid var(--line);padding:0 8px env(safe-area-inset-bottom)}
+nav button{flex:1;max-width:200px;min-height:56px;border:0;border-radius:0;border-top:3px solid transparent;background:none;color:var(--soft);font-weight:600}nav button[aria-current]{color:var(--ink);border-top-color:var(--mark);font-weight:700}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+body:not([data-tab=q]) :is(.soloq,#concurso),body:not([data-tab=h]) #sh,body:not([data-tab=a]) #sa{display:none!important}
+</style></head><body data-tab="q">
 <header class="band">
- <div class="top"><div><h1>ProApuesta</h1><p id="cierre">Cargando el concurso…</p></div><select id="concurso" aria-label="Concurso" hidden></select></div>
- <div class="ctl"><label for="pres">Mi presupuesto (pesos)<input id="pres" type="number" min="15" step="5" inputmode="numeric"></label>
+ <div class="top"><div><h1>ProApuesta</h1><p id="cierre" class="soloq">Cargando el concurso…</p></div><select id="concurso" aria-label="Concurso" hidden></select></div>
+ <div class="ctl soloq"><label for="pres">Mi presupuesto (pesos)<input id="pres" type="number" min="15" step="5" inputmode="numeric"></label>
  <label class="chk" for="rev"><input id="rev" type="checkbox">Jugar también la Revancha</label></div>
- <div class="kpi" id="kpi" aria-live="polite"></div>
- <details><summary>Precios y límites</summary><div class="adj" id="adj"></div>
+ <div class="kpi soloq" id="kpi" aria-live="polite"></div>
+ <details class="soloq"><summary>Precios y límites</summary><div class="adj" id="adj"></div>
  <p><span id="regla"></span> Los límites de dobles y triples varían según la fuente: confírmalos en tu punto de venta.</p></details>
 </header>
-<main class="band"><div id="msg"></div><div id="lista"></div><div class="act" id="act"></div></main>
-<section class="band tint"><h2>Mi historial</h2><div id="hist"></div>
+<main class="band soloq"><div id="msg"></div><div id="lista"></div><div class="act" id="act"></div></main>
+<section class="band" id="sh"><h2>Mi historial</h2><div id="hist"></div>
 <details style="margin-top:16px"><summary>Copia de seguridad</summary><p>Tus quinielas y premios se guardan solo en este dispositivo. Copia el código y guárdalo en tus notas por si cambias de celular.</p>
 <div class="act"><button class="sec" id="respaldo">Copiar mi código</button></div>
 <label for="codigo" style="display:block;margin-top:16px">Pegar un código guardado</label><textarea id="codigo" rows="3" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:100%;font:16px/1.4 monospace;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:10px"></textarea>
 <div class="act" style="margin-top:8px"><button class="sec" id="restaurar">Recuperar mis datos</button></div><p id="rmsg" role="status"></p></details></section>
-<section class="band"><h2>Aciertos del análisis</h2><div id="acier"></div></section>
+<section class="band" id="sa"><h2>Aciertos del análisis</h2><div id="acier"></div></section>
+<nav aria-label="Secciones"><button data-tab="q" aria-current="page">Quiniela</button><button data-tab="h">Historial</button><button data-tab="a">Aciertos</button></nav>
 <footer class="band s">Es un análisis, no una garantía. Solo cuentan los 90 minutos más el tiempo agregado. La app arma la quiniela; la compra la haces tú.</footer>
 <script>{
 const $=i=>document.getElementById(i),K=['L','E','V'],NOM={L:'local',E:'empate',V:'visitante'};
@@ -144,7 +149,7 @@ function pinta(){
     if(fin&&pv.length)html+=`<p>Con los marcadores hasta ahora, vas acertando ${pv.filter(m=>a.pk[m.id].includes(va(cur,m))).length} de ${pv.length} partidos sin confirmar.</p>`;
     for(const m of v){const pk=a.pk[m.id],r=res(cur,m),mano=!jug&&b.fix?.[m.id];
       const tipo=['','Fijo','Doble','Triple'][pk.length];
-      html+=`<div class="m"><div class="row"><span class="n">${m.n}</span><div><div class="t">${esc(m.local)} – ${esc(m.visitante)}</div>${m.pick?`<div class="s">Pick del análisis: <strong class="new">${m.pick}</strong></div>`:''}<div class="s">En tu quiniela: ${tipo.toLowerCase()}${mano?' puesto por ti':''} · ${esc(m.liga)}${m.fecha?' · '+esc(m.fecha):''}</div>${m.marcador?`<div class="gol">Final ${esc(m.marcador)}${fin&&r?` <span class="${pk.includes(r)?'':'new'}">${pk.includes(r)?'Acertaste':'Fallaste'}</span>`:''}</div>`:''}</div>
+      html+=`<div class="m"><div class="row"><span class="n">${m.n}</span><div><div class="t">${esc(m.local)} – ${esc(m.visitante)}</div>${m.pick?`<div class="s">Pick del análisis: <strong class="new">${m.pick}</strong></div>`:''}<div class="s">En tu quiniela: ${tipo.toLowerCase()}${mano?' puesto por ti':''} · ${esc(m.liga)}${m.fecha?' · '+esc(m.fecha):''}</div>${m.marcador?`<div class="gol">Final ${esc(m.marcador)}${fin&&r?` <span class="${pk.includes(r)?'bien':'new'}">${pk.includes(r)?'Acertaste':'Fallaste'}</span>`:''}</div>`:''}</div>
       <div class="pk">${K.map(k=>`<button id="${m.id}${k}" data-m="${m.id}" data-k="${k}" ${jug?'disabled':''} class="${r==k?'ok':''}" aria-pressed="${pk.includes(k)}" aria-label="${NOM[k]}, ${Math.round(m.p[k]*100)} por ciento${r==k?', resultado final':''}">${k}<small>${Math.round(m.p[k]*100)}%</small></button>`).join('')}</div></div>
       ${fin&&!r?`<div class="viv"><a href="https://www.google.com/search?q=${encodeURIComponent(m.local+' vs '+m.visitante+' marcador')}" target="_blank" rel="noopener">Ver marcador en vivo</a>${Array.isArray(m.vivo?.g)?`<strong class="mk">${+m.vivo.g[0]} – ${+m.vivo.g[1]}</strong><span class="tm"><span class="pill">En vivo</span> <b data-min="${m.id}">${esc(minuto(m.vivo))}</b></span>`:Date.parse(m.espn?.hora)>Date.now()?`<span class="s">Empieza ${esc(fecha(m.espn.hora,{weekday:'long',hour:'numeric',minute:'2-digit'}))}</span>`:m.espn?.id&&!falla?`<span class="s">Buscando el marcador…</span>`:`<span><input id="g0${m.id}" data-g="0" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.local)}" value="${esc(b.mar?.[m.id]?.[0]??'')}"> – <input id="g1${m.id}" data-g="1" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.visitante)}" value="${esc(b.mar?.[m.id]?.[1]??'')}"></span>${m.espn?.id?'<span class="new">El marcador no llegó. Mira el aviso de arriba.</span>':''}`}${va(cur,m)?`<span class="${pk.includes(va(cur,m))?'si':'new'}">${pk.includes(va(cur,m))?'Vas acertando':'Vas fallando'}</span>`:''}</div>`:''}
       <details data-d="${m.id}" ${abiertos.has(m.id)?'open':''}><summary id="s${m.id}">Por qué${m.datos=='baja'?' · pocos datos':''}${camb(m).length?' · <span class="new">con cambios</span>':''}</summary><p>${m.pick?`<strong>Pick ${m.pick}.</strong> `:''}${esc(m.razon||'Análisis pendiente.')}</p>${(Array.isArray(m.analisis)?m.analisis:[]).map(x=>`<p>${esc(x)}</p>`).join('')}${(Array.isArray(m.notas)?m.notas:[]).length?'<p><strong>Datos</strong></p>':''}${(Array.isArray(m.notas)?m.notas:[]).length?`<ul>${m.notas.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${camb(m).length?`<p><strong>Cambios</strong></p><ul>${camb(m).map(x=>`<li>${linea(x)}</li>`).join('')}</ul>`:''}${m.fuente?`<p class="s">Probabilidades: ${esc(m.fuente)}</p>`:''}
@@ -193,6 +198,7 @@ function historial(){
   $('hist').innerHTML=`<div class="kpi"><div><b>${mx(gas)}</b>gastado</div><div><b>${mx(gan)}</b>ganado</div><div><b>${gan<gas?'−':'+'}${mx(Math.abs(gan-gas))}</b>balance</div></div>${Object.keys(tp).length?`<p><strong>Aciertos por tipo de pick</strong></p>${bar(tp)}<p><strong>Aciertos por liga</strong></p>${bar(lg)}`:''}${fil.join('')}`}
 
 document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;edit=0;
+  if(t.dataset.tab){document.body.dataset.tab=t.dataset.tab;for(const x of document.querySelectorAll('nav button'))x.toggleAttribute('aria-current',x==t);scrollTo(0,0);return}
   if(t.dataset.k){const {m,k}=t.dataset,act=armar(partidos(con[cur]),B(cur).fix||{},ce()).pk[m];const s=K.filter(x=>(x==k)!=act.includes(x)).join('');cambiaB(b=>{b.fix??={};if(s)b.fix[m]=s;else delete b.fix[m]})}
   else if(t.dataset.auto)cambiaB(b=>{delete b.fix[t.dataset.auto]});
   else if(t.id=='limpia')cambiaB(b=>{b.fix={}});
