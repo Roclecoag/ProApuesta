@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProApuesta</title>
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-title" content="ProApuesta"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#1d34d8">
+<link rel="apple-touch-icon" href="icono.png"><link rel="icon" href="icono.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1030);--ink:light-dark(#10143a,#eef0ff);--soft:light-dark(#555b80,#aab0d8);--line:light-dark(#d5d9f2,#2c3368);--tint:light-dark(#eef0ff,#171d4a);--blue:#1d34d8;--red:light-dark(#d92b14,#ff6a52);--mark:#e0301a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,7vw,50px)}h2{font-size:30px}p{margin:6px 0}
+.band{padding:24px max(16px,calc(50vw - 480px))}
+header{background:var(--blue);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:start;gap:16px}
+button,select,input{font:inherit;color:inherit;min-height:44px;border-radius:8px}
+button{cursor:pointer}:focus-visible{outline:3px solid #ff9a3d;outline-offset:2px}
+header select,header input{background:#fff;color:#10143a;border:0;padding:0 10px;font-size:16px}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:20px}
+.ctl label{display:block;font-weight:600}.ctl input[type=number]{width:100%;font-size:26px;font-weight:700;height:56px}
+.chk{display:flex!important;align-items:center;gap:10px;align-self:end;min-height:56px}.chk input{width:24px;min-height:24px;height:24px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.kpi b{display:block;font:800 clamp(26px,6vw,40px)/1.05 "Sofia Sans Condensed",sans-serif}
+summary{cursor:pointer}header details{margin-top:16px}header .adj{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:10px}.adj input{width:100%}
+.m{border-bottom:1px solid var(--line);padding:12px 0}
+.row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center}
+.n{font-weight:700;color:var(--soft)}.t{font-weight:700;line-height:1.25}.s{color:var(--soft);font-size:14px}
+.pk{display:flex;gap:6px}.pk button{width:48px;min-height:52px;padding:2px 0;border:1.5px solid var(--line);background:var(--bg);font-weight:700;line-height:1.1}
+.pk small{display:block;font-size:13px;font-weight:400}.pk [aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:#fff}
+.pk .ok{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}.pk button:disabled{cursor:default}
+.m details{margin:4px 0 0 38px;font-size:15px}.m summary{color:var(--soft);min-height:32px;padding-top:4px}
+.m li{margin:3px 0}.m ul{padding-left:18px;margin:6px 0}
+.lk{border:0;background:none;text-decoration:underline;padding:0;color:var(--red);font-weight:600}
+.go{background:var(--mark);color:#fff;border:0;padding:0 22px;font-weight:700;min-height:52px}
+.sec{background:none;border:1.5px solid var(--line);padding:0 18px;font-weight:600}
+.act{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.warn{color:var(--red);font-weight:600}.tint{background:var(--tint)}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:8px 0}.bar i{display:block;height:18px;background:var(--mark)}
+.h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;border-bottom:1px solid var(--line);padding:10px 0}
+.tint .kpi{margin-bottom:20px}
+.viv{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0 0 38px}.viv a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);color:inherit;font-weight:600;text-decoration:none}.viv input{width:52px;text-align:center;font-size:20px;font-weight:700;background:var(--bg);border:1.5px solid var(--line)}.gol{font-size:20px;font-weight:700}.viv .si{font-weight:700}
+.cam{background:var(--tint);border-radius:8px;padding:12px 16px;margin-top:16px}.cam li{margin:10px 0}.cam ul{padding-left:18px;margin:4px 0}.new{color:var(--red);font-weight:600}
+@media(max-width:560px){.row{grid-template-columns:24px minmax(0,1fr)}.pk{grid-column:2}.pk button{flex:1}.m details,.viv{margin-left:34px}}
+</style></head><body>
+<header class="band">
+ <div class="top"><div><h1>ProApuesta</h1><p id="cierre">Cargando el concurso…</p></div><select id="concurso" aria-label="Concurso" hidden></select></div>
+ <div class="ctl"><label for="pres">Mi presupuesto (pesos)<input id="pres" type="number" min="15" step="5" inputmode="numeric"></label>
+ <label class="chk" for="rev"><input id="rev" type="checkbox">Jugar también la Revancha</label></div>
+ <div class="kpi" id="kpi" aria-live="polite"></div>
+ <details><summary>Precios y límites</summary><div class="adj" id="adj"></div>
+ <p>Progol $15 y Revancha $5 por quiniela. Los límites de dobles y triples varían según la fuente: confírmalos en tu punto de venta.</p></details>
+</header>
+<main class="band"><div id="msg"></div><div id="lista"></div><div class="act" id="act"></div></main>
+<section class="band tint"><h2>Mi historial</h2><div id="hist"></div>
+<details style="margin-top:16px"><summary>Copia de seguridad</summary><p>Tus quinielas y premios se guardan solo en este dispositivo. Copia el código y guárdalo en tus notas por si cambias de celular.</p>
+<div class="act"><button class="sec" id="respaldo">Copiar mi código</button></div>
+<label for="codigo" style="display:block;margin-top:16px">Pegar un código guardado</label><textarea id="codigo" rows="3" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:100%;font:16px/1.4 monospace;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:10px"></textarea>
+<div class="act" style="margin-top:8px"><button class="sec" id="restaurar">Recuperar mis datos</button></div><p id="rmsg" role="status"></p></details></section>
+<footer class="band s">Es un análisis, no una garantía. Solo cuentan los 90 minutos más el tiempo agregado. La app arma la quiniela; la compra la haces tú.</footer>
+<script>{
+const $=i=>document.getElementById(i),K=['L','E','V'],NOM={L:'local',E:'empate',V:'visitante'};
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mx=n=>'$'+Math.round(n).toLocaleString('es-MX');
+const DEF={presupuesto:120,revancha:true,precio:15,precioRev:5,maxD:8,maxT:5,maxDR:3,maxTR:2};
+let con={},bol={},cfg={...DEF},cur=null,ready={c:0,b:0,g:0},abiertos=new Set(),error='';
+const ADJ=[['precio','Precio Progol',1],['precioRev','Precio Revancha',1],['maxD','Máx. dobles',0],['maxT','Máx. triples',0],['maxDR','Dobles Revancha',0],['maxTR','Triples Revancha',0]];
+$('adj').innerHTML=ADJ.map(([k,t])=>`<label for="c_${k}">${t}<input id="c_${k}" type="number" min="0" inputmode="numeric"></label>`).join('');
+
+// Mejor combinación por número de dobles y triples: maximiza la probabilidad de acertar todos.
+function tabla(ms,fix,D,T){
+  let dp=new Map([['0,0',{p:1,s:[],c:1}]]);
+  for(const m of ms){const ord=[...K].sort((a,b)=>m.p[b]-m.p[a]),f=fix[m.id];
+    const ops=(f?[f]:[ord[0],m.pick?.length==2&&m.pick.includes(ord[0])?m.pick:ord[0]+ord[1],'LEV']).map(s=>({s:K.filter(k=>s.includes(k)).join(''),p:[...s].reduce((a,k)=>a+m.p[k],0)}));
+    const nx=new Map();
+    for(const [key,v] of dp){const [d,t]=key.split(',').map(Number);
+      for(const o of ops){const n=o.s.length,d2=d+(n==2),t2=t+(n==3);
+        if(!f&&((n==2&&d2>D)||(n==3&&t2>T)))continue;
+        const k2=d2+','+t2,p=v.p*o.p,w=nx.get(k2);if(!w||p>w.p)nx.set(k2,{p,s:[...v.s,o.s],c:v.c*n});}}
+    dp=nx}
+  return [...dp.values()]}
+function armar(ms,fix,g){
+  const A=ms.filter(m=>m.g=='P'),B=g.revancha?ms.filter(m=>m.g=='R'):[];
+  const a=tabla(A,fix,g.maxD,g.maxT),b=B.length?tabla(B,fix,g.maxDR,g.maxTR):[{p:1,s:[],c:0}];
+  let best=null,min=null;
+  for(const x of a)for(const y of b){const c=x.c*g.precio+y.c*g.precioRev,r={x,y,c,p:x.p*y.p};
+    if(!min||c<min.c||(c==min.c&&r.p>min.p))min=r;
+    if(c<=g.presupuesto&&(!best||r.p>best.p||(r.p==best.p&&c<best.c)))best=r}
+  const r=best||min,pk={};A.forEach((m,i)=>pk[m.id]=r.x.s[i]);B.forEach((m,i)=>pk[m.id]=r.y.s[i]);
+  return {pk,costo:r.c,combos:r.x.c,combosR:r.y.c,p:r.x.p,pr:B.length?r.y.p:null,pasa:!best}}
+self.__armar=armar;
+
+const LV={};
+function partidos(c){const f=(a,g)=>(Array.isArray(a)?a:[]).map((m,i)=>{let p={};K.forEach(k=>p[k]=Math.max(0,+m.p?.[k]||0));const s=p.L+p.E+p.V;K.forEach(k=>p[k]=s?p[k]/s:1/3);m={...m,...LV[m.espn?.id]};return {...m,p,g,n:i+1,id:g+(i+1),pick:['L','E','V','LE','EV','LV'].includes(m.pick)?m.pick:null}});return [...f(c?.progol,'P'),...f(c?.revancha,'R')]}
+const B=n=>bol[n]||{},res=(n,m)=>B(n).res?.[m.id]||(K.includes(m.resultado)?m.resultado:null);
+const mar=(n,m)=>{if(Array.isArray(m.vivo?.g))return m.vivo.g.map(Number);const x=B(n).mar?.[m.id];return Array.isArray(x)&&x[0]!==''&&x[1]!==''&&x[0]!=null&&x[1]!=null?x.map(Number):null};
+const va=(n,m)=>{const x=mar(n,m);return x?(x[0]>x[1]?'L':x[0]<x[1]?'V':'E'):null};
+const LS='proapuesta:';
+const leeLS=(k,d)=>{try{return JSON.parse(localStorage.getItem(LS+k))??d}catch{return d}};
+function guardar(k,v){try{localStorage.setItem(LS+k,JSON.stringify(v))}catch{error='No se pudo guardar en este dispositivo. Revisa que Safari no esté en modo privado.'}}
+function cambiaB(fn){if(!ready.b)return;const x=JSON.parse(JSON.stringify(B(cur)));fn(x);bol[cur]=x;guardar('boletos',bol);pinta()}
+const pct=p=>K.map(k=>`${k} ${Math.round(+p?.[k]||0)}%`).join(', ');
+const camb=m=>(Array.isArray(m.cambios)?m.cambios:[]).filter(x=>x&&x.texto).sort((a,b)=>Date.parse(b.fecha)-Date.parse(a.fecha));
+const linea=x=>`${esc(fecha(x.fecha,{weekday:'long',day:'numeric',month:'short'}))}: ${esc(x.texto)}${x.antes&&x.ahora?`<br><span class="s">Antes ${pct(x.antes)}. Ahora ${pct(x.ahora)}.</span>`:''}`;
+const cerrado=c=>c?.cierre&&Date.now()>Date.parse(c.cierre);
+const fecha=(s,o)=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleString('es-MX',{timeZone:'America/Mexico_City',...o})};
+
+let edit=0;
+function pinta(){
+  if(edit)return;
+  const foco=document.activeElement?.id;
+  for(const [k] of ADJ)if(foco!='c_'+k)$('c_'+k).value=cfg[k];
+  if(foco!='pres')$('pres').value=cfg.presupuesto;$('rev').checked=!!cfg.revancha;
+  const ns=Object.keys(con).sort((a,b)=>b-a);if(!cur||!con[cur])cur=ns[0]||null;
+  const sel=$('concurso');sel.hidden=!ns.length;sel.innerHTML=ns.map(n=>`<option ${n==cur?'selected':''} value="${esc(n)}">Concurso ${esc(n)}</option>`).join('');
+  $('msg').innerHTML=error?`<p class="warn">${esc(error)}</p>`:'';
+  const c=con[cur];
+  if(!c){$('cierre').textContent=ready.c?'Esperando el próximo concurso':error?'Sin conexión':'Cargando el concurso…';$('kpi').innerHTML='';$('act').innerHTML='';$('lista').innerHTML=ready.c?'<h2>Aún no hay quiniela</h2><p>En cuanto se publique la lista de partidos aparecerá aquí, ya analizada.</p>':'';historial();return}
+  const b=B(cur),jug=b.jugada,ms=partidos(c),fin=cerrado(c);
+  $('cierre').textContent=(fin?'Cerró el ':'Cierra el ')+(fecha(c.cierre,{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})||'(hora por confirmar)');
+  const a=jug||armar(ms,b.fix||{},cfg),vis=ms.filter(m=>jug?a.pk[m.id]:m.g=='P'||cfg.revancha);
+  const uno=p=>p>0?'1 en '+Math.max(1,Math.round(1/p)).toLocaleString('es-MX'):'–';
+  $('kpi').innerHTML=`<div><b>${mx(a.costo)}</b>${jug?'jugados':'costo total'}</div><div><b>${+a.combos}${a.combosR?' + '+ +a.combosR:''}</b>${a.combosR?'quinielas Progol + Revancha':'quinielas'}</div><div><b>${uno(a.p)}</b>estimado de acertar las 14</div>`;
+  if(a.pasa&&!jug)$('msg').innerHTML+=`<p class="warn">Esta quiniela cuesta más que tu presupuesto. Sube el monto o quita dobles que marcaste a mano.</p>`;
+  if(c.resumen)$('msg').innerHTML+=`<p>${esc(c.resumen)}</p>`;
+  if(c.actualizado)$('msg').innerHTML+=`<p class="s">Último análisis: ${esc(fecha(c.actualizado,{day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}))}</p>`;
+  let html='';
+  const cs=vis.flatMap(m=>camb(m).map(x=>({m,x}))).sort((a,b)=>Date.parse(b.x.fecha)-Date.parse(a.x.fecha));
+  html+=`<details class="cam" data-d="cambios" ${abiertos.has('cambios')?'open':''}><summary id="scambios"><strong>Qué cambió esta semana${cs.length?` (${cs.length})`:''}</strong></summary>${cs.length?`<ul>${cs.map(({m,x})=>`<li><strong>${esc(m.local)} – ${esc(m.visitante)}</strong>${!jug&&b.fix?.[m.id]?' <span class="new">Revisa este pick: lo pusiste tú y no cambia solo.</span>':''}<br>${linea(x)}</li>`).join('')}</ul>`:'<p>Sin cambios importantes desde el primer análisis.</p>'}</details>`;
+  for(const g of ['P','R']){const v=vis.filter(m=>m.g==g);if(!v.length)continue;
+    const con_=v.filter(m=>res(cur,m)),ac=con_.filter(m=>a.pk[m.id].includes(res(cur,m))).length;
+    html+=`<h2 style="margin-top:22px">${g=='P'?'Progol':'Revancha'}${con_.length?`: ${ac} aciertos de ${con_.length}`:''}</h2>`;
+    const pv=v.filter(m=>!res(cur,m)&&va(cur,m));
+    if(fin&&pv.length)html+=`<p>Con los marcadores hasta ahora, vas acertando ${pv.filter(m=>a.pk[m.id].includes(va(cur,m))).length} de ${pv.length} partidos sin confirmar.</p>`;
+    for(const m of v){const pk=a.pk[m.id],r=res(cur,m),mano=!jug&&b.fix?.[m.id];
+      const tipo=['','Fijo','Doble','Triple'][pk.length];
+      html+=`<div class="m"><div class="row"><span class="n">${m.n}</span><div><div class="t">${esc(m.local)} – ${esc(m.visitante)}</div>${m.pick?`<div class="s">Pick del análisis: <strong class="new">${m.pick}</strong></div>`:''}<div class="s">En tu quiniela: ${tipo.toLowerCase()}${mano?' puesto por ti':''} · ${esc(m.liga)}${m.fecha?' · '+esc(m.fecha):''}</div>${m.marcador?`<div class="gol">Final ${esc(m.marcador)}${fin&&r?` <span class="${pk.includes(r)?'':'new'}">${pk.includes(r)?'Acertaste':'Fallaste'}</span>`:''}</div>`:''}</div>
+      <div class="pk">${K.map(k=>`<button id="${m.id}${k}" data-m="${m.id}" data-k="${k}" ${jug?'disabled':''} class="${r==k?'ok':''}" aria-pressed="${pk.includes(k)}" aria-label="${NOM[k]}, ${Math.round(m.p[k]*100)} por ciento${r==k?', resultado final':''}">${k}<small>${Math.round(m.p[k]*100)}%</small></button>`).join('')}</div></div>
+      ${fin&&!r?`<div class="viv"><a href="https://www.google.com/search?q=${encodeURIComponent(m.local+' vs '+m.visitante+' marcador')}" target="_blank" rel="noopener">Ver marcador en vivo</a>${Array.isArray(m.vivo?.g)?`<strong class="gol">${+m.vivo.g[0]} – ${+m.vivo.g[1]}</strong><span class="s">${esc(m.vivo.t||'')}${m.vivo.a?' · a las '+esc(fecha(m.vivo.a,{hour:'numeric',minute:'2-digit'})):''}</span>`:Date.parse(m.espn?.hora)>Date.now()?`<span class="s">Empieza ${esc(fecha(m.espn.hora,{weekday:'long',hour:'numeric',minute:'2-digit'}))}</span>`:`<span><input id="g0${m.id}" data-g="0" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.local)}" value="${esc(b.mar?.[m.id]?.[0]??'')}"> – <input id="g1${m.id}" data-g="1" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.visitante)}" value="${esc(b.mar?.[m.id]?.[1]??'')}"></span>`}${va(cur,m)?`<span class="${pk.includes(va(cur,m))?'si':'new'}">${pk.includes(va(cur,m))?'Vas acertando':'Vas fallando'}</span>`:''}</div>`:''}
+      <details data-d="${m.id}" ${abiertos.has(m.id)?'open':''}><summary id="s${m.id}">Por qué${m.datos=='baja'?' · pocos datos':''}${camb(m).length?' · <span class="new">con cambios</span>':''}</summary><p>${m.pick?`<strong>Pick ${m.pick}.</strong> `:''}${esc(m.razon||'Análisis pendiente.')}</p>${(Array.isArray(m.analisis)?m.analisis:[]).map(x=>`<p>${esc(x)}</p>`).join('')}${(Array.isArray(m.notas)?m.notas:[]).length?'<p><strong>Datos</strong></p>':''}${(Array.isArray(m.notas)?m.notas:[]).length?`<ul>${m.notas.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${camb(m).length?`<p><strong>Cambios</strong></p><ul>${camb(m).map(x=>`<li>${linea(x)}</li>`).join('')}</ul>`:''}${m.fuente?`<p class="s">Probabilidades: ${esc(m.fuente)}</p>`:''}
+      ${mano?`<button class="lk" data-auto="${m.id}">Volver al pick automático</button>`:''}${fin?`<p><label for="r${m.id}">Resultado </label><select id="r${m.id}" data-r="${m.id}" style="background:var(--bg);border:1.5px solid var(--line)"><option value="">Automático</option>${K.map(k=>`<option ${b.res?.[m.id]==k?'selected':''}>${k}</option>`).join('')}</select></p>`:''}</details></div>`}}
+  $('lista').innerHTML=html;
+  $('act').innerHTML=jug?`<strong>Quiniela jugada por ${mx(jug.costo)}</strong><label for="premio">Premio ganado <input id="premio" type="number" min="0" inputmode="decimal" value="${esc(b.premio??'')}" style="width:120px;background:var(--bg);border:1.5px solid var(--line);padding:0 10px"></label><button class="sec" id="desjug">No la jugué, volver a editar</button>`
+   :`<button class="go" id="jug">Ya la compré, guardarla</button><button class="sec" id="copia">Copiar quiniela</button>${Object.keys(b.fix||{}).length?'<button class="sec" id="limpia">Quitar mis cambios</button>':''}`;
+  historial();if(foco&&document.activeElement?.id!=foco)$(foco)?.focus({preventScroll:true})}
+
+function historial(){
+  const js=Object.keys(bol).filter(n=>bol[n].jugada&&con[n]).sort((a,b)=>b-a);
+  if(!js.length){$('hist').innerHTML='<p>Cuando guardes una quiniela comprada, aquí verás tus aciertos, lo que gastaste y lo que ganaste.</p>';return}
+  let gas=0,gan=0;const tp={},lg={},fil=[];
+  for(const n of js){const j=bol[n].jugada,s={P:[0,0],R:[0,0]};gas+=+j.costo||0;gan+=+bol[n].premio||0;
+    for(const m of partidos(con[n])){const pk=j.pk[m.id],r=res(n,m);if(!pk||!r)continue;const ok=pk.includes(r);
+      for(const [o,k] of [[tp,['','Fijos','Dobles','Triples'][pk.length]],[lg,m.liga||'Otra']]){(o[k]??=[0,0])[1]++;if(ok)o[k][0]++}
+      s[m.g][1]++;if(ok)s[m.g][0]++}
+    fil.push(`<div class="h"><strong>Concurso ${esc(n)}</strong><span>${s.P[1]?`Progol ${s.P[0]} de ${s.P[1]}`:'Sin resultados aún'}${s.R[1]?` · Revancha ${s.R[0]} de ${s.R[1]}`:''}</span><span>${mx(j.costo)} jugados · ${mx(+bol[n].premio||0)} ganados</span></div>`)}
+  const bar=o=>Object.entries(o).sort((a,b)=>b[1][1]-a[1][1]).map(([k,[a,t]])=>`<div class="bar"><span>${esc(k)}</span><span><i style="width:${a/t*100}%"></i></span><span>${a} de ${t}</span></div>`).join('');
+  $('hist').innerHTML=`<div class="kpi"><div><b>${mx(gas)}</b>gastado</div><div><b>${mx(gan)}</b>ganado</div><div><b>${gan<gas?'−':'+'}${mx(Math.abs(gan-gas))}</b>balance</div></div>${Object.keys(tp).length?`<p><strong>Aciertos por tipo de pick</strong></p>${bar(tp)}<p><strong>Aciertos por liga</strong></p>${bar(lg)}`:''}${fil.join('')}`}
+
+document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;edit=0;
+  if(t.dataset.k){const {m,k}=t.dataset,act=armar(partidos(con[cur]),B(cur).fix||{},cfg).pk[m];const s=K.filter(x=>(x==k)!=act.includes(x)).join('');cambiaB(b=>{b.fix??={};if(s)b.fix[m]=s;else delete b.fix[m]})}
+  else if(t.dataset.auto)cambiaB(b=>{delete b.fix[t.dataset.auto]});
+  else if(t.id=='limpia')cambiaB(b=>{b.fix={}});
+  else if(t.id=='jug')cambiaB(b=>{const {pk,costo,combos,combosR,p}=armar(partidos(con[cur]),b.fix||{},cfg);b.jugada={pk,costo,combos,combosR,p,fecha:new Date().toISOString()}});
+  else if(t.id=='desjug')cambiaB(b=>{delete b.jugada});
+  else if(t.id=='copia'){const a=armar(partidos(con[cur]),B(cur).fix||{},cfg),l=partidos(con[cur]).filter(m=>a.pk[m.id]).map(m=>`${m.g=='R'?'R':''}${m.n}. ${m.local} - ${m.visitante}: ${a.pk[m.id]}`);
+    try{await navigator.clipboard.writeText(`Progol ${cur} (${mx(a.costo)})\n`+l.join('\n'));t.textContent='Copiada'}catch{t.textContent='No se pudo copiar'}}});
+document.addEventListener('toggle',e=>{const d=e.target.dataset?.d;if(d)e.target.open?abiertos.add(d):abiertos.delete(d)},true);
+document.addEventListener('focusin',e=>{if(e.target.dataset?.g)edit=1});
+document.addEventListener('focusout',e=>{if(e.target.dataset?.g)setTimeout(()=>{if(edit&&!document.activeElement?.dataset?.g){edit=0;pinta()}},300)});
+document.addEventListener('change',e=>{const t=e.target;if(!t.dataset.g)edit=0;
+  if(t.id=='concurso'){cur=t.value;pinta()}
+  else if(t.id=='premio')cambiaB(b=>{b.premio=Math.max(0,+t.value||0)});
+  else if(t.dataset.g)cambiaB(b=>{b.mar??={};const x=b.mar[t.dataset.id]??=['',''];x[+t.dataset.g]=t.value===''?'':Math.min(30,Math.max(0,Math.floor(+t.value)||0))});
+  else if(t.dataset.r)cambiaB(b=>{b.res??={};if(t.value)b.res[t.dataset.r]=t.value;else delete b.res[t.dataset.r]});
+  else if(t.id=='rev'){cfg.revancha=t.checked;guardaCfg()}});
+document.addEventListener('input',e=>{const t=e.target,k=t.id=='pres'?'presupuesto':t.id.startsWith('c_')?t.id.slice(2):null;if(!k||t.value==='')return;cfg[k]=Math.max(0,Math.floor(+t.value)||0);guardaCfg()});
+function guardaCfg(){guardar('config',cfg);pinta()}
+const cod=()=>btoa(unescape(encodeURIComponent(JSON.stringify({b:bol,c:cfg}))));
+function restaura(t){const d=JSON.parse(decodeURIComponent(escape(atob(t.replace(/\s/g,'')))));if(!d||typeof d.b!='object'||!d.b)throw 0;
+  for(const n in d.b)if(/^\d+$/.test(n)&&d.b[n]&&typeof d.b[n]=='object')bol[n]=d.b[n];
+  for(const k in DEF)if(typeof d.c?.[k]==typeof DEF[k])cfg[k]=d.c[k];
+  guardar('boletos',bol);guardar('config',cfg);pinta()}
+document.addEventListener('click',async e=>{const t=e.target;
+  if(t.id=='respaldo'){try{await navigator.clipboard.writeText(cod());$('rmsg').textContent='Código copiado. Pégalo en tus notas.'}catch{$('codigo').value=cod();$('rmsg').textContent='Copia el código del recuadro.'}}
+  if(t.id=='restaurar'){try{restaura($('codigo').value);$('codigo').value='';$('rmsg').textContent=error||'Listo, tus datos ya están en este dispositivo.'}catch{$('rmsg').textContent='Ese código no está completo. Cópialo otra vez y vuelve a intentarlo.'}}});
+
+// Marcadores en vivo: la página los pide directo a ESPN mientras está abierta.
+let pidiendo=0;
+async function vivo(){
+  if(document.hidden||pidiendo||!con[cur])return;pidiendo=1;
+  const ps=[...(con[cur].progol||[]),...(con[cur].revancha||[])].filter(m=>m.espn?.id&&!m.resultado&&!LV[m.espn.id]?.resultado&&Date.parse(m.espn.hora)<=Date.now());
+  const gr={};ps.forEach(m=>(gr[m.espn.liga+'|'+m.espn.dia]??=new Set).add(String(m.espn.id)));let cambio=0;
+  await Promise.all(Object.entries(gr).map(async([k,ids])=>{const [l,d]=k.split('|');
+    try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${encodeURIComponent(l)}/scoreboard?dates=${encodeURIComponent(d)}`,{signal:AbortSignal.timeout?.(15000)});if(!r.ok)return;
+      for(const e of (await r.json()).events||[]){if(!ids.has(String(e.id)))continue;
+        const c=e.competitions[0].competitors,g=['home','away'].map(h=>+c.find(x=>x.homeAway==h).score),st=e.status.type;if(!g.every(Number.isInteger))continue;
+        if(st.name=='STATUS_FULL_TIME')LV[e.id]={vivo:null,marcador:g.join('-'),resultado:g[0]>g[1]?'L':g[0]<g[1]?'V':'E'};
+        else if(st.state=='in'&&e.status.period<=2)LV[e.id]={vivo:{g,t:st.name=='STATUS_HALFTIME'?'Medio tiempo':'En vivo '+(e.status.displayClock||''),a:new Date().toISOString()}};
+        else continue;cambio=1}}catch{}}));
+  pidiendo=0;if(cambio)pinta()}
+
+let leido=0;
+async function datos(){
+  try{const j=async f=>{const r=await fetch(f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
+    const ix=await j('datos/index.json'),o={};await Promise.all(ix.concursos.map(async n=>o[n]=await j(`datos/${+n}.json`)));
+    con=o;error='';leido=Date.now();guardar('datos',con)}
+  catch{error=Object.keys(con).length?'Sin conexión: ves lo último que se cargó.':'No se pudo cargar la quiniela. Revisa tu conexión y vuelve a abrir la app.'}
+  ready.c=1;pinta();vivo()}
+ready.b=ready.g=1;bol=leeLS('boletos',{});cfg={...DEF,...leeLS('config',{})};con=leeLS('datos',{});
+pinta();datos();setInterval(vivo,30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)Date.now()-leido>300000?datos():vivo()});
+}</script></body></html>
