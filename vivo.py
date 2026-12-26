@@ -31,7 +31,7 @@ for liga, dia in sorted({(e['liga'], e['dia']) for e in faltan.values()}):
         if s['type']['name'] == 'STATUS_FULL_TIME':
             p[str(x['id'])] = {'g': g, 'fin': True}
         elif s['type']['state'] == 'in' and s.get('period', 1) <= 2:
-            p[str(x['id'])] = {'g': g, 't': 'Medio tiempo' if s['type']['name'] == 'STATUS_HALFTIME' else 'En vivo ' + s.get('displayClock', '')}
+            p[str(x['id'])] = {'g': g, 't': 'Medio tiempo' if s['type']['name'] == 'STATUS_HALFTIME' else 'En vivo ' + s.get('displayClock', ''), 'q': s.get('period', 1)}
 if falla and not p:
     sys.exit('ESPN no respondió')
 json.dump({'a': ahora.strftime('%FT%TZ'), 'p': p}, open(sys.argv[1], 'w'))

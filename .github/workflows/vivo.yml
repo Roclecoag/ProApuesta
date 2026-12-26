@@ -10,6 +10,7 @@ permissions:
   contents: write
 concurrency:
   group: vivo
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 jobs:
   vivo:
     runs-on: ubuntu-latest
