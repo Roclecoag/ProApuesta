@@ -1,0 +1,34 @@
+name: Marcadores en vivo
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    branches: [main]
+    paths: ['datos/**', 'vivo.py', '.github/workflows/vivo.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: vivo
+jobs:
+  vivo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Actualizar cada minuto mientras haya partidos
+        run: |
+          mkdir ../sal && cd ../sal && git init -q -b vivo
+          git config user.name ProApuesta && git config user.email noreply@github.com
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          cd "$GITHUB_WORKSPACE"; fin=$((SECONDS+19800)); mal=0
+          while [ $SECONDS -lt $fin ]; do
+            if r=$(python3 vivo.py ../sal/vivo.json); then
+              mal=0
+              (cd ../sal && git add vivo.json && { git commit -q --amend -m "Marcadores" 2>/dev/null || git commit -q -m "Marcadores"; } && git push -q -f origin vivo) || echo "no se pudo subir"
+              [ "$r" = FIN ] && break
+            else
+              mal=$((mal+1)); [ $mal -ge 15 ] && exit 1
+            fi
+            sleep 50
+          done
