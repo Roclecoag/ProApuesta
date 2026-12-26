@@ -125,7 +125,7 @@ function pinta(){
   if(c.resumen)$('msg').innerHTML+=`<p>${esc(c.resumen)}</p>`;
   if(c.actualizado)$('msg').innerHTML+=`<p class="s">Último análisis: ${esc(fecha(c.actualizado,{day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}))}</p>`;
   let html='';
-  if(fin&&(visto||falla))html+=falla?`<p class="warn">No llegaron los marcadores (${esc(falla)}). <button class="lk" id="reint">Intentar otra vez</button></p>`:`<p class="s">Marcadores al momento: ${esc(fecha(visto,{hour:'numeric',minute:'2-digit',second:'2-digit'}))}. Cambian solos cada 30 segundos.</p>`;
+  if(fin&&(visto||falla))html+=falla?`<p class="warn">No llegaron los marcadores (${esc(falla)}). <button class="lk" id="reint">Intentar otra vez</button></p>`:`<p class="s">Marcadores de las ${esc(fecha(visto,{hour:'numeric',minute:'2-digit'}))} · ${Date.now()-visto>600000?'<span class="new">Van atrasados; se siguen buscando.</span>':'Cambian solos cada minuto o dos.'}</p>`;
   const cs=vis.flatMap(m=>camb(m).map(x=>({m,x}))).sort((a,b)=>Date.parse(b.x.fecha)-Date.parse(a.x.fecha));
   html+=`<details class="cam" data-d="cambios" ${abiertos.has('cambios')?'open':''}><summary id="scambios"><strong>Qué cambió esta semana${cs.length?` (${cs.length})`:''}</strong></summary>${cs.length?`<ul>${cs.map(({m,x})=>`<li><strong>${esc(m.local)} – ${esc(m.visitante)}</strong>${!jug&&b.fix?.[m.id]?' <span class="new">Revisa este pick: lo pusiste tú y no cambia solo.</span>':''}<br>${linea(x)}</li>`).join('')}</ul>`:'<p>Sin cambios importantes desde el primer análisis.</p>'}</details>`;
   for(const g of ['P','R']){const v=vis.filter(m=>m.g==g);if(!v.length)continue;
@@ -186,20 +186,21 @@ document.addEventListener('click',async e=>{const t=e.target;
   if(t.id=='respaldo'){try{await navigator.clipboard.writeText(cod());$('rmsg').textContent='Código copiado. Pégalo en tus notas.'}catch{$('codigo').value=cod();$('rmsg').textContent='Copia el código del recuadro.'}}
   if(t.id=='restaurar'){try{restaura($('codigo').value);$('codigo').value='';$('rmsg').textContent=error||'Listo, tus datos ya están en este dispositivo.'}catch{$('rmsg').textContent='Ese código no está completo. Cópialo otra vez y vuelve a intentarlo.'}}});
 
-// Marcadores en vivo: la página los pide directo a ESPN mientras está abierta.
-
+// Marcadores en vivo: GitHub los consulta cada minuto (vivo.py) y la página los lee de la rama vivo.
 async function vivo(){
-  if(document.hidden||pidiendo||!con[cur])return;pidiendo=1;
+  if(document.hidden||pidiendo||!con[cur])return;
   const ps=[...(con[cur].progol||[]),...(con[cur].revancha||[])].filter(m=>m.espn?.id&&!m.resultado&&!LV[m.espn.id]?.resultado&&Date.parse(m.espn.hora)<=Date.now());
-  const gr={};ps.forEach(m=>(gr[m.espn.liga+'|'+m.espn.dia]??=new Set).add(String(m.espn.id)));const mal=[];
-  await Promise.all(Object.entries(gr).map(async([k,ids])=>{const [l,d]=k.split('|');
-    try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${encodeURIComponent(l)}/scoreboard?dates=${encodeURIComponent(d)}`,{signal:AbortSignal.timeout?.(15000)});if(!r.ok)throw Error('ESPN respondió '+r.status);
-      for(const e of (await r.json()).events||[]){if(!ids.has(String(e.id)))continue;
-        const c=e.competitions[0].competitors,g=['home','away'].map(h=>+c.find(x=>x.homeAway==h).score),st=e.status.type;if(!g.every(Number.isInteger))continue;
-        if(st.name=='STATUS_FULL_TIME')LV[e.id]={vivo:null,marcador:g.join('-'),resultado:g[0]>g[1]?'L':g[0]<g[1]?'V':'E'};
-        else if(st.state=='in'&&e.status.period<=2)LV[e.id]={vivo:{g,t:st.name=='STATUS_HALFTIME'?'Medio tiempo':'En vivo '+(e.status.displayClock||''),a:new Date().toISOString()}};
-        }}catch(e){mal.push(e.name=='TimeoutError'?'ESPN tardó demasiado':e.name=='TypeError'?'la conexión con ESPN fue bloqueada':String(e.message).slice(0,80))}}));
-  pidiendo=0;falla=mal[0]||'';if(!falla&&ps.length)visto=Date.now();pinta()}
+  if(!ps.length)return;pidiendo=1;
+  const lee=async(u,o)=>{const r=await fetch(u,{...o,signal:AbortSignal.timeout?.(15000)});if(!r.ok)throw Error('GitHub respondió '+r.status);return r.json()};
+  try{let d;
+    try{d=await lee('https://api.github.com/repos/Roclecoag/ProApuesta/contents/vivo.json?ref=vivo',{cache:'no-store',headers:{Accept:'application/vnd.github.raw+json'}})}
+    catch{d=await lee('https://raw.githubusercontent.com/Roclecoag/ProApuesta/vivo/vivo.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'})}
+    const a=Date.parse(d.a);if(!(a>=visto)){pidiendo=0;return}
+    for(const m of ps){const x=d.p?.[m.espn.id],g=x?.g;if(!Array.isArray(g)||!g.every(Number.isInteger))continue;
+      LV[m.espn.id]=x.fin?{vivo:null,marcador:g.join('-'),resultado:g[0]>g[1]?'L':g[0]<g[1]?'V':'E'}:{vivo:{g,t:String(x.t||''),a:d.a}}}
+    visto=a;falla=''}
+  catch(e){falla=e.name=='TimeoutError'?'la conexión tardó demasiado':e.name=='TypeError'?'no hubo conexión':String(e.message).slice(0,80)}
+  pidiendo=0;pinta()}
 
 let leido=0;
 async function datos(){
@@ -209,6 +210,6 @@ async function datos(){
   catch{error=Object.keys(con).length?'Sin conexión: ves lo último que se cargó.':'No se pudo cargar la quiniela. Revisa tu conexión y vuelve a abrir la app.'}
   ready.c=1;pinta();vivo()}
 ready.b=ready.g=1;bol=leeLS('boletos',{});cfg={...DEF,...leeLS('config',{})};con=leeLS('datos',{});
-pinta();datos();setInterval(vivo,30000);
+pinta();datos();setInterval(vivo,70000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)Date.now()-leido>300000?datos():vivo()});
 }</script></body></html>
