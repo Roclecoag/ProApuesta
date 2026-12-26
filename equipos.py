@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Datos duros de ESPN por partido: casa y fuera, últimos 6, momios, historial y goleadores.
+Mientras el concurso siga abierto, también guarda los momios sin margen en el campo mom.
 Uso: python3 equipos.py datos/828.json   (los partidos deben tener el campo espn)"""
-import json, subprocess, sys
+import datetime, json, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
 B = 'https://site.api.espn.com/apis/site/v2/sports/soccer/'
@@ -41,6 +42,8 @@ def partido(m):
     q = [(p.get(k) or {}).get('moneyLine') for k in ('homeTeamOdds', 'drawOdds', 'awayTeamOdds')]
     if None not in q:
         o = [dec(x) for x in q]; t = sum(1 / x for x in o)
+        if abierto:
+            m['mom'] = {k: round(100 / x / t, 1) for k, x in zip('LEV', o)}
         s.append(f"momios {[round(x, 2) for x in o]} sin margen L/E/V {[round(100 / x / t, 1) for x in o]}")
     for x in d.get('seasonseries') or []:
         s.append('historial: ' + '; '.join(e['date'][:10] + ' ' + ' - '.join(f"{k['team']['displayName']} {k.get('score')}" for k in e['competitors']) for e in x.get('events', [])))
@@ -50,5 +53,9 @@ def partido(m):
     return '\n'.join(s)
 
 d = json.load(open(sys.argv[1]))
+abierto = datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(d['cierre'])
 with ThreadPoolExecutor(6) as ex:
     print('\n'.join(ex.map(partido, d['progol'] + d.get('revancha', []))))
+if abierto:
+    with open(sys.argv[1], 'w') as f:
+        json.dump(d, f, ensure_ascii=False, indent=1)
