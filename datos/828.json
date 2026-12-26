@@ -1,0 +1,343 @@
+{
+ "numero": 828,
+ "tipo": "MS",
+ "cierre": "2026-12-29T13:00:00-06:00",
+ "actualizado": "2026-12-26T16:13:17Z",
+ "resumen": "Los 9 son partidos de liga. Los más confiables son Benfica y Manchester City. Tottenham–Brighton, Aston Villa–Liverpool y Kilmarnock–Falkirk son los más parejos. Casi todos los equipos juegan entre hoy y mañana, así que el análisis puede cambiar. El orden de los partidos sale de una sola fuente: compáralo con tu boleto antes de comprar.",
+ "progol": [
+  {
+   "local": "Hull",
+   "visitante": "Leeds",
+   "liga": "Premier League",
+   "fecha": "29 dic",
+   "p": {
+    "L": 23,
+    "E": 29,
+    "V": 48
+   },
+   "pick": "EV",
+   "fuente": "DraftKings vía ESPN (momios 4.70 / 3.60 / 1.77); ajuste mío por la localía de Hull",
+   "razon": "Leeds es el favorito de los momios, pero Hull no ha perdido en casa: V con cobertura de empate.",
+   "analisis": [
+    "V va primero porque Leeds tiene mejor plantel, a Calvert-Lewin con 9 goles, y Hull no tiene a su goleador, McBurnie, que lleva 7.",
+    "Pero los momios me parecen confiados. Hull no pierde en casa: 3 triunfos y 5 empates, y ahí le ganó a Brighton y a Tottenham. Leeds ganó solo 2 de 9 fuera y viene de perder 2-0 con Villa.",
+    "Sus últimos duelos fueron en segunda división, el más reciente un 3-3 en enero de 2025. Hoy los dos son otros equipos, así que pesa poco. El riesgo es que gane Hull, con 23%."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Leeds es 6.º (27 pts) y Hull 9.º (24).",
+    "Forma: Hull 4-1-1 en los últimos 6; Leeds 3-1-2.",
+    "Localía: Hull 3-5-0 en casa, 12 goles a favor y 6 en contra.",
+    "Visitante: Leeds 2-3-4 fuera, 7 goles a favor y 10 en contra.",
+    "Historial: Leeds ganó 2 de los últimos 5, Hull 1 y hubo 2 empates.",
+    "Bajas de Hull: McBurnie, Coyle, Targett, Stroud, Matazo, Iroegbunam y Morita; Giles en duda.",
+    "Bajas de Leeds: Aaronson y Okafor."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879190",
+    "dia": "20261229",
+    "hora": "2026-12-29T19:30Z"
+   }
+  },
+  {
+   "local": "Tottenham",
+   "visitante": "Brighton",
+   "liga": "Premier League",
+   "fecha": "29 dic",
+   "p": {
+    "L": 35.6,
+    "E": 27.4,
+    "V": 37
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN (momios 2.65 / 3.45 / 2.55)",
+   "razon": "Está casi igual para los dos, con Brighton apenas arriba: conviene cubrir ambos triunfos.",
+   "analisis": [
+    "Brighton va adelante por un punto porque es 3.º, con 30 puntos contra 20, y no pierde con Tottenham hace 4 partidos.",
+    "Ese historial pesa a medias: Brighton conserva a Hürzeler, pero Tottenham ahora tiene a De Zerbi, que dirigió a Brighton antes y lo conoce bien. Los dos últimos fueron 2-2.",
+    "Tottenham perdió solo 2 de 8 en casa, aunque le faltan cinco jugadores. Brighton no es tan fuerte fuera: ganó 3 de 8. Es de los más parejos: si te alcanza, aquí va un triple."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Brighton es 3.º (30 pts) y Tottenham 12.º (20).",
+    "Forma: Tottenham lleva 4 sin ganar; Brighton ganó sus 2 últimos.",
+    "Localía: Tottenham 3-3-2 en casa.",
+    "Visitante: Brighton 3-2-3 fuera, con dos 0-0 seguidos antes del 26 de diciembre.",
+    "Historial: 2-2 en abril de 2026, 2-2 en septiembre de 2025 y 4-1 de Brighton en Londres en mayo de 2025.",
+    "Bajas de Tottenham: Xavi Simons, Odobert, Mudryk, Savio y Tosin.",
+    "Bajas de Brighton: Dunk y Mitoma."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879186",
+    "dia": "20261229",
+    "hora": "2026-12-29T19:30Z"
+   }
+  },
+  {
+   "local": "Everton",
+   "visitante": "Manchester City",
+   "liga": "Premier League",
+   "fecha": "29 dic",
+   "p": {
+    "L": 20.6,
+    "E": 23.2,
+    "V": 56.2
+   },
+   "pick": "V",
+   "fuente": "DraftKings vía ESPN (momios 4.60 / 4.10 / 1.69)",
+   "razon": "City es claramente superior y Everton llega con 6 partidos sin ganar.",
+   "analisis": [
+    "City va primero porque es 2.º, tiene a Haaland con 15 goles y casi todo su plantel sano. Everton no gana hace 6 partidos.",
+    "El último en esta cancha fue 3-3, en mayo, pero City era de Guardiola y ahora dirige Maresca, sin Rodri ni Bernardo Silva. Ese dato sirve solo como aviso.",
+    "El riesgo es el empate: City empató 4 de sus últimos 6 y Everton perdió solo 1 de 7 en casa. Si te sobra un doble, sería EV; si no, V."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: City es 2.º (31 pts) y busca a Arsenal (37); Everton es 14.º (18).",
+    "Forma: Everton 0-2-4 en los últimos 6; City 2-4-0.",
+    "Localía: Everton 3-3-1 en casa.",
+    "Visitante: City 3-2-2 fuera.",
+    "Historial: Everton no ganó ninguno de los últimos 5: 3 triunfos de City y 2 empates.",
+    "Bajas de Everton: Norgaard; Garner cumplía suspensión el 26 de diciembre.",
+    "Bajas de City: Kovacic."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879192",
+    "dia": "20261229",
+    "hora": "2026-12-29T20:15Z"
+   }
+  },
+  {
+   "local": "Coventry",
+   "visitante": "Brentford",
+   "liga": "Premier League",
+   "fecha": "30 dic",
+   "p": {
+    "L": 24.9,
+    "E": 23.6,
+    "V": 51.5
+   },
+   "pick": "V",
+   "fuente": "DraftKings vía ESPN (momios 3.80 / 4.00 / 1.83)",
+   "razon": "Brentford es más sólido y casi no pierde fuera.",
+   "analisis": [
+    "Brentford va primero: perdió solo 1 de 7 salidas y goleó 4-0 al United en su cancha. Además recupera a su portero Kelleher, que cumplía su suspensión el 26 de diciembre.",
+    "Coventry es todo o nada en casa: 4 triunfos, 4 derrotas y ningún empate, y ahí perdió 6-0 con Villa. Recibió 17 goles en esos 8 partidos.",
+    "El historial es de hace más de 5 años y no cuenta. El riesgo es doble: Coventry gana la mitad en su cancha y Brentford empata mucho fuera."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Brentford es 7.º (25 pts); Coventry es 15.º (16), cerca del descenso.",
+    "Forma: Coventry 2-1-3 en los últimos 6; Brentford 3-2-1.",
+    "Localía: Coventry 4-0-4 en casa, 12 goles a favor y 17 en contra.",
+    "Visitante: Brentford 2-4-1 fuera.",
+    "Historial: el último fue 2-0 de Coventry en febrero de 2021, en segunda división.",
+    "Bajas de Coventry: Haji Wright y Awoniyi.",
+    "Bajas de Brentford: Collins, Hickey, Schuster, Henry y Wilson."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401878730",
+    "dia": "20261230",
+    "hora": "2026-12-30T19:30Z"
+   }
+  },
+  {
+   "local": "Crystal Palace",
+   "visitante": "Bournemouth",
+   "liga": "Premier League",
+   "fecha": "30 dic",
+   "p": {
+    "L": 26,
+    "E": 27,
+    "V": 47
+   },
+   "pick": "EV",
+   "fuente": "DraftKings vía ESPN (momios 3.60 / 3.75 / 1.95); ajuste mío menor por la mala racha de Bournemouth",
+   "razon": "Palace perdió 5 de 7 en casa y no tiene a Mateta; Bournemouth llega sin ganar.",
+   "analisis": [
+    "V va primero porque Palace es de los peores locales: 2 triunfos y 5 derrotas, y perdió a su goleador Mateta por varias semanas.",
+    "Agrego la E porque Bournemouth no gana hace 4 partidos de liga, y 3 de los últimos 4 duelos entre ellos fueron empate.",
+    "El historial vale a medias: los dos cambiaron de técnico. Palace tiene a Thomas Frank desde noviembre y va mejorando, con 1 triunfo y 2 empates en los últimos 3. Bournemouth tiene a Marco Rose en lugar de Iraola. El riesgo es que Palace siga subiendo."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Palace es 18.º (12 pts), en descenso; Bournemouth es 11.º (23).",
+    "Forma: Palace 1-2-3 en los últimos 6; Bournemouth 2-2-2.",
+    "Localía: Palace 2-0-5 en casa, 17 goles en contra.",
+    "Visitante: Bournemouth 3-1-3 fuera.",
+    "Historial: Bournemouth ganó 3-0 en mayo de 2026; antes, 3-3, 0-0 y 0-0.",
+    "Bajas de Palace: Mateta y Chilwell; Strand Larsen en duda.",
+    "Bajas de Bournemouth: Toth, Juanlu, Araujo y Milosavljevic; Scott en duda."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879193",
+    "dia": "20261230",
+    "hora": "2026-12-30T19:30Z"
+   }
+  },
+  {
+   "local": "Aston Villa",
+   "visitante": "Liverpool",
+   "liga": "Premier League",
+   "fecha": "30 dic",
+   "p": {
+    "L": 37,
+    "E": 24.5,
+    "V": 38.5
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN (momios 2.60 / 3.85 / 2.40); ajuste mío menor por la racha de Villa",
+   "razon": "Están parejos: Villa llega en gran momento y Liverpool es fuerte fuera.",
+   "analisis": [
+    "Liverpool va arriba por muy poco porque es sólido de visita, con 4 triunfos y 1 derrota en 7, y tiene a Isak con 7 goles.",
+    "Villa llega mejor: ganó sus 3 últimos sin recibir gol, 6-0, 2-0 y 2-0, con Jackson y Alysson en 9 y 8 goles. En contra, en casa ha ganado solo 3 de 9.",
+    "Villa ganó 4-2 el último aquí, en mayo, pero Liverpool ya no es el mismo: Iraola llegó por Slot. Cubro los dos triunfos; el empate, con 24%, es lo que lo haría fallar. Candidato a triple."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Liverpool es 4.º (29 pts) y Villa 5.º (28): pelean el mismo lugar.",
+    "Forma: Villa 4-2-0 en los últimos 6; Liverpool 3-2-1.",
+    "Localía: Villa 3-4-2 en casa.",
+    "Visitante: Liverpool 4-2-1 fuera.",
+    "Historial: Villa ganó 4-2 aquí en mayo de 2026; Liverpool ganó 2 de los últimos 5 y hubo 2 empates.",
+    "Bajas de Villa: Onana y Goretzka; Lindelöf, cerca de volver.",
+    "Bajas de Liverpool: Bradley, Ekitike y Endo; Van Dijk y Gravenberch en duda."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879194",
+    "dia": "20261230",
+    "hora": "2026-12-30T20:15Z"
+   }
+  },
+  {
+   "local": "Benfica",
+   "visitante": "Sporting",
+   "liga": "Liga de Portugal",
+   "fecha": "29 dic",
+   "p": {
+    "L": 56.4,
+    "E": 22.1,
+    "V": 21.5
+   },
+   "pick": "L",
+   "fuente": "DraftKings vía ESPN (momios 1.65 / 4.20 / 4.30)",
+   "razon": "Benfica no ha perdido en casa y tiene al goleador de la liga.",
+   "analisis": [
+    "Benfica va primero con claridad: en casa lleva 6 triunfos y 1 empate, ganó sus últimos 6 de liga y Pavlidis suma 18 goles, el doble que el mejor de Sporting.",
+    "El historial favorecía a Sporting, pero los dos cambiaron de técnico: Marco Silva está en Benfica y Paulo Fonseca en Sporting. Pesa poco.",
+    "Ojo, es un clásico y Sporting no es débil: perdió solo 1 de 7 fuera y llega sin lesionados. Los dos últimos de liga aquí terminaron 1-1. Si quieres más seguridad, LE."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Benfica es 2.º (40 pts), a 3 de Porto; Sporting es 3.º (33) y casi obligado a ganar.",
+    "Forma: Benfica 6-0-0 en los últimos 6; Sporting 5-0-1.",
+    "Localía: Benfica 6-1-0 en casa.",
+    "Visitante: Sporting 4-2-1 fuera, 16 goles a favor y 6 en contra.",
+    "Historial: Benfica ganó 2-1 el último, en abril de 2026, como visitante; los dos anteriores de liga en su casa fueron 1-1.",
+    "Bajas de Benfica: Durán y Rafa en duda, con buen pronóstico.",
+    "Bajas de Sporting: ninguna reportada."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "por.1",
+    "id": "401885350",
+    "dia": "20261229",
+    "hora": "2026-12-29T20:45Z"
+   }
+  },
+  {
+   "local": "Aberdeen",
+   "visitante": "Motherwell",
+   "liga": "Premiership de Escocia",
+   "fecha": "30 dic",
+   "p": {
+    "L": 40,
+    "E": 30,
+    "V": 30
+   },
+   "pick": "LE",
+   "fuente": "Mercado de predicciones Kalshi (44 / 26 / 30); no encontré momios de una casa grande. Ajuste mío por la mala localía de Aberdeen",
+   "razon": "Motherwell casi no gana fuera, pero Aberdeen es mal local: L con cobertura de empate.",
+   "analisis": [
+    "L va primero sobre todo por Motherwell: ganó solo 1 de 9 fuera. Aberdeen además le ganó 4-0 en septiembre y también el último en su cancha.",
+    "Ese 4-0 pesa poco: Aberdeen cambió de técnico y desde noviembre dirige Mario Frick, el cuarto del año. En casa le va muy mal: 6 derrotas en 10 y solo 8 goles.",
+    "Por eso agrego la E: Motherwell empató 4 de sus 9 salidas. No lo tomaría como fijo. Es un partido de dos equipos irregulares y el triunfo visitante no sería una locura."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Aberdeen es 11.º (18 pts), penúltimo; Motherwell es 8.º (20).",
+    "Forma: Aberdeen 1-1-4 en los últimos 6; Motherwell 2-1-3.",
+    "Localía: Aberdeen 3-1-6 en casa, 8 goles a favor y 14 en contra.",
+    "Visitante: Motherwell 1-4-4 fuera.",
+    "Historial: Aberdeen ganó 4-0 en septiembre de 2026 y 2-0 en su casa en febrero; Motherwell ganó 2-0 en la suya ese mismo mes.",
+    "Bajas de Motherwell: el portero Connelly.",
+    "Falta confirmar: bajas de Aberdeen."
+   ],
+   "datos": "media",
+   "cambios": [],
+   "espn": {
+    "liga": "sco.1",
+    "id": "401878296",
+    "dia": "20261230",
+    "hora": "2026-12-30T19:45Z"
+   }
+  },
+  {
+   "local": "Kilmarnock",
+   "visitante": "Falkirk",
+   "liga": "Premiership de Escocia",
+   "fecha": "30 dic",
+   "p": {
+    "L": 39,
+    "E": 28,
+    "V": 33
+   },
+   "pick": "LV",
+   "fuente": "Un solo medio (momios 2.05 / 3.40 / 3.30), parecido a Kalshi; ajuste mío por historial y localía",
+   "razon": "Los momios dan a Kilmarnock, pero los datos no lo respaldan: hay que cubrir a Falkirk.",
+   "analisis": [
+    "L va primero solo por los momios y porque Kilmarnock mejoró: ganó 3 de sus últimos 5 y estrenó técnico, David Gray, este mes. Falkirk lleva 5 sin ganar.",
+    "Pero Kilmarnock es muy mal local: 2 triunfos en 9 y 22 goles en contra. Y Falkirk le ganó los últimos 4, incluido un 3-0 en octubre. Ese historial sí pesa, porque Falkirk conserva a McGlynn y a su goleador Murrell, con 9.",
+    "Es el más dudoso del concurso, porque momios y datos no coinciden. Cubro los dos triunfos; si te alcanza, triple."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Kilmarnock es último (18 pts); Falkirk es 4.º (27).",
+    "Forma: Kilmarnock 3-0-3 en los últimos 6; Falkirk 1-3-2, sin contar el del 26 de diciembre.",
+    "Localía: Kilmarnock 2-2-5 en casa, 13 goles a favor y 22 en contra.",
+    "Visitante: Falkirk 3-4-3 fuera.",
+    "Historial: Falkirk ganó 3-0, 5-1, 1-0 y 3-1; en Kilmarnock, 1-0 en diciembre de 2025.",
+    "Bajas de Kilmarnock: Stryjek, Stanger y Hugill en duda.",
+    "Bajas de Falkirk: Henderson, Tanser y Barbrook."
+   ],
+   "datos": "media",
+   "cambios": [],
+   "espn": {
+    "liga": "sco.1",
+    "id": "401878293",
+    "dia": "20261230",
+    "hora": "2026-12-30T19:45Z"
+   }
+  }
+ ],
+ "revancha": []
+}

@@ -9,7 +9,7 @@ hora = lambda s: datetime.fromisoformat(s.replace('Z', '+00:00'))
 faltan = {}
 for n in json.load(open('datos/index.json'))['concursos']:
     d = json.load(open(f'datos/{n}.json'))
-    for m in d['progol'] + d['revancha']:
+    for m in d['progol'] + d.get('revancha', []):
         e = m.get('espn')
         if e and not m.get('resultado') and ahora - timedelta(days=5) < hora(e['hora']) < ahora + timedelta(minutes=40):
             faltan[str(e['id'])] = e

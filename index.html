@@ -16,7 +16,7 @@ h1{font-size:clamp(34px,7vw,50px)}h2{font-size:30px}p{margin:6px 0}
 header{background:var(--blue);color:#fff}
 .top{display:flex;justify-content:space-between;align-items:start;gap:16px}
 button,select,input{font:inherit;color:inherit;min-height:44px;border-radius:8px}
-button{cursor:pointer}:focus-visible{outline:3px solid #ff9a3d;outline-offset:2px}
+#concurso{flex:none}button{cursor:pointer}:focus-visible{outline:3px solid #ff9a3d;outline-offset:2px}
 header select,header input{background:#fff;color:#10143a;border:0;padding:0 10px;font-size:16px}
 .ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:20px}
 .ctl label{display:block;font-weight:600}.ctl input[type=number]{width:100%;font-size:26px;font-weight:700;height:56px}
@@ -50,7 +50,7 @@ summary{cursor:pointer}header details{margin-top:16px}header .adj{display:grid;g
  <label class="chk" for="rev"><input id="rev" type="checkbox">Jugar también la Revancha</label></div>
  <div class="kpi" id="kpi" aria-live="polite"></div>
  <details><summary>Precios y límites</summary><div class="adj" id="adj"></div>
- <p>Progol $15 y Revancha $5 por quiniela. Los límites de dobles y triples varían según la fuente: confírmalos en tu punto de venta.</p></details>
+ <p><span id="regla"></span> Los límites de dobles y triples varían según la fuente: confírmalos en tu punto de venta.</p></details>
 </header>
 <main class="band"><div id="msg"></div><div id="lista"></div><div class="act" id="act"></div></main>
 <section class="band tint"><h2>Mi historial</h2><div id="hist"></div>
@@ -62,9 +62,9 @@ summary{cursor:pointer}header details{margin-top:16px}header .adj{display:grid;g
 <script>{
 const $=i=>document.getElementById(i),K=['L','E','V'],NOM={L:'local',E:'empate',V:'visitante'};
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mx=n=>'$'+Math.round(n).toLocaleString('es-MX');
-const DEF={presupuesto:120,revancha:true,precio:15,precioRev:5,maxD:8,maxT:5,maxDR:3,maxTR:2};
+const DEF={presupuesto:120,revancha:true,precio:15,precioRev:5,maxD:8,maxT:5,maxDR:3,maxTR:2,presMS:120,precioMS:15,maxDM:3,maxTM:2};
 let con={},bol={},cfg={...DEF},cur=null,ready={c:0,b:0,g:0},abiertos=new Set(),error='';
-const ADJ=[['precio','Precio Progol',1],['precioRev','Precio Revancha',1],['maxD','Máx. dobles',0],['maxT','Máx. triples',0],['maxDR','Dobles Revancha',0],['maxTR','Triples Revancha',0]];
+const ADJ=[['precio','Precio Progol',1],['precioRev','Precio Revancha',1],['maxD','Máx. dobles',0],['maxT','Máx. triples',0],['maxDR','Dobles Revancha',0],['maxTR','Triples Revancha',0],['precioMS','Precio Media Semana',1],['maxDM','Máx. dobles',0],['maxTM','Máx. triples',0]];
 $('adj').innerHTML=ADJ.map(([k,t])=>`<label for="c_${k}">${t}<input id="c_${k}" type="number" min="0" inputmode="numeric"></label>`).join('');
 
 // Mejor combinación por número de dobles y triples: maximiza la probabilidad de acertar todos.
@@ -96,6 +96,8 @@ function minuto(v){const t=String(v.t||''),x=t.match(/(\d+)'(?:\+(\d+)')?/);if(!
   const n=tope?b+Math.min(4,Math.max(0,Math.floor((Date.now()-Date.parse(v.a))/60000))):b;return tope&&n>tope?tope+"+'":n+"'"}
 const LV={};let falla='',visto=0,pidiendo=0;
 function partidos(c){const f=(a,g)=>(Array.isArray(a)?a:[]).map((m,i)=>{let p={};K.forEach(k=>p[k]=Math.max(0,+m.p?.[k]||0));const s=p.L+p.E+p.V;K.forEach(k=>p[k]=s?p[k]/s:1/3);m={...m,...LV[m.espn?.id]};return {...m,p,g,n:i+1,id:g+(i+1),pick:['L','E','V','LE','EV','LV'].includes(m.pick)?m.pick:null}});return [...f(c?.progol,'P'),...f(c?.revancha,'R')]}
+// Media Semana (tipo MS): 9 partidos, sin Revancha y con su propio presupuesto, precio y límites.
+const MS=n=>con[n]?.tipo=='MS',nom=n=>(MS(n)?'Media Semana ':'Progol ')+n,ce=()=>MS(cur)?{...cfg,presupuesto:cfg.presMS,precio:cfg.precioMS,maxD:cfg.maxDM,maxT:cfg.maxTM,revancha:false}:cfg;
 const B=n=>bol[n]||{},res=(n,m)=>B(n).res?.[m.id]||(K.includes(m.resultado)?m.resultado:null);
 const mar=(n,m)=>{if(Array.isArray(m.vivo?.g))return m.vivo.g.map(Number);const x=B(n).mar?.[m.id];return Array.isArray(x)&&x[0]!==''&&x[1]!==''&&x[0]!=null&&x[1]!=null?x.map(Number):null};
 const va=(n,m)=>{const x=mar(n,m);return x?(x[0]>x[1]?'L':x[0]<x[1]?'V':'E'):null};
@@ -114,17 +116,19 @@ function pinta(){
   if(edit)return;
   const foco=document.activeElement?.id;
   for(const [k] of ADJ)if(foco!='c_'+k)$('c_'+k).value=cfg[k];
-  if(foco!='pres')$('pres').value=cfg.presupuesto;$('rev').checked=!!cfg.revancha;
-  const ns=Object.keys(con).sort((a,b)=>b-a);if(!cur||!con[cur])cur=ns[0]||null;
-  const sel=$('concurso');sel.hidden=!ns.length;sel.innerHTML=ns.map(n=>`<option ${n==cur?'selected':''} value="${esc(n)}">Concurso ${esc(n)}</option>`).join('');
+    const ns=Object.keys(con).sort((a,b)=>b-a);if(!cur||!con[cur]){const g=leeLS('cur',null),ab=ns.filter(n=>!cerrado(con[n]));cur=con[g]?g:ab.length?ab.sort((a,b)=>Date.parse(con[a].cierre)-Date.parse(con[b].cierre))[0]:[...ns].sort((a,b)=>Date.parse(con[b].cierre)-Date.parse(con[a].cierre))[0]||null}
+  const ms_=MS(cur);if(foco!='pres')$('pres').value=ms_?cfg.presMS:cfg.presupuesto;$('rev').checked=!!cfg.revancha;$('rev').closest('label').style.setProperty('display',ms_?'none':'flex','important');
+  for(const [k] of ADJ)$('c_'+k).closest('label').hidden=/M$|MS$/.test(k)!=ms_;
+  $('regla').textContent=ms_?'Media Semana: $15 por quiniela, hasta 3 dobles y 2 triples.':'Progol $15 y Revancha $5 por quiniela.';
+  const sel=$('concurso');sel.hidden=!ns.length;sel.innerHTML=ns.map(n=>`<option ${n==cur?'selected':''} value="${esc(n)}">${esc(nom(n))}</option>`).join('');
   $('msg').innerHTML=error?`<p class="warn">${esc(error)}</p>`:'';
   const c=con[cur];
   if(!c){$('cierre').textContent=ready.c?'Esperando el próximo concurso':error?'Sin conexión':'Cargando el concurso…';$('kpi').innerHTML='';$('act').innerHTML='';$('lista').innerHTML=ready.c?'<h2>Aún no hay quiniela</h2><p>En cuanto se publique la lista de partidos aparecerá aquí, ya analizada.</p>':'';historial();return}
   const b=B(cur),jug=b.jugada,ms=partidos(c),fin=cerrado(c);
   $('cierre').textContent=(fin?'Cerró el ':'Cierra el ')+(fecha(c.cierre,{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})||'(hora por confirmar)');
-  const a=jug||armar(ms,b.fix||{},cfg),vis=ms.filter(m=>jug?a.pk[m.id]:m.g=='P'||cfg.revancha);
+  const a=jug||armar(ms,b.fix||{},ce()),vis=ms.filter(m=>jug?a.pk[m.id]:m.g=='P'||ce().revancha);
   const uno=p=>p>0?'1 en '+Math.max(1,Math.round(1/p)).toLocaleString('es-MX'):'–';
-  $('kpi').innerHTML=`<div><b>${mx(a.costo)}</b>${jug?'jugados':'costo total'}</div><div><b>${+a.combos}${a.combosR?' + '+ +a.combosR:''}</b>${a.combosR?'quinielas Progol + Revancha':'quinielas'}</div><div><b>${uno(a.p)}</b>estimado de acertar las 14</div>`;
+  $('kpi').innerHTML=`<div><b>${mx(a.costo)}</b>${jug?'jugados':'costo total'}</div><div><b>${+a.combos}${a.combosR?' + '+ +a.combosR:''}</b>${a.combosR?'quinielas Progol + Revancha':'quinielas'}</div><div><b>${uno(a.p)}</b>estimado de acertar ${ms_?'los 9':'las 14'}</div>`;
   if(a.pasa&&!jug)$('msg').innerHTML+=`<p class="warn">Esta quiniela cuesta más que tu presupuesto. Sube el monto o quita dobles que marcaste a mano.</p>`;
   if(c.resumen)$('msg').innerHTML+=`<p>${esc(c.resumen)}</p>`;
   if(c.actualizado)$('msg').innerHTML+=`<p class="s">Último análisis: ${esc(fecha(c.actualizado,{day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}))}</p>`;
@@ -134,7 +138,7 @@ function pinta(){
   html+=`<details class="cam" data-d="cambios" ${abiertos.has('cambios')?'open':''}><summary id="scambios"><strong>Qué cambió esta semana${cs.length?` (${cs.length})`:''}</strong></summary>${cs.length?`<ul>${cs.map(({m,x})=>`<li><strong>${esc(m.local)} – ${esc(m.visitante)}</strong>${!jug&&b.fix?.[m.id]?' <span class="new">Revisa este pick: lo pusiste tú y no cambia solo.</span>':''}<br>${linea(x)}</li>`).join('')}</ul>`:'<p>Sin cambios importantes desde el primer análisis.</p>'}</details>`;
   for(const g of ['P','R']){const v=vis.filter(m=>m.g==g);if(!v.length)continue;
     const con_=v.filter(m=>res(cur,m)),ac=con_.filter(m=>a.pk[m.id].includes(res(cur,m))).length;
-    html+=`<h2 style="margin-top:22px">${g=='P'?'Progol':'Revancha'}${con_.length?`: ${ac} aciertos de ${con_.length}`:''}</h2>`;
+    html+=`<h2 style="margin-top:22px">${g=='R'?'Revancha':ms_?'Media Semana':'Progol'}${con_.length?`: ${ac} aciertos de ${con_.length}`:''}</h2>`;
     const pv=v.filter(m=>!res(cur,m)&&va(cur,m));
     if(fin&&pv.length)html+=`<p>Con los marcadores hasta ahora, vas acertando ${pv.filter(m=>a.pk[m.id].includes(va(cur,m))).length} de ${pv.length} partidos sin confirmar.</p>`;
     for(const m of v){const pk=a.pk[m.id],r=res(cur,m),mano=!jug&&b.fix?.[m.id];
@@ -157,28 +161,28 @@ function historial(){
     for(const m of partidos(con[n])){const pk=j.pk[m.id],r=res(n,m);if(!pk||!r)continue;const ok=pk.includes(r);
       for(const [o,k] of [[tp,['','Fijos','Dobles','Triples'][pk.length]],[lg,m.liga||'Otra']]){(o[k]??=[0,0])[1]++;if(ok)o[k][0]++}
       s[m.g][1]++;if(ok)s[m.g][0]++}
-    fil.push(`<div class="h"><strong>Concurso ${esc(n)}</strong><span>${s.P[1]?`Progol ${s.P[0]} de ${s.P[1]}`:'Sin resultados aún'}${s.R[1]?` · Revancha ${s.R[0]} de ${s.R[1]}`:''}</span><span>${mx(j.costo)} jugados · ${mx(+bol[n].premio||0)} ganados</span></div>`)}
+    fil.push(`<div class="h"><strong>${esc(nom(n))}</strong><span>${s.P[1]?`Aciertos: ${s.P[0]} de ${s.P[1]}`:'Sin resultados aún'}${s.R[1]?` · Revancha ${s.R[0]} de ${s.R[1]}`:''}</span><span>${mx(j.costo)} jugados · ${mx(+bol[n].premio||0)} ganados</span></div>`)}
   const bar=o=>Object.entries(o).sort((a,b)=>b[1][1]-a[1][1]).map(([k,[a,t]])=>`<div class="bar"><span>${esc(k)}</span><span><i style="width:${a/t*100}%"></i></span><span>${a} de ${t}</span></div>`).join('');
   $('hist').innerHTML=`<div class="kpi"><div><b>${mx(gas)}</b>gastado</div><div><b>${mx(gan)}</b>ganado</div><div><b>${gan<gas?'−':'+'}${mx(Math.abs(gan-gas))}</b>balance</div></div>${Object.keys(tp).length?`<p><strong>Aciertos por tipo de pick</strong></p>${bar(tp)}<p><strong>Aciertos por liga</strong></p>${bar(lg)}`:''}${fil.join('')}`}
 
 document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;edit=0;
-  if(t.dataset.k){const {m,k}=t.dataset,act=armar(partidos(con[cur]),B(cur).fix||{},cfg).pk[m];const s=K.filter(x=>(x==k)!=act.includes(x)).join('');cambiaB(b=>{b.fix??={};if(s)b.fix[m]=s;else delete b.fix[m]})}
+  if(t.dataset.k){const {m,k}=t.dataset,act=armar(partidos(con[cur]),B(cur).fix||{},ce()).pk[m];const s=K.filter(x=>(x==k)!=act.includes(x)).join('');cambiaB(b=>{b.fix??={};if(s)b.fix[m]=s;else delete b.fix[m]})}
   else if(t.dataset.auto)cambiaB(b=>{delete b.fix[t.dataset.auto]});
   else if(t.id=='limpia')cambiaB(b=>{b.fix={}});
-  else if(t.id=='jug')cambiaB(b=>{const {pk,costo,combos,combosR,p}=armar(partidos(con[cur]),b.fix||{},cfg);b.jugada={pk,costo,combos,combosR,p,fecha:new Date().toISOString()}});
+  else if(t.id=='jug')cambiaB(b=>{const {pk,costo,combos,combosR,p}=armar(partidos(con[cur]),b.fix||{},ce());b.jugada={pk,costo,combos,combosR,p,fecha:new Date().toISOString()}});
   else if(t.id=='desjug')cambiaB(b=>{delete b.jugada});
-  else if(t.id=='copia'){const a=armar(partidos(con[cur]),B(cur).fix||{},cfg),l=partidos(con[cur]).filter(m=>a.pk[m.id]).map(m=>`${m.g=='R'?'R':''}${m.n}. ${m.local} - ${m.visitante}: ${a.pk[m.id]}`);
-    try{await navigator.clipboard.writeText(`Progol ${cur} (${mx(a.costo)})\n`+l.join('\n'));t.textContent='Copiada'}catch{t.textContent='No se pudo copiar'}}});
+  else if(t.id=='copia'){const a=armar(partidos(con[cur]),B(cur).fix||{},ce()),l=partidos(con[cur]).filter(m=>a.pk[m.id]).map(m=>`${m.g=='R'?'R':''}${m.n}. ${m.local} - ${m.visitante}: ${a.pk[m.id]}`);
+    try{await navigator.clipboard.writeText(`${nom(cur)} (${mx(a.costo)})\n`+l.join('\n'));t.textContent='Copiada'}catch{t.textContent='No se pudo copiar'}}});
 document.addEventListener('toggle',e=>{const d=e.target.dataset?.d;if(d)e.target.open?abiertos.add(d):abiertos.delete(d)},true);
 document.addEventListener('focusin',e=>{if(e.target.dataset?.g)edit=1});
 document.addEventListener('focusout',e=>{if(e.target.dataset?.g)setTimeout(()=>{if(edit&&!document.activeElement?.dataset?.g){edit=0;pinta()}},300)});
 document.addEventListener('change',e=>{const t=e.target;if(!t.dataset.g)edit=0;
-  if(t.id=='concurso'){cur=t.value;pinta()}
+  if(t.id=='concurso'){cur=t.value;guardar('cur',cur);pinta();vivo()}
   else if(t.id=='premio')cambiaB(b=>{b.premio=Math.max(0,+t.value||0)});
   else if(t.dataset.g)cambiaB(b=>{b.mar??={};const x=b.mar[t.dataset.id]??=['',''];x[+t.dataset.g]=t.value===''?'':Math.min(30,Math.max(0,Math.floor(+t.value)||0))});
   else if(t.dataset.r)cambiaB(b=>{b.res??={};if(t.value)b.res[t.dataset.r]=t.value;else delete b.res[t.dataset.r]});
   else if(t.id=='rev'){cfg.revancha=t.checked;guardaCfg()}});
-document.addEventListener('input',e=>{const t=e.target,k=t.id=='pres'?'presupuesto':t.id.startsWith('c_')?t.id.slice(2):null;if(!k||t.value==='')return;cfg[k]=Math.max(0,Math.floor(+t.value)||0);guardaCfg()});
+document.addEventListener('input',e=>{const t=e.target,k=t.id=='pres'?(MS(cur)?'presMS':'presupuesto'):t.id.startsWith('c_')?t.id.slice(2):null;if(!k||t.value==='')return;cfg[k]=Math.max(0,Math.floor(+t.value)||0);guardaCfg()});
 function guardaCfg(){guardar('config',cfg);pinta()}
 const cod=()=>btoa(unescape(encodeURIComponent(JSON.stringify({b:bol,c:cfg}))));
 function restaura(t){const d=JSON.parse(decodeURIComponent(escape(atob(t.replace(/\s/g,'')))));if(!d||typeof d.b!='object'||!d.b)throw 0;
