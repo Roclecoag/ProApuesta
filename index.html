@@ -90,7 +90,7 @@ function armar(ms,fix,g){
   return {pk,costo:r.c,combos:r.x.c,combosR:r.y.c,p:r.x.p,pr:B.length?r.y.p:null,pasa:!best}}
 self.__armar=armar;
 
-const LV={};
+const LV={};let falla='',visto=0,pidiendo=0;
 function partidos(c){const f=(a,g)=>(Array.isArray(a)?a:[]).map((m,i)=>{let p={};K.forEach(k=>p[k]=Math.max(0,+m.p?.[k]||0));const s=p.L+p.E+p.V;K.forEach(k=>p[k]=s?p[k]/s:1/3);m={...m,...LV[m.espn?.id]};return {...m,p,g,n:i+1,id:g+(i+1),pick:['L','E','V','LE','EV','LV'].includes(m.pick)?m.pick:null}});return [...f(c?.progol,'P'),...f(c?.revancha,'R')]}
 const B=n=>bol[n]||{},res=(n,m)=>B(n).res?.[m.id]||(K.includes(m.resultado)?m.resultado:null);
 const mar=(n,m)=>{if(Array.isArray(m.vivo?.g))return m.vivo.g.map(Number);const x=B(n).mar?.[m.id];return Array.isArray(x)&&x[0]!==''&&x[1]!==''&&x[0]!=null&&x[1]!=null?x.map(Number):null};
@@ -125,6 +125,7 @@ function pinta(){
   if(c.resumen)$('msg').innerHTML+=`<p>${esc(c.resumen)}</p>`;
   if(c.actualizado)$('msg').innerHTML+=`<p class="s">Último análisis: ${esc(fecha(c.actualizado,{day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}))}</p>`;
   let html='';
+  if(fin&&(visto||falla))html+=falla?`<p class="warn">No llegaron los marcadores (${esc(falla)}). <button class="lk" id="reint">Intentar otra vez</button></p>`:`<p class="s">Marcadores al momento: ${esc(fecha(visto,{hour:'numeric',minute:'2-digit',second:'2-digit'}))}. Cambian solos cada 30 segundos.</p>`;
   const cs=vis.flatMap(m=>camb(m).map(x=>({m,x}))).sort((a,b)=>Date.parse(b.x.fecha)-Date.parse(a.x.fecha));
   html+=`<details class="cam" data-d="cambios" ${abiertos.has('cambios')?'open':''}><summary id="scambios"><strong>Qué cambió esta semana${cs.length?` (${cs.length})`:''}</strong></summary>${cs.length?`<ul>${cs.map(({m,x})=>`<li><strong>${esc(m.local)} – ${esc(m.visitante)}</strong>${!jug&&b.fix?.[m.id]?' <span class="new">Revisa este pick: lo pusiste tú y no cambia solo.</span>':''}<br>${linea(x)}</li>`).join('')}</ul>`:'<p>Sin cambios importantes desde el primer análisis.</p>'}</details>`;
   for(const g of ['P','R']){const v=vis.filter(m=>m.g==g);if(!v.length)continue;
@@ -136,7 +137,7 @@ function pinta(){
       const tipo=['','Fijo','Doble','Triple'][pk.length];
       html+=`<div class="m"><div class="row"><span class="n">${m.n}</span><div><div class="t">${esc(m.local)} – ${esc(m.visitante)}</div>${m.pick?`<div class="s">Pick del análisis: <strong class="new">${m.pick}</strong></div>`:''}<div class="s">En tu quiniela: ${tipo.toLowerCase()}${mano?' puesto por ti':''} · ${esc(m.liga)}${m.fecha?' · '+esc(m.fecha):''}</div>${m.marcador?`<div class="gol">Final ${esc(m.marcador)}${fin&&r?` <span class="${pk.includes(r)?'':'new'}">${pk.includes(r)?'Acertaste':'Fallaste'}</span>`:''}</div>`:''}</div>
       <div class="pk">${K.map(k=>`<button id="${m.id}${k}" data-m="${m.id}" data-k="${k}" ${jug?'disabled':''} class="${r==k?'ok':''}" aria-pressed="${pk.includes(k)}" aria-label="${NOM[k]}, ${Math.round(m.p[k]*100)} por ciento${r==k?', resultado final':''}">${k}<small>${Math.round(m.p[k]*100)}%</small></button>`).join('')}</div></div>
-      ${fin&&!r?`<div class="viv"><a href="https://www.google.com/search?q=${encodeURIComponent(m.local+' vs '+m.visitante+' marcador')}" target="_blank" rel="noopener">Ver marcador en vivo</a>${Array.isArray(m.vivo?.g)?`<strong class="gol">${+m.vivo.g[0]} – ${+m.vivo.g[1]}</strong><span class="s">${esc(m.vivo.t||'')}${m.vivo.a?' · a las '+esc(fecha(m.vivo.a,{hour:'numeric',minute:'2-digit'})):''}</span>`:Date.parse(m.espn?.hora)>Date.now()?`<span class="s">Empieza ${esc(fecha(m.espn.hora,{weekday:'long',hour:'numeric',minute:'2-digit'}))}</span>`:`<span><input id="g0${m.id}" data-g="0" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.local)}" value="${esc(b.mar?.[m.id]?.[0]??'')}"> – <input id="g1${m.id}" data-g="1" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.visitante)}" value="${esc(b.mar?.[m.id]?.[1]??'')}"></span>`}${va(cur,m)?`<span class="${pk.includes(va(cur,m))?'si':'new'}">${pk.includes(va(cur,m))?'Vas acertando':'Vas fallando'}</span>`:''}</div>`:''}
+      ${fin&&!r?`<div class="viv"><a href="https://www.google.com/search?q=${encodeURIComponent(m.local+' vs '+m.visitante+' marcador')}" target="_blank" rel="noopener">Ver marcador en vivo</a>${Array.isArray(m.vivo?.g)?`<strong class="gol">${+m.vivo.g[0]} – ${+m.vivo.g[1]}</strong><span class="s">${esc(m.vivo.t||'')}${m.vivo.a?' · a las '+esc(fecha(m.vivo.a,{hour:'numeric',minute:'2-digit'})):''}</span>`:Date.parse(m.espn?.hora)>Date.now()?`<span class="s">Empieza ${esc(fecha(m.espn.hora,{weekday:'long',hour:'numeric',minute:'2-digit'}))}</span>`:m.espn?.id&&!falla?`<span class="s">Buscando el marcador…</span>`:`<span><input id="g0${m.id}" data-g="0" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.local)}" value="${esc(b.mar?.[m.id]?.[0]??'')}"> – <input id="g1${m.id}" data-g="1" data-id="${m.id}" type="number" min="0" max="30" inputmode="numeric" aria-label="Goles de ${esc(m.visitante)}" value="${esc(b.mar?.[m.id]?.[1]??'')}"></span>${m.espn?.id?'<span class="new">El marcador no llegó. Mira el aviso de arriba.</span>':''}`}${va(cur,m)?`<span class="${pk.includes(va(cur,m))?'si':'new'}">${pk.includes(va(cur,m))?'Vas acertando':'Vas fallando'}</span>`:''}</div>`:''}
       <details data-d="${m.id}" ${abiertos.has(m.id)?'open':''}><summary id="s${m.id}">Por qué${m.datos=='baja'?' · pocos datos':''}${camb(m).length?' · <span class="new">con cambios</span>':''}</summary><p>${m.pick?`<strong>Pick ${m.pick}.</strong> `:''}${esc(m.razon||'Análisis pendiente.')}</p>${(Array.isArray(m.analisis)?m.analisis:[]).map(x=>`<p>${esc(x)}</p>`).join('')}${(Array.isArray(m.notas)?m.notas:[]).length?'<p><strong>Datos</strong></p>':''}${(Array.isArray(m.notas)?m.notas:[]).length?`<ul>${m.notas.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${camb(m).length?`<p><strong>Cambios</strong></p><ul>${camb(m).map(x=>`<li>${linea(x)}</li>`).join('')}</ul>`:''}${m.fuente?`<p class="s">Probabilidades: ${esc(m.fuente)}</p>`:''}
       ${mano?`<button class="lk" data-auto="${m.id}">Volver al pick automático</button>`:''}${fin?`<p><label for="r${m.id}">Resultado </label><select id="r${m.id}" data-r="${m.id}" style="background:var(--bg);border:1.5px solid var(--line)"><option value="">Automático</option>${K.map(k=>`<option ${b.res?.[m.id]==k?'selected':''}>${k}</option>`).join('')}</select></p>`:''}</details></div>`}}
   $('lista').innerHTML=html;
@@ -181,23 +182,24 @@ function restaura(t){const d=JSON.parse(decodeURIComponent(escape(atob(t.replace
   for(const k in DEF)if(typeof d.c?.[k]==typeof DEF[k])cfg[k]=d.c[k];
   guardar('boletos',bol);guardar('config',cfg);pinta()}
 document.addEventListener('click',async e=>{const t=e.target;
+  if(t.id=='reint'){t.textContent='Intentando…';vivo()}
   if(t.id=='respaldo'){try{await navigator.clipboard.writeText(cod());$('rmsg').textContent='Código copiado. Pégalo en tus notas.'}catch{$('codigo').value=cod();$('rmsg').textContent='Copia el código del recuadro.'}}
   if(t.id=='restaurar'){try{restaura($('codigo').value);$('codigo').value='';$('rmsg').textContent=error||'Listo, tus datos ya están en este dispositivo.'}catch{$('rmsg').textContent='Ese código no está completo. Cópialo otra vez y vuelve a intentarlo.'}}});
 
 // Marcadores en vivo: la página los pide directo a ESPN mientras está abierta.
-let pidiendo=0;
+
 async function vivo(){
   if(document.hidden||pidiendo||!con[cur])return;pidiendo=1;
   const ps=[...(con[cur].progol||[]),...(con[cur].revancha||[])].filter(m=>m.espn?.id&&!m.resultado&&!LV[m.espn.id]?.resultado&&Date.parse(m.espn.hora)<=Date.now());
-  const gr={};ps.forEach(m=>(gr[m.espn.liga+'|'+m.espn.dia]??=new Set).add(String(m.espn.id)));let cambio=0;
+  const gr={};ps.forEach(m=>(gr[m.espn.liga+'|'+m.espn.dia]??=new Set).add(String(m.espn.id)));const mal=[];
   await Promise.all(Object.entries(gr).map(async([k,ids])=>{const [l,d]=k.split('|');
-    try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${encodeURIComponent(l)}/scoreboard?dates=${encodeURIComponent(d)}`,{signal:AbortSignal.timeout?.(15000)});if(!r.ok)return;
+    try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${encodeURIComponent(l)}/scoreboard?dates=${encodeURIComponent(d)}`,{signal:AbortSignal.timeout?.(15000)});if(!r.ok)throw Error('ESPN respondió '+r.status);
       for(const e of (await r.json()).events||[]){if(!ids.has(String(e.id)))continue;
         const c=e.competitions[0].competitors,g=['home','away'].map(h=>+c.find(x=>x.homeAway==h).score),st=e.status.type;if(!g.every(Number.isInteger))continue;
         if(st.name=='STATUS_FULL_TIME')LV[e.id]={vivo:null,marcador:g.join('-'),resultado:g[0]>g[1]?'L':g[0]<g[1]?'V':'E'};
         else if(st.state=='in'&&e.status.period<=2)LV[e.id]={vivo:{g,t:st.name=='STATUS_HALFTIME'?'Medio tiempo':'En vivo '+(e.status.displayClock||''),a:new Date().toISOString()}};
-        else continue;cambio=1}}catch{}}));
-  pidiendo=0;if(cambio)pinta()}
+        }}catch(e){mal.push(e.name=='TimeoutError'?'ESPN tardó demasiado':e.name=='TypeError'?'la conexión con ESPN fue bloqueada':String(e.message).slice(0,80))}}));
+  pidiendo=0;falla=mal[0]||'';if(!falla&&ps.length)visto=Date.now();pinta()}
 
 let leido=0;
 async function datos(){
