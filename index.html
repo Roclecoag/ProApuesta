@@ -37,7 +37,7 @@ summary{cursor:pointer}header details{margin-top:16px}header .adj{display:grid;g
 .sec{background:none;border:1.5px solid var(--line);padding:0 18px;font-weight:600}
 .act{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
 .warn{color:var(--red);font-weight:600}.tint{background:var(--tint)}
-.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:8px 0}.bar i{display:block;height:18px;background:var(--ok)}.bar .x{position:relative}.bar .x u{position:absolute;top:-4px;height:26px;width:3px;margin-left:-1px;background:currentColor}#acier h3{margin:24px 0 4px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:8px 0}.bar i{display:block;height:18px;background:var(--ok)}.bar .x{position:relative}.bar .x u{position:absolute;top:-4px;height:26px;width:3px;margin-left:-1px;background:currentColor}.cat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.cat>div{display:flex;flex-direction:column}#acier .cat h3{margin:12px 0 0}.cat b{font:800 34px/1.1 "Sofia Sans Condensed",sans-serif}#acier h3{margin:24px 0 4px}
 .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;border-bottom:1px solid var(--line);padding:10px 0}
 .tint .kpi{margin-bottom:20px}
 .viv{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0 0 38px}.viv a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);color:inherit;font-weight:600;text-decoration:none}.viv input{width:52px;text-align:center;font-size:20px;font-weight:700;background:var(--bg);border:1.5px solid var(--line)}.gol{font-size:20px;font-weight:700}.mk{font-size:28px;line-height:1.1}.tm{display:inline-flex;align-items:center;gap:8px}.tm b{font-size:20px}.pill{background:var(--mark);color:#fff;font-weight:600;font-size:14px;border-radius:99px;padding:2px 10px}.viv .si{font-weight:700;color:var(--okt)}
@@ -163,24 +163,24 @@ function pinta(){
 
 // Mide el análisis en concursos ya cerrados: picks, momios (campo mom) y dobles. No depende de lo que se jugó.
 function aciertos(){
-  const T={},G={},D=[0,0,0],J=[0,0,0],fil=[];let N=0,ok=0,a=0,z=0;const dif=[];
+  const T={},G={},C={},D=[0,0,0],J=[0,0,0],fil=[];let N=0,ok=0,a=0,z=0;const dif=[];
   const sum=(o,k,h,p)=>{const x=o[k]??=[0,0,0];x[1]++;x[2]+=p;if(h)x[0]++};
   const cub=(o,m,pk,r)=>{const f=[...pk].sort((x,y)=>m.p[y]-m.p[x])[0];o[!pk.includes(r)?2:r==f?1:0]++};
-  for(const n of Object.keys(con).sort((x,y)=>Date.parse(con[y].cierre)-Date.parse(con[x].cierre))){if(!cerrado(con[n]))continue;let u=0,v=0;
+  for(const n of Object.keys(con).sort((x,y)=>Date.parse(con[y].cierre)-Date.parse(con[x].cierre))){if(!cerrado(con[n]))continue;const w={};
     for(const m of partidos(con[n])){const r=res(n,m);if(!r)continue;
       const j=B(n).jugada?.pk?.[m.id];if(j?.length>1)cub(J,m,j,r);
-      if(m.pick){const h=m.pick.includes(r),p=[...m.pick].reduce((s,k)=>s+m.p[k],0);N++;v++;if(h){ok++;u++}
+      if(m.pick){const h=m.pick.includes(r),p=[...m.pick].reduce((s,k)=>s+m.p[k],0);N++;if(h)ok++;const g=m.g=='R'?'Revancha':MS(n)?'Media Semana':'Progol';sum(C,g,h,p);sum(w,g,h,p);
         sum(T,m.pick.length>1?'Dobles':'Fijos',h,p);sum(G,m.liga||'Otra',h,p);if(m.pick.length>1)cub(D,m,m.pick,r)}
       const q=K.reduce((s,k)=>s+(+m.mom?.[k]||0),0);
       if(q&&K.every(k=>+m.mom[k]>0)&&K.some(k=>Math.abs(m.p[k]-m.mom[k]/q)>.012)){const d=Math.log(Math.max(.001,m.p[r])/(m.mom[r]/q));dif.push(d);if(d>0)a++;else z++}}
-    if(v)fil.push(`<div class="h"><strong>${esc(nom(n))}</strong><span>${u} de ${v} picks acertados</span></div>`)}
+    if(Object.keys(w).length)fil.push(`<div class="h"><strong>${esc(nom(n))}</strong><span>${MS(n)?`${w['Media Semana'][0]} de ${w['Media Semana'][1]}`:Object.entries(w).map(([k,x])=>`${k} ${x[0]} de ${x[1]}`).join(' · ')}</span></div>`)}
   if(!N){$('acier').innerHTML='<p>Aquí verás qué tan bien van los análisis en cuanto haya resultados finales.</p>';return}
   const bar=o=>Object.entries(o).sort((x,y)=>y[1][1]-x[1][1]).map(([k,[h,t,p]])=>`<div class="bar"><span>${esc(k)}</span><span class="x"><i style="width:${h/t*100}%"></i><u style="left:${p/t*100}%"></u></span><span>${h} de ${t}</span></div>`).join('');
   const nd=dif.length,me=dif.reduce((s,x)=>s+x,0)/(nd||1),se=Math.sqrt(dif.reduce((s,x)=>s+(x-me)**2,0)/Math.max(1,nd-1)/(nd||1)),t=se?me/se:0;
   const ver=nd<30?`Aún es pronto: hacen falta unos 30 partidos con ajuste y llevamos ${nd}.`:t>2?'Nuestros ajustes van mejor que los momios.':t<-2?'Habría sido mejor seguir los momios tal cual.':'Por ahora no hay diferencia clara entre los dos.';
   const dob=o=>`<ul><li><strong>Sirvieron: ${o[0]}.</strong> No salió el favorito, pero lo teníamos cubierto.</li><li><strong>Dinero de más: ${o[1]}.</strong> Bastaba con el favorito.</li><li><strong>Fallaron: ${o[2]}.</strong> Salió lo que no cubrimos.</li></ul>`;
-  $('acier').innerHTML=`<div class="kpi"><div><b>${ok} de ${N}</b>picks acertados</div><div><b>${Math.round(ok/N*100)}%</b>de acierto</div><div><b>${Math.round(Object.values(T).reduce((s,x)=>s+x[2],0)/N*100)}%</b>lo que esperábamos</div></div>
-  ${N<100?`<p class="warn">Son solo ${N} partidos. Con menos de 100, una buena o mala racha puede ser suerte.</p>`:''}
+  $('acier').innerHTML=`<div class="cat">${['Progol','Revancha','Media Semana'].filter(k=>C[k]).map(k=>{const [h,t,p]=C[k];return `<div><h3>${k}</h3><b>${h} de ${t}</b><span>picks acertados</span><span class="s">${Math.round(h/t*100)}% de acierto; esperábamos ${Math.round(p/t*100)}%</span></div>`}).join('')}</div>
+  ${N<100?`<p class="warn">Son solo ${N} partidos en total. Con menos de 100, una buena o mala racha puede ser suerte.</p>`:''}
   <h3>Fijos y dobles</h3><p class="s">La raya marca lo que esperábamos acertar.</p>${bar(T)}
   <h3>¿Le ganamos a los momios?</h3>${nd?`<p>Movimos los momios en ${nd} partidos: en ${a} el cambio ayudó y en ${z} estorbó. <strong>${ver}</strong></p>`:'<p>Todavía no termina ningún partido en el que hayamos movido los momios.</p>'}
   <h3>Dobles del análisis</h3>${D.some(x=>x)?dob(D):'<p>Sin dobles terminados.</p>'}${J.some(x=>x)?`<h3>Dobles y triples que jugaste</h3>${dob(J)}`:''}
