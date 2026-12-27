@@ -163,11 +163,11 @@ function pinta(){
 
 // Mide el análisis en concursos ya cerrados: picks, momios (campo mom) y dobles. No depende de lo que se jugó.
 function aciertos(){
-  const T={},G={},C={},D=[0,0,0],J=[0,0,0],fil=[];let N=0,ok=0,a=0,z=0;const dif=[];
+  const T={},G={},C={},F={},D=[0,0,0],J=[0,0,0],fil=[];let N=0,ok=0,a=0,z=0;const dif=[];
   const sum=(o,k,h,p)=>{const x=o[k]??=[0,0,0];x[1]++;x[2]+=p;if(h)x[0]++};
   const cub=(o,m,pk,r)=>{const f=[...pk].sort((x,y)=>m.p[y]-m.p[x])[0];o[!pk.includes(r)?2:r==f?1:0]++};
   for(const n of Object.keys(con).sort((x,y)=>Date.parse(con[y].cierre)-Date.parse(con[x].cierre))){if(!cerrado(con[n]))continue;const w={};
-    for(const m of partidos(con[n])){const r=res(n,m);if(!r)continue;
+    for(const m of partidos(con[n])){const r=res(n,m);if(!r){const g=m.g=='R'?'Revancha':MS(n)?'Media Semana':'Progol';F[g]=(F[g]||0)+1;continue}
       const j=B(n).jugada?.pk?.[m.id];if(j?.length>1)cub(J,m,j,r);
       if(m.pick){const h=m.pick.includes(r),p=[...m.pick].reduce((s,k)=>s+m.p[k],0);N++;if(h)ok++;const g=m.g=='R'?'Revancha':MS(n)?'Media Semana':'Progol';sum(C,g,h,p);sum(w,g,h,p);
         sum(T,m.pick.length>1?'Dobles':'Fijos',h,p);sum(G,m.liga||'Otra',h,p);if(m.pick.length>1)cub(D,m,m.pick,r)}
@@ -179,7 +179,7 @@ function aciertos(){
   const nd=dif.length,me=dif.reduce((s,x)=>s+x,0)/(nd||1),se=Math.sqrt(dif.reduce((s,x)=>s+(x-me)**2,0)/Math.max(1,nd-1)/(nd||1)),t=se?me/se:0;
   const ver=nd<30?`Aún es pronto: hacen falta unos 30 partidos con ajuste y llevamos ${nd}.`:t>2?'Nuestros ajustes van mejor que los momios.':t<-2?'Habría sido mejor seguir los momios tal cual.':'Por ahora no hay diferencia clara entre los dos.';
   const dob=o=>`<ul><li><strong>Sirvieron: ${o[0]}.</strong> No salió el favorito, pero lo teníamos cubierto.</li><li><strong>Dinero de más: ${o[1]}.</strong> Bastaba con el favorito.</li><li><strong>Fallaron: ${o[2]}.</strong> Salió lo que no cubrimos.</li></ul>`;
-  $('acier').innerHTML=`<div class="cat">${['Progol','Revancha','Media Semana'].filter(k=>C[k]).map(k=>{const [h,t,p]=C[k];return `<div><h3>${k}</h3><b>${h} de ${t}</b><span>picks acertados</span><span class="s">${Math.round(h/t*100)}% de acierto; esperábamos ${Math.round(p/t*100)}%</span></div>`}).join('')}</div>
+  $('acier').innerHTML=`<div class="cat">${['Progol','Revancha','Media Semana'].filter(k=>C[k]).map(k=>{const [h,t,p]=C[k];return `<div><h3>${k}</h3><b>${h} de ${t}</b><span>${F[k]?`acertados; ${F[k]==1?'falta 1 partido':`faltan ${F[k]} partidos`} por terminar`:'picks acertados'}</span><span class="s">${Math.round(h/t*100)}% de acierto; esperábamos ${Math.round(p/t*100)}%</span></div>`}).join('')}</div>
   ${N<100?`<p class="warn">Son solo ${N} partidos en total. Con menos de 100, una buena o mala racha puede ser suerte.</p>`:''}
   <h3>Fijos y dobles</h3><p class="s">La raya marca lo que esperábamos acertar.</p>${bar(T)}
   <h3>¿Le ganamos a los momios?</h3>${nd?`<p>Movimos los momios en ${nd} partidos: en ${a} el cambio ayudó y en ${z} estorbó. <strong>${ver}</strong></p>`:'<p>Todavía no termina ningún partido en el que hayamos movido los momios.</p>'}
