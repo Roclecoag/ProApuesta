@@ -2,7 +2,7 @@
  "numero": 828,
  "tipo": "MS",
  "cierre": "2026-12-29T13:00:00-06:00",
- "actualizado": "2026-12-27T18:46:40Z",
+ "actualizado": "2026-12-27T23:42:25Z",
  "resumen": "Los 9 son partidos de liga. Los más confiables son Benfica y Manchester City. Tottenham–Brighton, Aston Villa–Liverpool y Kilmarnock–Falkirk son los más parejos. El orden ya coincide en dos páginas de pronósticos, no en la oficial: dale una última revisada con tu boleto.",
  "progol": [
   {
@@ -224,12 +224,12 @@
    "liga": "Premier League",
    "fecha": "30 dic",
    "p": {
-    "L": 24.1,
-    "E": 23.5,
+    "L": 24.3,
+    "E": 23.4,
     "V": 52.3
    },
    "pick": "V",
-   "fuente": "DraftKings vía ESPN (momios 3.90 / 4.00 / 1.80)",
+   "fuente": "DraftKings vía ESPN (momios 3.95 / 4.10 / 1.83)",
    "razon": "Brentford es más sólido y casi no pierde fuera.",
    "analisis": [
     "Brentford va primero: perdió solo 1 de 8 salidas y goleó 4-0 al United en su cancha. Además recupera a su portero Kelleher, que ya cumplió su suspensión.",
@@ -284,8 +284,8 @@
     "hora": "2026-12-30T19:30Z"
    },
    "mom": {
-    "L": 24.1,
-    "E": 23.5,
+    "L": 24.3,
+    "E": 23.4,
     "V": 52.3
    }
   },
@@ -295,26 +295,26 @@
    "liga": "Premier League",
    "fecha": "30 dic",
    "p": {
-    "L": 26.3,
-    "E": 25.2,
-    "V": 48.5
+    "L": 24.1,
+    "E": 28.5,
+    "V": 47.4
    },
-   "pick": "LV",
-   "fuente": "DraftKings vía ESPN (momios 3.60 / 3.75 / 1.95)",
-   "razon": "Bournemouth es mejor, pero llega sin ganar; en estos partidos casi siempre gana uno de los dos, así que se cubre a Palace y no el empate.",
+   "pick": "EV",
+   "fuente": "DraftKings vía ESPN (momios 3.60 / 3.75 / 2.00); ajuste mío de 3 puntos a favor del empate por las bajas de Palace y sus 3 empates en 4 partidos",
+   "razon": "Bournemouth es mejor, pero lleva 5 sin ganar; Palace ya no pierde fácil, aunque le faltan delanteros para ganar. Se cubre el empate.",
    "analisis": [
-    "V va primero porque Palace es de los peores locales, con 2 triunfos y 5 derrotas, y perdió a su goleador Mateta por varias semanas.",
-    "Cubro a Palace porque Bournemouth no gana hace 5 partidos y perdió 4 de 8 fuera. No cubro el empate porque Palace no ha empatado en casa y Bournemouth solo empató 1 de 8 salidas. Los momios también ponen el triunfo de Palace un poco arriba del empate.",
-    "Tres de sus últimos 4 duelos fueron empate, pero pesa poco: los dos cambiaron de técnico. Palace mejora con Thomas Frank, con 1 triunfo y 2 empates en sus últimos 3. El riesgo es justo que se repita el empate."
+    "V va primero porque Bournemouth tiene 10 puntos más y Palace es de los peores locales, con 2 triunfos, 1 empate y 5 derrotas. Además, Palace sigue sin su goleador, Mateta.",
+    "Cubro el empate porque Palace cambió: empató 3 de sus últimos 4 y hoy le sacó el 1-1 al líder Arsenal. Pero lo hizo aguantando, con un solo tiro a gol en todo el partido, y tampoco tuvo a Sarr. Le alcanza para no perder; para ganar le falta ataque. Bournemouth tampoco llega fino: lleva 5 sin ganar, con 2 empates.",
+    "Tres de sus últimos 4 duelos fueron empate, aunque pesa poco porque los dos cambiaron de técnico. El riesgo es el triunfo de Palace: le ganó a Manchester United en casa hace poco, Bournemouth perdió 4 de 8 salidas y las casas de apuestas ven casi igual el empate y la victoria local."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Palace es 19.º (12 pts), en descenso; Bournemouth es 12.º (23).",
-    "Forma: Palace 1-2-3 en los últimos 6; Bournemouth 1-2-3.",
-    "Localía: Palace 2-0-5 en casa, 17 goles en contra.",
+    "Necesidad: Palace es 19.º (13 pts), en descenso; Bournemouth es 12.º (23).",
+    "Forma: Palace 1-3-2 en los últimos 6; Bournemouth 1-2-3.",
+    "Localía: Palace 2-1-5 en casa, 12 goles a favor y 18 en contra.",
     "Visitante: Bournemouth 3-1-4 fuera.",
     "Historial: Bournemouth ganó 3-0 en mayo de 2026; antes, 3-3, 0-0 y 0-0.",
-    "Bajas de Palace: Mateta y Chilwell; Strand Larsen en duda.",
+    "Bajas de Palace: Mateta y Chilwell; Sarr, fuera hoy por la ingle, en duda. Strand Larsen ya volvió y entró de cambio.",
     "Bajas de Bournemouth: Toth, Juanlu, Araujo y Milosavljevic; Scott ya estuvo disponible el 26 de diciembre."
    ],
    "datos": "alta",
@@ -346,6 +346,20 @@
       "E": 25.2,
       "V": 48.5
      }
+    },
+    {
+     "fecha": "2026-12-27T23:42:25Z",
+     "texto": "Palace empató 1-1 con Arsenal: 3 empates en 4 partidos, pero con un solo tiro a gol y sin Mateta ni Sarr. Ahora el empate pesa más que su triunfo. El pick pasó de LV a EV.",
+     "antes": {
+      "L": 26.3,
+      "E": 25.2,
+      "V": 48.5
+     },
+     "ahora": {
+      "L": 24.1,
+      "E": 28.5,
+      "V": 47.4
+     }
     }
    ],
    "espn": {
@@ -355,9 +369,9 @@
     "hora": "2026-12-30T19:30Z"
    },
    "mom": {
-    "L": 26.3,
-    "E": 25.2,
-    "V": 48.5
+    "L": 26.6,
+    "E": 25.5,
+    "V": 47.9
    }
   },
   {
@@ -371,7 +385,7 @@
     "V": 37.5
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN (momios 2.60 / 3.85 / 2.40); ajuste mío menor porque los dos empatan seguido en esta situación",
+   "fuente": "DraftKings vía ESPN (momios 2.65 / 3.95 / 2.45); ajuste mío menor porque los dos empatan seguido en esta situación",
    "razon": "Están parejos: Villa llega en gran momento y Liverpool es fuerte fuera.",
    "analisis": [
     "Liverpool va arriba por muy poco porque es sólido de visita, con 4 triunfos y 1 derrota en 8, y tiene a Isak con 7 goles. Pero viene de empatar 1-1 con Hull.",
@@ -426,8 +440,8 @@
     "hora": "2026-12-30T20:15Z"
    },
    "mom": {
-    "L": 36.2,
-    "E": 24.5,
+    "L": 36.3,
+    "E": 24.4,
     "V": 39.3
    }
   },
@@ -484,7 +498,7 @@
     "V": 31
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN (momios 2.15 / 3.50 / 3.05); ajuste mío menor por la mala localía de Aberdeen",
+   "fuente": "DraftKings vía ESPN (momios 2.15 / 3.55 / 3.10); ajuste mío menor por la mala localía de Aberdeen",
    "razon": "Aberdeen llega mejor, pero pierde mucho en casa: se cubre el triunfo de Motherwell antes que el empate.",
    "analisis": [
     "L va primero porque Aberdeen cortó su mala racha al ganar 3-2 en St Johnstone, y porque Motherwell ganó solo 1 de 10 fuera. Aberdeen además le ganó 4-0 en septiembre y también el último en su cancha.",
@@ -539,9 +553,9 @@
     "hora": "2026-12-30T19:45Z"
    },
    "mom": {
-    "L": 43.1,
-    "E": 26.5,
-    "V": 30.4
+    "L": 43.5,
+    "E": 26.3,
+    "V": 30.2
    }
   },
   {
@@ -555,10 +569,10 @@
     "V": 31
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN (momios 1.87 / 3.75 / 3.65); ajuste mío de casi 8 puntos menos a Kilmarnock por su mala localía y el historial",
+   "fuente": "DraftKings vía ESPN (momios 1.95 / 3.75 / 3.45); ajuste mío de unos 6 puntos menos a Kilmarnock por su mala localía y el historial",
    "razon": "Kilmarnock va arriba solo por los momios; los datos lo contradicen, y Falkirk le ha ganado los últimos 4.",
    "analisis": [
-    "L va primero porque los momios ponen a Kilmarnock adelante, con 50%, y porque Falkirk lleva 6 sin ganar, tras perder 1-0 con Dundee United. No es un favorito confiable: acaba de perder 4-1 en casa con Rangers, y ahí solo ganó 2 de 10, con 26 goles en contra.",
+    "L va primero porque los momios ponen a Kilmarnock adelante, con 48%, y porque Falkirk lleva 6 sin ganar, tras perder 1-0 con Dundee United. No es un favorito confiable: acaba de perder 4-1 en casa con Rangers, y ahí solo ganó 2 de 10, con 26 goles en contra.",
     "Cubro a Falkirk y no el empate porque le ganó los últimos 4, incluido un 3-0 en octubre, y conserva a McGlynn y a su goleador Murrell, con 9. Además, Kilmarnock pierde mucho más de lo que empata en casa: 6 derrotas y 2 empates.",
     "El empate no está lejos: Falkirk empató 3 de sus últimos 6. Los tres resultados son posibles, así que es buen candidato a triple."
    ],
@@ -624,9 +638,9 @@
     "hora": "2026-12-30T19:45Z"
    },
    "mom": {
-    "L": 49.7,
-    "E": 24.8,
-    "V": 25.5
+    "L": 47.9,
+    "E": 25.0,
+    "V": 27.1
    }
   }
  ],
