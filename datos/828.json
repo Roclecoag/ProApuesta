@@ -2,7 +2,7 @@
  "numero": 828,
  "tipo": "MS",
  "cierre": "2026-12-29T13:00:00-06:00",
- "actualizado": "2026-12-27T00:36:42Z",
+ "actualizado": "2026-12-27T00:38:16Z",
  "resumen": "Los 9 son partidos de liga. Los más confiables son Benfica y Manchester City. Tottenham–Brighton, Aston Villa–Liverpool y Kilmarnock–Falkirk son los más parejos. El orden de los partidos sale de una sola fuente: compáralo con tu boleto antes de comprar.",
  "progol": [
   {
@@ -68,12 +68,12 @@
    "liga": "Premier League",
    "fecha": "29 dic",
    "p": {
-    "L": 34.9,
-    "E": 27.3,
-    "V": 37.7
+    "L": 33.6,
+    "E": 28.1,
+    "V": 38.3
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN (momios 2.70 / 3.45 / 2.50)",
+   "fuente": "DraftKings vía ESPN (momios 2.85 / 3.40 / 2.50)",
    "razon": "Está casi igual para los dos, con Brighton apenas arriba: conviene cubrir ambos triunfos.",
    "analisis": [
     "Brighton va adelante porque es 2.º, con 33 puntos contra 23, y llega encendido: acaba de golear 4-0 a Fulham de visita y lleva 3 triunfos seguidos con 10 goles.",
@@ -114,9 +114,9 @@
     "hora": "2026-12-29T19:30Z"
    },
    "mom": {
-    "L": 34.9,
-    "E": 27.3,
-    "V": 37.7
+    "L": 33.6,
+    "E": 28.1,
+    "V": 38.3
    }
   },
   {
@@ -125,24 +125,24 @@
    "liga": "Premier League",
    "fecha": "29 dic",
    "p": {
-    "L": 20.6,
-    "E": 23.2,
-    "V": 56.2
+    "L": 19.9,
+    "E": 22.8,
+    "V": 57.3
    },
    "pick": "V",
-   "fuente": "DraftKings vía ESPN (momios 4.60 / 4.10 / 1.69)",
+   "fuente": "DraftKings vía ESPN (momios 4.80 / 4.20 / 1.67)",
    "razon": "City es claramente superior y Everton llega con 7 partidos sin ganar.",
    "analisis": [
-    "City va primero porque es muy superior: tiene a Haaland con 15 goles y casi todo su plantel sano. Everton perdió 2-0 en casa con Sunderland, suma 7 partidos sin ganar y la presión sobre Moyes crece.",
+    "City va primero porque es muy superior: le acaba de ganar 2-1 a Newcastle de visita, con gol de Haaland, y tiene casi todo su plantel sano. Everton perdió 2-0 en casa con Sunderland, suma 7 partidos sin ganar y la presión sobre Moyes crece.",
     "El último en esta cancha fue 3-3, en mayo, pero City era de Guardiola y ahora dirige Maresca, sin Rodri ni Bernardo Silva. Ese dato sirve solo como aviso.",
-    "El riesgo es el empate: City empató 4 de sus últimos 6 y Everton perdió solo 2 de 8 en casa. Si te sobra un doble, sería EV; si no, V."
+    "El riesgo es el empate: City empató 3 de sus últimos 6, y Haaland podría descansar porque hay muchos partidos seguidos. Everton perdió solo 2 de 8 en casa. Si te sobra un doble, sería EV; si no, V."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: City tiene 31 pts y busca a Arsenal (37); Everton es 14.º (18).",
-    "Forma: Everton 0-2-4 en los últimos 6; City 2-4-0, sin contar su partido del 26 de diciembre.",
+    "Necesidad: City es 2.º (34 pts) y busca a Arsenal (37); Everton es 14.º (18).",
+    "Forma: Everton 0-2-4 en los últimos 6; City 3-3-0.",
     "Localía: Everton 3-3-2 en casa.",
-    "Visitante: City 3-2-2 fuera, sin contar el del 26 de diciembre.",
+    "Visitante: City 4-2-2 fuera.",
     "Historial: Everton no ganó ninguno de los últimos 5: 3 triunfos de City y 2 empates.",
     "Bajas de Everton: Norgaard; Garner ya cumplió su suspensión.",
     "Bajas de City: Kovacic."
@@ -162,6 +162,20 @@
       "E": 23.2,
       "V": 56.2
      }
+    },
+    {
+     "fecha": "2026-12-27T00:38:16Z",
+     "texto": "City ganó 2-1 en Newcastle y es 2.º. Su técnico avisó que Haaland necesita descanso en estas fechas. El pick sigue en V.",
+     "antes": {
+      "L": 20.6,
+      "E": 23.2,
+      "V": 56.2
+     },
+     "ahora": {
+      "L": 19.9,
+      "E": 22.8,
+      "V": 57.3
+     }
     }
    ],
    "espn": {
@@ -171,9 +185,9 @@
     "hora": "2026-12-29T20:15Z"
    },
    "mom": {
-    "L": 20.6,
-    "E": 23.2,
-    "V": 56.2
+    "L": 19.9,
+    "E": 22.8,
+    "V": 57.3
    }
   },
   {
@@ -304,22 +318,37 @@
    "fuente": "DraftKings vía ESPN (momios 2.60 / 3.85 / 2.40); ajuste mío menor por la racha de Villa",
    "razon": "Están parejos: Villa llega en gran momento y Liverpool es fuerte fuera.",
    "analisis": [
-    "Liverpool va arriba por muy poco porque es sólido de visita, con 4 triunfos y 1 derrota en 7, y tiene a Isak con 7 goles.",
+    "Liverpool va arriba por muy poco porque es sólido de visita, con 4 triunfos y 1 derrota en 8, y tiene a Isak con 7 goles. Pero viene de empatar 1-1 con Hull.",
     "Villa llega mejor: ganó sus 3 últimos sin recibir gol, 6-0, 2-0 y 2-0, con Jackson y Alysson en 9 y 8 goles. En contra, en casa ha ganado solo 3 de 9.",
     "Villa ganó 4-2 el último aquí, en mayo, pero Liverpool ya no es el mismo: Iraola llegó por Slot. Cubro los dos triunfos; el empate, con 24%, es lo que lo haría fallar. Candidato a triple."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Liverpool es 4.º (29 pts) y Villa 5.º (28): pelean el mismo lugar.",
-    "Forma: Villa 4-2-0 en los últimos 6; Liverpool 3-2-1.",
+    "Necesidad: Liverpool es 4.º (30 pts) y Villa 5.º (28): pelean el mismo lugar.",
+    "Forma: Villa 4-2-0 en los últimos 6; Liverpool 2-3-1.",
     "Localía: Villa 3-4-2 en casa.",
-    "Visitante: Liverpool 4-2-1 fuera.",
+    "Visitante: Liverpool 4-3-1 fuera.",
     "Historial: Villa ganó 4-2 aquí en mayo de 2026; Liverpool ganó 2 de los últimos 5 y hubo 2 empates.",
     "Bajas de Villa: Onana y Goretzka; Lindelöf, cerca de volver.",
-    "Bajas de Liverpool: Bradley, Ekitike y Endo; Van Dijk y Gravenberch en duda."
+    "Bajas de Liverpool: Bradley, Ekitike y Endo; Van Dijk y Gravenberch en duda; Joe Gomez salió lastimado con Hull, sin parte médico todavía."
    ],
    "datos": "alta",
-   "cambios": [],
+   "cambios": [
+    {
+     "fecha": "2026-12-27T00:38:16Z",
+     "texto": "Liverpool empató 1-1 con Hull y Joe Gomez salió lastimado. Los momios no se movieron; el pick sigue en LV.",
+     "antes": {
+      "L": 37,
+      "E": 24.5,
+      "V": 38.5
+     },
+     "ahora": {
+      "L": 37,
+      "E": 24.5,
+      "V": 38.5
+     }
+    }
+   ],
    "espn": {
     "liga": "eng.1",
     "id": "401879194",
@@ -338,9 +367,9 @@
    "liga": "Portugal",
    "fecha": "29 dic",
    "p": {
-    "L": 56.4,
-    "E": 22.1,
-    "V": 21.5
+    "L": 56.9,
+    "E": 21.8,
+    "V": 21.3
    },
    "pick": "L",
    "fuente": "DraftKings vía ESPN (momios 1.65 / 4.20 / 4.30)",
@@ -369,9 +398,9 @@
     "hora": "2026-12-29T20:45Z"
    },
    "mom": {
-    "L": 56.4,
-    "E": 22.1,
-    "V": 21.6
+    "L": 56.9,
+    "E": 21.8,
+    "V": 21.3
    }
   },
   {
@@ -437,23 +466,23 @@
    "liga": "Escocia",
    "fecha": "30 dic",
    "p": {
-    "L": 39,
-    "E": 28,
+    "L": 37,
+    "E": 30,
     "V": 33
    },
    "pick": "LV",
-   "fuente": "Un solo medio (momios 2.05 / 3.40 / 3.30), parecido a Kalshi; ajuste mío por historial y localía",
-   "razon": "Los momios dan a Kilmarnock, pero los datos no lo respaldan: hay que cubrir a Falkirk.",
+   "fuente": "Un solo medio (momios 2.05 / 3.40 / 3.30), parecido a Kalshi; ajuste mío de 8 puntos menos a Kilmarnock por su mala localía y el historial",
+   "razon": "Kilmarnock va arriba solo por los momios; los datos lo contradicen, y Falkirk le ha ganado los últimos 4.",
    "analisis": [
-    "L va primero solo por los momios y porque Kilmarnock mejoró: ganó 3 de sus últimos 5 y estrenó técnico, David Gray, este mes. Falkirk lleva 6 sin ganar, tras perder 1-0 con Dundee United.",
-    "Pero Kilmarnock es muy mal local: 2 triunfos en 9 y 22 goles en contra. Y Falkirk le ganó los últimos 4, incluido un 3-0 en octubre. Ese historial sí pesa, porque Falkirk conserva a McGlynn y a su goleador Murrell, con 9.",
-    "Es el más dudoso del concurso, porque momios y datos no coinciden. Cubro los dos triunfos; si te alcanza, triple."
+    "L va primero únicamente porque los momios ponen a Kilmarnock adelante y porque Falkirk lleva 6 sin ganar, tras perder 1-0 con Dundee United. No es un favorito confiable: acaba de perder 4-1 en casa con Rangers, y ahí solo ganó 2 de 10, con 26 goles en contra.",
+    "Cubro a Falkirk y no el empate porque le ganó los últimos 4, incluido un 3-0 en octubre, y conserva a McGlynn y a su goleador Murrell, con 9. Además, Kilmarnock pierde mucho más de lo que empata en casa: 6 derrotas y 2 empates.",
+    "El empate no está lejos: Falkirk empató 3 de sus últimos 6. Los tres resultados son posibles; si solo puedes pagar un triple, este es el mejor candidato."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
     "Necesidad: Kilmarnock es último (18 pts); Falkirk es 5.º (27).",
-    "Forma: Kilmarnock 3-0-3 en los últimos 6, sin contar el del 26 de diciembre; Falkirk 0-3-3.",
-    "Localía: Kilmarnock 2-2-5 en casa, 13 goles a favor y 22 en contra, sin contar el del 26 de diciembre.",
+    "Forma: Kilmarnock 3-0-3 en los últimos 6; Falkirk 0-3-3.",
+    "Localía: Kilmarnock 2-2-6 en casa, 14 goles a favor y 26 en contra.",
     "Visitante: Falkirk 3-4-3 fuera.",
     "Historial: Falkirk ganó 3-0, 5-1, 1-0 y 3-1; en Kilmarnock, 1-0 en diciembre de 2025.",
     "Bajas de Kilmarnock: Stryjek, Stanger y Hugill en duda.",
@@ -472,6 +501,20 @@
      "ahora": {
       "L": 39,
       "E": 28,
+      "V": 33
+     }
+    },
+    {
+     "fecha": "2026-12-27T00:38:16Z",
+     "texto": "Kilmarnock perdió 4-1 en casa con Rangers. Baja Kilmarnock y sube el empate; el pick sigue en LV, pero es el mejor candidato a triple.",
+     "antes": {
+      "L": 39,
+      "E": 28,
+      "V": 33
+     },
+     "ahora": {
+      "L": 37,
+      "E": 30,
       "V": 33
      }
     }
