@@ -2,7 +2,7 @@
  "numero": 828,
  "tipo": "MS",
  "cierre": "2026-12-29T13:00:00-06:00",
- "actualizado": "2026-12-27T00:38:16Z",
+ "actualizado": "2026-12-27T00:46:15Z",
  "resumen": "Los 9 son partidos de liga. Los más confiables son Benfica y Manchester City. Tottenham–Brighton, Aston Villa–Liverpool y Kilmarnock–Falkirk son los más parejos. El orden de los partidos sale de una sola fuente: compáralo con tu boleto antes de comprar.",
  "progol": [
   {
@@ -253,17 +253,17 @@
    "liga": "Premier League",
    "fecha": "30 dic",
    "p": {
-    "L": 26,
-    "E": 27,
-    "V": 47
+    "L": 26.3,
+    "E": 25.2,
+    "V": 48.5
    },
-   "pick": "EV",
-   "fuente": "DraftKings vía ESPN (momios 3.60 / 3.75 / 1.95); ajuste mío menor por la mala racha de Bournemouth",
-   "razon": "Palace perdió 5 de 7 en casa y no tiene a Mateta; Bournemouth llega sin ganar.",
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN (momios 3.60 / 3.75 / 1.95)",
+   "razon": "Bournemouth es mejor, pero llega sin ganar; en estos partidos casi siempre gana uno de los dos, así que se cubre a Palace y no el empate.",
    "analisis": [
-    "V va primero porque Palace es de los peores locales: 2 triunfos y 5 derrotas, y perdió a su goleador Mateta por varias semanas.",
-    "Agrego la E porque Bournemouth no gana hace 5 partidos de liga, y 3 de los últimos 4 duelos entre ellos fueron empate.",
-    "El historial vale a medias: los dos cambiaron de técnico. Palace tiene a Thomas Frank desde noviembre y va mejorando, con 1 triunfo y 2 empates en los últimos 3. Bournemouth tiene a Marco Rose en lugar de Iraola. El riesgo es que Palace siga subiendo."
+    "V va primero porque Palace es de los peores locales, con 2 triunfos y 5 derrotas, y perdió a su goleador Mateta por varias semanas.",
+    "Cubro a Palace porque Bournemouth no gana hace 5 partidos y perdió 4 de 8 fuera. No cubro el empate porque Palace no ha empatado en casa y Bournemouth solo empató 1 de 8 salidas. Los momios también ponen el triunfo de Palace un poco arriba del empate.",
+    "Tres de sus últimos 4 duelos fueron empate, pero pesa poco: los dos cambiaron de técnico. Palace mejora con Thomas Frank, con 1 triunfo y 2 empates en sus últimos 3. El riesgo es justo que se repita el empate."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -290,6 +290,20 @@
       "E": 27,
       "V": 47
      }
+    },
+    {
+     "fecha": "2026-12-27T00:46:15Z",
+     "texto": "Revisión de coherencia: Palace no ha empatado en casa y Bournemouth casi no empata fuera, así que el triunfo local es más probable que el empate. El pick pasó de EV a LV.",
+     "antes": {
+      "L": 26,
+      "E": 27,
+      "V": 47
+     },
+     "ahora": {
+      "L": 26.3,
+      "E": 25.2,
+      "V": 48.5
+     }
     }
    ],
    "espn": {
@@ -310,17 +324,17 @@
    "liga": "Premier League",
    "fecha": "30 dic",
    "p": {
-    "L": 37,
-    "E": 24.5,
-    "V": 38.5
+    "L": 35.5,
+    "E": 27,
+    "V": 37.5
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN (momios 2.60 / 3.85 / 2.40); ajuste mío menor por la racha de Villa",
+   "fuente": "DraftKings vía ESPN (momios 2.60 / 3.85 / 2.40); ajuste mío menor porque los dos empatan seguido en esta situación",
    "razon": "Están parejos: Villa llega en gran momento y Liverpool es fuerte fuera.",
    "analisis": [
     "Liverpool va arriba por muy poco porque es sólido de visita, con 4 triunfos y 1 derrota en 8, y tiene a Isak con 7 goles. Pero viene de empatar 1-1 con Hull.",
     "Villa llega mejor: ganó sus 3 últimos sin recibir gol, 6-0, 2-0 y 2-0, con Jackson y Alysson en 9 y 8 goles. En contra, en casa ha ganado solo 3 de 9.",
-    "Villa ganó 4-2 el último aquí, en mayo, pero Liverpool ya no es el mismo: Iraola llegó por Slot. Cubro los dos triunfos; el empate, con 24%, es lo que lo haría fallar. Candidato a triple."
+    "Villa ganó 4-2 el último aquí, en mayo, pero Liverpool ya no es el mismo: Iraola llegó por Slot. Cubro los dos triunfos, como marcan los momios. El riesgo es el empate: Villa empató 4 de 9 en casa y Liverpool 3 de 8 fuera. Si te alcanza, aquí conviene triple."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -346,6 +360,20 @@
       "L": 37,
       "E": 24.5,
       "V": 38.5
+     }
+    },
+    {
+     "fecha": "2026-12-27T00:46:15Z",
+     "texto": "Revisión de coherencia: los dos empatan seguido en esta situación, así que sube un poco el empate. El pick sigue en LV y es buen candidato a triple.",
+     "antes": {
+      "L": 37,
+      "E": 24.5,
+      "V": 38.5
+     },
+     "ahora": {
+      "L": 35.5,
+      "E": 27,
+      "V": 37.5
      }
     }
    ],
@@ -409,17 +437,17 @@
    "liga": "Escocia",
    "fecha": "30 dic",
    "p": {
-    "L": 39,
-    "E": 30.5,
-    "V": 30.5
+    "L": 40,
+    "E": 27.5,
+    "V": 32.5
    },
-   "pick": "LE",
-   "fuente": "DraftKings vía ESPN (momios 2.30 / 3.50 / 2.75); ajuste mío porque Motherwell empata mucho fuera y casi no gana",
-   "razon": "Los dos llegan mejor, pero Motherwell casi no gana fuera: L con cobertura de empate.",
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN (momios 2.30 / 3.50 / 2.75); ajuste mío menor",
+   "razon": "Aberdeen llega mejor, pero pierde mucho en casa: se cubre el triunfo de Motherwell antes que el empate.",
    "analisis": [
     "L va primero porque Aberdeen cortó su mala racha al ganar 3-2 en St Johnstone, y porque Motherwell ganó solo 1 de 10 fuera. Aberdeen además le ganó 4-0 en septiembre y también el último en su cancha.",
-    "Agrego la E porque Motherwell empató 5 de esas 10 salidas, la última en la cancha de Celtic: iba ganando hasta el minuto 94. Los momios ponen el triunfo de Motherwell por arriba del empate; aquí me separo un poco de ellos por ese dato.",
-    "El 4-0 pesa poco, porque Aberdeen cambió de técnico y dirige Mario Frick desde noviembre. El riesgo es la visita: Aberdeen perdió 6 de 10 en casa, con solo 8 goles."
+    "Cubro a Motherwell porque Aberdeen perdió 6 de 10 en casa y ahí solo empató 1. Motherwell viene de empatar en la cancha de Celtic, y los momios ponen su triunfo arriba del empate, 33% contra 26%.",
+    "El riesgo es el empate: Motherwell empató 5 de sus 10 salidas. El 4-0 pesa poco, porque Aberdeen cambió de técnico y dirige Mario Frick desde noviembre. Es un partido muy abierto."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -445,6 +473,20 @@
       "L": 39,
       "E": 30.5,
       "V": 30.5
+     }
+    },
+    {
+     "fecha": "2026-12-27T00:46:15Z",
+     "texto": "Revisión de coherencia: Aberdeen pierde mucho en casa y casi no empata ahí, y los momios ponen a Motherwell arriba del empate. El pick pasó de LE a LV.",
+     "antes": {
+      "L": 39,
+      "E": 30.5,
+      "V": 30.5
+     },
+     "ahora": {
+      "L": 40,
+      "E": 27.5,
+      "V": 32.5
      }
     }
    ],
