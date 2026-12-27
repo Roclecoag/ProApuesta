@@ -2,7 +2,7 @@
  "numero": 828,
  "tipo": "MS",
  "cierre": "2026-12-29T13:00:00-06:00",
- "actualizado": "2026-12-26T18:47:10Z",
+ "actualizado": "2026-12-27T00:36:42Z",
  "resumen": "Los 9 son partidos de liga. Los más confiables son Benfica y Manchester City. Tottenham–Brighton, Aston Villa–Liverpool y Kilmarnock–Falkirk son los más parejos. El orden de los partidos sale de una sola fuente: compáralo con tu boleto antes de comprar.",
  "progol": [
   {
@@ -11,30 +11,45 @@
    "liga": "Premier League",
    "fecha": "29 dic",
    "p": {
-    "L": 23,
-    "E": 29,
-    "V": 48
+    "L": 24,
+    "E": 32,
+    "V": 44
    },
    "pick": "EV",
-   "fuente": "DraftKings vía ESPN (momios 4.70 / 3.60 / 1.77); ajuste mío por la localía de Hull",
-   "razon": "Leeds es el favorito de los momios, pero Hull no ha perdido en casa: V con cobertura de empate.",
+   "fuente": "DraftKings vía ESPN (momios 4.50 / 3.60 / 1.83); ajuste mío de 8 puntos menos a Leeds por la localía de Hull y lo poco que anota Leeds fuera",
+   "razon": "Leeds es favorito por plantel, pero Hull no pierde en casa y Leeds casi no anota fuera: V con cobertura de empate.",
    "analisis": [
-    "V va primero porque Leeds tiene mejor plantel, a Calvert-Lewin con 9 goles, y Hull no tiene a su goleador, McBurnie, que lleva 7.",
-    "Pero los momios me parecen confiados. Hull no pierde en casa: 3 triunfos y 5 empates, y ahí le ganó a Brighton y a Tottenham. Leeds ganó solo 2 de 9 fuera y viene de perder 2-0 con Villa.",
-    "Sus últimos duelos fueron en segunda división, el más reciente un 3-3 en enero de 2025. Hoy los dos son otros equipos, así que pesa poco. El riesgo es que gane Hull, con 23%."
+    "V sigue primero, pero por poco margen. Leeds tiene mejor plantel, a Calvert-Lewin con 9 goles, y Hull no tiene a su goleador, McBurnie. También los momios ponen a Leeds adelante, aunque bajaron un poco después de hoy.",
+    "El empate pesa mucho aquí. Hull lleva 9 partidos en casa sin perder, con 3 triunfos y 6 empates, y le acaba de sacar el 1-1 a Liverpool. Leeds ganó solo 2 de 9 fuera y en 5 de esas salidas no metió gol.",
+    "El riesgo es que gane Hull: en su cancha ya venció a Brighton, a Tottenham y al United. No lo pongo antes que el empate porque en casa empata el doble de lo que gana. El historial es de segunda división y pesa poco."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Leeds es 6.º (27 pts) y Hull 9.º (24).",
-    "Forma: Hull 4-1-1 en los últimos 6; Leeds 3-1-2.",
-    "Localía: Hull 3-5-0 en casa, 12 goles a favor y 6 en contra.",
-    "Visitante: Leeds 2-3-4 fuera, 7 goles a favor y 10 en contra.",
+    "Necesidad: Leeds es 6.º con 27 pts y Hull tiene 25: pelean la misma zona.",
+    "Forma: Hull 3-2-1 en los últimos 6; Leeds 3-1-2.",
+    "Localía: Hull 3-6-0 en casa, 13 goles a favor y 7 en contra.",
+    "Visitante: Leeds 2-3-4 fuera, 7 goles a favor (4 en un solo partido, contra Chelsea) y 10 en contra.",
     "Historial: Leeds ganó 2 de los últimos 5 y hubo 3 empates, el último 3-3.",
     "Bajas de Hull: McBurnie, Coyle, Targett, Stroud, Matazo, Iroegbunam y Morita; Giles en duda.",
-    "Bajas de Leeds: Aaronson y Okafor; Ampadu cumplía suspensión el 26 de diciembre."
+    "Bajas de Leeds: Aaronson y Okafor; Ampadu vuelve de su suspensión; Stach y Gudmundsson en duda."
    ],
    "datos": "alta",
-   "cambios": [],
+   "cambios": [
+    {
+     "fecha": "2026-12-27T00:36:42Z",
+     "texto": "Hull empató 1-1 con Liverpool y sigue sin perder en casa; Leeds perdió 2-0 con Villa. Sube el empate y baja Leeds. El pick sigue en EV.",
+     "antes": {
+      "L": 23,
+      "E": 29,
+      "V": 48
+     },
+     "ahora": {
+      "L": 24,
+      "E": 32,
+      "V": 44
+     }
+    }
+   ],
    "espn": {
     "liga": "eng.1",
     "id": "401879190",
@@ -42,9 +57,9 @@
     "hora": "2026-12-29T19:30Z"
    },
    "mom": {
-    "L": 20.2,
-    "E": 26.3,
-    "V": 53.5
+    "L": 21.3,
+    "E": 26.6,
+    "V": 52.2
    }
   },
   {
