@@ -2,7 +2,7 @@
  "numero": 828,
  "tipo": "MS",
  "cierre": "2026-12-29T13:00:00-06:00",
- "actualizado": "2026-12-28T18:47:01Z",
+ "actualizado": "2026-12-28T23:42:00Z",
  "resumen": "Los 9 son partidos de liga. Los más confiables son Benfica y Manchester City. Tottenham–Brighton, Aston Villa–Liverpool y Kilmarnock–Falkirk son los más parejos. El orden ya coincide en dos páginas de pronósticos, no en la oficial: dale una última revisada con tu boleto.",
  "progol": [
   {
@@ -314,7 +314,7 @@
     "V": 45.5
    },
    "pick": "EV",
-   "fuente": "DraftKings vía ESPN (momios 3.35 / 3.75 / 2.10); ajuste mío de unos 2 puntos a favor del empate por las bajas de Palace y sus 3 empates en 4 partidos",
+   "fuente": "DraftKings vía ESPN (momios 3.45 / 3.80 / 2.00); ajuste mío de 3 puntos a favor del empate por las bajas de Palace y sus 3 empates en 4 partidos",
    "razon": "Bournemouth es mejor, pero lleva 5 sin ganar; Palace ya no pierde fácil, aunque le faltan delanteros para ganar. Se cubre el empate.",
    "analisis": [
     "V va primero porque Bournemouth tiene 10 puntos más y Palace es de los peores locales, con 2 triunfos, 1 empate y 5 derrotas. Además, Palace sigue sin su goleador, Mateta.",
@@ -383,9 +383,9 @@
     "hora": "2026-12-30T19:30Z"
    },
    "mom": {
-    "L": 28.7,
-    "E": 25.6,
-    "V": 45.7
+    "L": 27.5,
+    "E": 25.0,
+    "V": 47.5
    }
   },
   {
@@ -479,12 +479,12 @@
    "liga": "Portugal",
    "fecha": "29 dic",
    "p": {
-    "L": 56.9,
-    "E": 22.8,
-    "V": 20.3
+    "L": 59.0,
+    "E": 22.0,
+    "V": 19.0
    },
    "pick": "L",
-   "fuente": "DraftKings vía ESPN (momios 1.65 / 4.10 / 4.60)",
+   "fuente": "DraftKings vía ESPN (momios 1.61 / 4.30 / 5.00)",
    "razon": "Benfica no ha perdido en casa y tiene al goleador de la liga.",
    "analisis": [
     "Benfica va primero con claridad: en casa lleva 6 triunfos y 1 empate, ganó sus últimos 6 de liga y Pavlidis suma 18 goles, el doble que el mejor de Sporting. Además llega completo: su técnico confirmó hoy que todos están disponibles, incluidos Durán y Rafa.",
@@ -525,9 +525,9 @@
     "hora": "2026-12-29T20:45Z"
    },
    "mom": {
-    "L": 56.9,
-    "E": 22.8,
-    "V": 20.3
+    "L": 59.0,
+    "E": 22.0,
+    "V": 19.0
    }
   },
   {
