@@ -1,7 +1,7 @@
 {
  "numero": 2366,
  "cierre": "2027-01-01T21:00:00-06:00",
- "actualizado": "2026-12-29T18:47:31Z",
+ "actualizado": "2026-12-29T23:42:24Z",
  "resumen": "Los 21 son de liga y se juegan del 2 al 4 de enero. Los porcentajes ya son los momios de hoy, sin ajustes míos. Los más confiables son Manchester City, Brighton, Atlético y Athletic; el más parejo es Cagliari–Genoa. El orden coincide en dos páginas, no en la oficial: compáralo con tu boleto.",
  "progol": [
   {
@@ -181,22 +181,22 @@
    "liga": "Premier League",
    "fecha": "2 ene",
    "p": {
-    "L": 45.0,
-    "E": 29.1,
-    "V": 25.9
+    "L": 47.2,
+    "E": 28.6,
+    "V": 24.2
    },
    "pick": "LE",
-   "fuente": "DraftKings vía ESPN, hoy (momios 2.10 / 3.25 / 3.65), sin ajuste mío",
-   "razon": "Hull llega con muchas bajas, pero Sunderland casi no anota en casa: L con cobertura de empate.",
+   "fuente": "DraftKings vía ESPN, hoy (momios 2.00 / 3.30 / 3.90), sin ajuste mío",
+   "razon": "Hull viene de perder 5-0 y con muchas bajas, pero Sunderland casi no anota en casa: L con cobertura de empate.",
    "analisis": [
-    "L va primero porque Hull llega muy golpeado, con más de 10 ausentes y sin su goleador McBurnie, y además juega el martes con Leeds. Sunderland viene de ganar 2-0 en Everton y ya le ganó 1-0 en septiembre.",
+    "L va primero porque Hull llega muy golpeado, con más de 10 ausentes y sin su goleador McBurnie, y acaba de perder 5-0 en su casa con Leeds. Los momios subieron a Sunderland de 45% a 47%. Sunderland viene de ganar 2-0 en Everton y ya le ganó 1-0 en septiembre.",
     "Cubro el empate porque Sunderland en casa solo metió 6 goles en 8 partidos y ganó 2. También está incompleto: Xhaka y Brobbey siguen fuera. Dos equipos cortos y con poco gol dan para un partido cerrado, y los momios ponen el empate como segundo resultado, con 29%.",
-    "Los últimos 5 duelos terminaron 1-0, así que cualquier detalle lo decide. El riesgo es Hull: tiene 8 puntos más, ganó 3 de 8 salidas y venció aquí en febrero de 2025. Lo reviso después de su partido del martes."
+    "Los últimos 5 duelos terminaron 1-0, así que cualquier detalle lo decide. El riesgo es Hull: tiene 8 puntos más, ganó 3 de 8 salidas y venció aquí en febrero de 2025. Una goleada no dice todo: antes de esa, Hull llevaba 9 partidos en casa sin perder."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Sunderland es 15.º (17 pts) y Hull 9.º (25).",
-    "Forma: Sunderland 2-2-2 en los últimos 6; Hull 3-2-1.",
+    "Necesidad: Sunderland es 15.º (17 pts) y Hull 10.º (25).",
+    "Forma: Sunderland 2-2-2 en los últimos 6; Hull 2-2-2, viene de perder 5-0 con Leeds.",
     "Localía: Sunderland 2-3-3 en casa, 6 goles a favor y 10 en contra.",
     "Visitante: Hull 3-1-4 fuera, 10 goles a favor y 10 en contra.",
     "Historial: sep 2026: Sunderland 1 - Hull City 0; feb 2025: Sunderland 0 - Hull City 1; oct 2024: Hull City 0 - Sunderland 1; ene 2024: Sunderland 0 - Hull City 1.",
@@ -204,7 +204,22 @@
     "Bajas de Hull: McBurnie, Coyle, Targett, Stroud, Matazo, Iroegbunam y Morita; Mendy y Giles en duda."
    ],
    "datos": "alta",
-   "cambios": [],
+   "cambios": [
+    {
+     "fecha": "2026-12-29T23:42:24Z",
+     "texto": "Hull perdió 5-0 en casa con Leeds y los momios subieron un poco a Sunderland. El pick sigue en LE.",
+     "antes": {
+      "L": 45.0,
+      "E": 29.1,
+      "V": 25.9
+     },
+     "ahora": {
+      "L": 47.2,
+      "E": 28.6,
+      "V": 24.2
+     }
+    }
+   ],
    "espn": {
     "liga": "eng.1",
     "id": "401879178",
@@ -212,9 +227,9 @@
     "hora": "2027-01-02T15:00Z"
    },
    "mom": {
-    "L": 45.0,
-    "E": 29.1,
-    "V": 25.9
+    "L": 47.2,
+    "E": 28.6,
+    "V": 24.2
    }
   },
   {
@@ -943,14 +958,14 @@
    "fuente": "DraftKings vía ESPN, hoy (momios 1.69 / 4.10 / 4.50), sin ajuste mío",
    "razon": "Brighton casi no recibe goles en casa y Manchester United no ha ganado fuera.",
    "analisis": [
-    "L va primero con claridad. Brighton es 3.º y en casa ganó 6 de 8, con 21 goles a favor y solo 3 en contra. Viene de golear 4-0 dos veces seguidas.",
+    "L va primero con claridad. Brighton es 3.º y en casa ganó 6 de 8, con 21 goles a favor y solo 3 en contra. Lleva 6 sin perder y metió 8 goles en dos partidos antes de empatar 1-1 en Tottenham.",
     "Manchester United no ha ganado de visita: 3 empates y 6 derrotas, con 19 goles en contra. Brighton ya le ganó 3-2 en septiembre, en su propia cancha.",
-    "United ganó 3-0 aquí en mayo, pero llega en otra situación, peleando el descenso. El riesgo es el cansancio: Brighton juega el martes con Tottenham. Aun así, es de los más confiables."
+    "United ganó 3-0 aquí en mayo, pero llega en otra situación, peleando el descenso. El riesgo es el cansancio: Brighton jugó el martes con Tottenham. Aun así, es de los más confiables."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Brighton es 3.º (33 pts) y Manchester United 17.º (14).",
-    "Forma: Brighton 3-2-1 en los últimos 6; Manchester United 2-0-4.",
+    "Necesidad: Brighton es 3.º (34 pts) y Manchester United 17.º (14).",
+    "Forma: Brighton 3-3-0 en los últimos 6; Manchester United 2-0-4.",
     "Localía: Brighton 6-1-1 en casa, 21 goles a favor y 3 en contra.",
     "Visitante: Manchester United 0-3-6 fuera, 8 goles a favor y 19 en contra.",
     "Historial: sep 2026: Manchester United 2 - Brighton & Hove Albion 3; may 2026: Brighton & Hove Albion 0 - Manchester United 3; ene 2026: Manchester United 1 - Brighton & Hove Albion 2; oct 2025: Manchester United 4 - Brighton & Hove Albion 2.",
@@ -1049,30 +1064,45 @@
    "liga": "Premier League",
    "fecha": "3 ene",
    "p": {
-    "L": 58.6,
-    "E": 21.4,
-    "V": 20.0
+    "L": 57.5,
+    "E": 21.5,
+    "V": 21.0
    },
    "pick": "L",
-   "fuente": "DraftKings vía ESPN, hoy (momios 1.61 / 4.40 / 4.70), sin ajuste mío",
-   "razon": "Manchester City lleva 6 sin perder y tiene a Haaland con 16 goles; Tottenham anota poco fuera.",
+   "fuente": "DraftKings vía ESPN, hoy (momios 1.65 / 4.40 / 4.50), sin ajuste mío",
+   "razon": "Manchester City lleva 6 sin perder y es fuerte en casa; Tottenham anota poco fuera.",
    "analisis": [
-    "L va primero porque City es 2.º, lleva 6 sin perder y en casa ganó 6 de 9. Haaland suma 16 goles. Tottenham fuera solo ha metido 6 goles en 8 partidos.",
+    "L va primero porque City es 2.º, lleva 6 sin perder y en casa ganó 6 de 9. Haaland suma 16 goles, aunque City viene de un 0-0 en Everton. Tottenham fuera solo ha metido 6 goles en 8 partidos.",
     "Tottenham le ha ganado en sus dos últimas visitas, 2-0 y 4-0. Impresiona, pero pesa a medias: City era de Guardiola y ahora dirige Maresca, y a Tottenham lo lleva De Zerbi.",
-    "El riesgo es la defensa de City en casa, con 12 goles en contra en 9 partidos, y el cansancio, porque los dos juegan el martes. Si te sobra un doble, LE; si no, L."
+    "El riesgo es la defensa de City en casa, con 12 goles en contra en 9 partidos, y el cansancio, porque los dos jugaron el martes. City empató 3 de sus últimos 6 y Tottenham también 3. Si te sobra un doble, LE; si no, L."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Manchester City es 2.º (34 pts) y Tottenham 11.º (23).",
-    "Forma: Manchester City 3-3-0 en los últimos 6; Tottenham 2-2-2.",
+    "Necesidad: Manchester City es 2.º (35 pts) y Tottenham 11.º (24).",
+    "Forma: Manchester City 3-3-0 en los últimos 6; Tottenham 1-3-2.",
     "Localía: Manchester City 6-2-1 en casa, 19 goles a favor y 12 en contra.",
     "Visitante: Tottenham 2-2-4 fuera, 6 goles a favor y 9 en contra.",
     "Historial: feb 2026: Tottenham Hotspur 2 - Manchester City 2; ago 2025: Manchester City 0 - Tottenham Hotspur 2; feb 2025: Tottenham Hotspur 0 - Manchester City 1; nov 2024: Manchester City 0 - Tottenham Hotspur 4.",
     "Bajas de Manchester City: Kovacic.",
-    "Bajas de Tottenham: Xavi Simons, Odobert, Mudryk, Savio, Tosin y Dubravka; Maddison, con minutos medidos."
+    "Bajas de Tottenham: Xavi Simons, Odobert, Mudryk, Savio, Tosin y Dubravka. Tonali y Kudus se perdieron el partido del martes por enfermedad y lesión. Maddison, con minutos medidos."
    ],
    "datos": "alta",
-   "cambios": [],
+   "cambios": [
+    {
+     "fecha": "2026-12-29T23:42:24Z",
+     "texto": "City empató 0-0 en Everton y Tottenham 1-1 con Brighton. Los momios bajaron un punto a City. El pick sigue en L.",
+     "antes": {
+      "L": 58.6,
+      "E": 21.4,
+      "V": 20.0
+     },
+     "ahora": {
+      "L": 57.5,
+      "E": 21.5,
+      "V": 21.0
+     }
+    }
+   ],
    "espn": {
     "liga": "eng.1",
     "id": "401879180",
@@ -1080,9 +1110,9 @@
     "hora": "2027-01-03T16:30Z"
    },
    "mom": {
-    "L": 58.6,
-    "E": 21.4,
-    "V": 20.0
+    "L": 57.5,
+    "E": 21.5,
+    "V": 21.0
    }
   },
   {
@@ -1091,15 +1121,15 @@
    "liga": "Italia",
    "fecha": "3 ene",
    "p": {
-    "L": 29.1,
-    "E": 26.2,
-    "V": 44.7
+    "L": 28.5,
+    "E": 26.0,
+    "V": 45.5
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, hoy (momios 3.15 / 3.50 / 2.05), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, hoy (momios 3.20 / 3.50 / 2.00), sin ajuste mío",
    "razon": "Atalanta es favorita ante un Udinese muy flojo en casa, pero no aplasta de visita.",
    "analisis": [
-    "V va primero porque Udinese es de los peores locales: 1 triunfo y 6 derrotas en 8, con 17 goles en contra. Atalanta lleva 6 sin perder y Krstovic suma 11 goles. Los momios le dan 45%.",
+    "V va primero porque Udinese es de los peores locales: 1 triunfo y 6 derrotas en 8, con 17 goles en contra. Atalanta lleva 6 sin perder y Krstovic suma 11 goles. Los momios le dan 46%.",
     "Cubro a Udinese porque los momios lo ponen arriba del empate, 29% contra 26%. Viene de ganar 2-0 en Genoa, podría recuperar a Davis y ganó 1-0 el duelo de noviembre de 2025 aquí. Atalanta fuera solo ganó 2 de 7.",
     "El riesgo es el empate: Atalanta empató 3 de sus últimos 6 y antes empataron 0-0 en esta cancha. La diferencia entre L y E es corta."
    ],
@@ -1137,9 +1167,9 @@
     "hora": "2027-01-03T14:00Z"
    },
    "mom": {
-    "L": 29.1,
-    "E": 26.2,
-    "V": 44.7
+    "L": 28.5,
+    "E": 26.0,
+    "V": 45.5
    }
   }
  ]

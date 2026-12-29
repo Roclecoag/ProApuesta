@@ -102,7 +102,9 @@
     "L": 19.1,
     "E": 26.9,
     "V": 54.0
-   }
+   },
+   "marcador": "0-5",
+   "resultado": "V"
   },
   {
    "local": "Tottenham",
@@ -187,7 +189,9 @@
     "L": 28.3,
     "E": 27.5,
     "V": 44.2
-   }
+   },
+   "marcador": "1-1",
+   "resultado": "E"
   },
   {
    "local": "Everton",
@@ -258,7 +262,9 @@
     "L": 17.4,
     "E": 22.8,
     "V": 59.7
-   }
+   },
+   "marcador": "0-0",
+   "resultado": "E"
   },
   {
    "local": "Coventry",
@@ -584,7 +590,9 @@
     "L": 56.0,
     "E": 23.9,
     "V": 20.1
-   }
+   },
+   "marcador": "3-1",
+   "resultado": "L"
   },
   {
    "local": "Aberdeen",
