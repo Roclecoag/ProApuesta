@@ -1,8 +1,8 @@
 {
  "numero": 2366,
  "cierre": "2027-01-01T21:00:00-06:00",
- "actualizado": "2026-12-30T18:46:38Z",
- "resumen": "Los 21 son de liga y se juegan del 2 al 4 de enero. Los porcentajes ya son los momios de hoy, sin ajustes míos. Los más confiables son Manchester City, Brighton, Atlético y Athletic; el más parejo es Cagliari–Genoa. El orden coincide en dos páginas, no en la oficial: compáralo con tu boleto.",
+ "actualizado": "2026-12-30T23:42:43Z",
+ "resumen": "Los 21 son de liga y se juegan del 2 al 4 de enero. Los porcentajes ya son los momios de hoy, sin ajustes míos. Los más confiables son Manchester City, Atlético y Athletic; el más parejo es Cagliari–Genoa. El orden coincide en dos páginas, no en la oficial: compáralo con tu boleto.",
  "progol": [
   {
    "local": "Levante",
@@ -201,20 +201,20 @@
    },
    "pick": "LE",
    "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.05 / 3.30 / 3.95), sin ajuste mío",
-   "razon": "Hull viene de perder 5-0 y con muchas bajas, pero Sunderland casi no anota en casa: L con cobertura de empate.",
+   "razon": "Los dos vienen de perder; Hull llega con muchas bajas y Sunderland casi no anota en casa: L con cobertura de empate.",
    "analisis": [
-    "L va primero porque Hull llega muy golpeado, con más de 10 ausentes y sin su goleador McBurnie, y acaba de perder 5-0 en su casa con Leeds. Los momios subieron a Sunderland de 45% a 47%. Sunderland viene de ganar 2-0 en Everton y ya le ganó 1-0 en septiembre.",
-    "Cubro el empate porque Sunderland en casa solo metió 6 goles en 8 partidos y ganó 2. También está incompleto: Xhaka y Brobbey siguen fuera. Dos equipos cortos y con poco gol dan para un partido cerrado, y los momios ponen el empate como segundo resultado, con 29%.",
+    "L va primero porque Hull llega muy golpeado, con más de 10 ausentes y sin su goleador McBurnie, y acaba de perder 5-0 en su casa con Leeds. Los momios subieron a Sunderland de 45% a 47%. Sunderland tampoco llega bien: perdió 2-0 en Manchester United. A Hull ya le ganó 1-0 en septiembre.",
+    "Cubro el empate porque Sunderland en casa solo metió 6 goles en 8 partidos y ganó 2. También está incompleto: Xhaka y Brobbey siguen fuera, y la lesión de Brobbey es seria. Dos equipos cortos y con poco gol dan para un partido cerrado, y los momios ponen el empate como segundo resultado, con 29%.",
     "Los últimos 5 duelos terminaron 1-0, así que cualquier detalle lo decide. El riesgo es Hull: tiene 8 puntos más, ganó 3 de 8 salidas y venció aquí en febrero de 2025. Una goleada no dice todo: antes de esa, Hull llevaba 9 partidos en casa sin perder."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Sunderland es 15.º (17 pts) y Hull 10.º (25).",
-    "Forma: Sunderland 2-2-2 en los últimos 6; Hull 2-2-2, viene de perder 5-0 con Leeds.",
+    "Necesidad: Sunderland es 16.º (17 pts) y Hull 11.º (25).",
+    "Forma: Sunderland 2-2-2 en los últimos 6, viene de perder 2-0; Hull 2-2-2, viene de perder 5-0 con Leeds.",
     "Localía: Sunderland 2-3-3 en casa, 6 goles a favor y 10 en contra.",
     "Visitante: Hull 3-1-4 fuera, 10 goles a favor y 10 en contra.",
     "Historial: sep 2026: Sunderland 1 - Hull City 0; feb 2025: Sunderland 0 - Hull City 1; oct 2024: Hull City 0 - Sunderland 1; ene 2024: Sunderland 0 - Hull City 1.",
-    "Bajas de Sunderland: Xhaka y Brobbey; Le Fée también aparece como baja.",
+    "Bajas de Sunderland: Xhaka y Brobbey. Le Fée ya estuvo en la banca y Angulo cumplió su suspensión.",
     "Bajas de Hull: McBurnie, Coyle, Targett, Stroud, Matazo, Iroegbunam y Morita; Mendy y Giles en duda."
    ],
    "datos": "alta",
@@ -230,6 +230,20 @@
      "ahora": {
       "L": 47.2,
       "E": 28.6,
+      "V": 24.2
+     }
+    },
+    {
+     "fecha": "2026-12-30T23:42:43Z",
+     "texto": "Sunderland perdió 2-0 en Manchester United, pero los momios no se movieron. El pick sigue en LE.",
+     "antes": {
+      "L": 46.7,
+      "E": 29.0,
+      "V": 24.2
+     },
+     "ahora": {
+      "L": 46.7,
+      "E": 29.0,
       "V": 24.2
      }
     }
@@ -252,27 +266,27 @@
    "liga": "Premier League",
    "fecha": "2 ene",
    "p": {
-    "L": 43.3,
-    "E": 25.4,
-    "V": 31.3
+    "L": 41.4,
+    "E": 25.7,
+    "V": 32.8
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.20 / 3.75 / 3.05), sin ajuste mío",
-   "razon": "Los momios dan favorito a Bournemouth por la localía, pero Villa llega mucho mejor.",
+   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 2.30 / 3.70 / 2.90), sin ajuste mío",
+   "razon": "Bournemouth volvió a ganar y Villa viene de recibir 5, pero de visita Villa es fuerte: sigue abierto.",
    "analisis": [
-    "L va adelante por los momios, 43% contra 32%: Bournemouth perdió solo 2 de 9 en casa y le ganó 3-0 a Villa ahí mismo en octubre. Ese dato es de esta temporada, así que sí cuenta.",
-    "Cubro a Villa porque llega en mejor momento: 6 sin perder, 3 triunfos seguidos sin recibir gol y solo 1 derrota en 8 salidas. Jackson lleva 10 goles y Alysson 8. Bournemouth, en cambio, no gana hace 5.",
-    "Los dos juegan el miércoles 30, Villa con Liverpool y Bournemouth en Palace, y eso puede mover todo por cansancio o lesiones. El riesgo es el empate: Bournemouth empató 4 de 9 en casa. Lo reviso después de esos partidos."
+    "L va primero, con 41% en los momios contra 33% de Villa. Bournemouth ganó 2-0 en Palace y cortó 5 partidos sin ganar. En casa perdió solo 2 de 9 y le ganó 3-0 a Villa ahí mismo en octubre, así que ese dato sí cuenta.",
+    "Cubro a Villa porque de visita es de los mejores: 4 triunfos y 1 derrota en 8. El miércoles perdió 5-2 con Liverpool, pero iba ganando 2-0 y jugó con uno menos desde el minuto 40, así que esa goleada engaña. Mings fue expulsado y será baja; João Gomes regresa.",
+    "El riesgo es el empate: Bournemouth empató 4 de 9 en casa y Villa 3 de 8 fuera. Además Hill y Disasi, de Bournemouth, salieron golpeados de la cabeza en Palace."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Bournemouth es 12.º (23 pts) y Aston Villa 5.º (28).",
-    "Forma: Bournemouth 1-2-3 en los últimos 6; Aston Villa 4-2-0.",
+    "Necesidad: Bournemouth es 10.º (26 pts) y Aston Villa 8.º (28).",
+    "Forma: Bournemouth 1-2-3 en los últimos 6; Aston Villa 4-1-1.",
     "Localía: Bournemouth 3-4-2 en casa, 10 goles a favor y 7 en contra.",
     "Visitante: Aston Villa 4-3-1 fuera, 18 goles a favor y 12 en contra.",
     "Historial: oct 2026: AFC Bournemouth 3 - Aston Villa 0; feb 2026: AFC Bournemouth 1 - Aston Villa 1; nov 2025: Aston Villa 4 - AFC Bournemouth 0; may 2025: AFC Bournemouth 0 - Aston Villa 1.",
-    "Bajas de Bournemouth: Toth, Juanlu, Araujo y Milosavljevic.",
-    "Bajas de Aston Villa: Onana y Goretzka; Lindelöf en duda. João Gomes cumple su suspensión el miércoles."
+    "Bajas de Bournemouth: Toth, Juanlu, Araujo y Milosavljevic; Hill y Disasi, en duda por golpes en la cabeza. Truffert ya cumplió su suspensión.",
+    "Bajas de Aston Villa: Mings, expulsado con Liverpool; Onana y Goretzka, lesionados; Lindelöf en duda. João Gomes ya cumplió su suspensión."
    ],
    "datos": "alta",
    "cambios": [
@@ -289,6 +303,20 @@
       "E": 25.5,
       "V": 31.5
      }
+    },
+    {
+     "fecha": "2026-12-30T23:42:43Z",
+     "texto": "Bournemouth ganó 2-0 en Palace y Villa perdió 5-2 con Liverpool tras la expulsión de Mings. El pick sigue en LV.",
+     "antes": {
+      "L": 43.3,
+      "E": 25.4,
+      "V": 31.3
+     },
+     "ahora": {
+      "L": 41.4,
+      "E": 25.7,
+      "V": 32.8
+     }
     }
    ],
    "espn": {
@@ -298,9 +326,9 @@
     "hora": "2027-01-02T17:30Z"
    },
    "mom": {
-    "L": 43.3,
-    "E": 25.4,
-    "V": 31.3
+    "L": 41.4,
+    "E": 25.7,
+    "V": 32.8
    }
   },
   {
@@ -473,22 +501,37 @@
    "fuente": "Bet365 (momios 2.75 / 3.60 / 2.25) del 29 de diciembre o antes, sin ajuste mío",
    "razon": "Es un derbi: United está mejor y Dundee, con muchas bajas, se hace fuerte en casa.",
    "analisis": [
-    "V va primero, con 41%, porque Dundee United es 4.º, ganó 5 de 10 fuera y viene de dos triunfos por 1-0. Dundee dirige con técnico interino y tiene una lista larga de lesionados.",
+    "V va primero, con 41%, porque Dundee United es 4.º, y ganó 5 de 10 fuera, aunque acaba de perder 2-1 con Celtic. Dundee viene de caer 3-0 con Rangers, dirige con técnico interino y tiene una lista larga de lesionados. Además expulsaron a su portero, Goodman.",
     "Cubro a Dundee porque en casa ganó 5 de 10 y perdió 3, y porque ya ganó el derbi de esta temporada, 2-0 en agosto. En los derbis recientes casi siempre ganó alguien: 4 de los últimos 5.",
-    "United no tiene a Cameron, operado, y Iqbal está en duda. El riesgo es el empate: el último en esta cancha fue 2-2. Los dos juegan antes el miércoles 30, así que hay que ver cómo terminan."
+    "United no tiene a Cameron, operado, y Iqbal se perdió el partido con Celtic por una molestia. El riesgo es el empate: el último en esta cancha fue 2-2."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
     "Necesidad: Dundee es 6.º (23 pts) y Dundee United 4.º (29).",
-    "Forma: Dundee 2-0-4 en los últimos 6; Dundee United 3-0-3.",
+    "Forma: Dundee 2-0-4 en los últimos 6; Dundee United 3-0-3. Los dos perdieron el miércoles.",
     "Localía: Dundee 5-2-3 en casa, 16 goles a favor y 20 en contra.",
     "Visitante: Dundee United 5-2-3 fuera, 17 goles a favor y 14 en contra.",
     "Historial: ago 2026: Dundee United 0 - Dundee 2; abr 2026: Dundee United 3 - Dundee 0; mar 2026: Dundee 2 - Dundee United 2; ene 2026: Dundee United 0 - Dundee 1.",
-    "Bajas de Dundee: Mullen, Baccus, Ayunga y Moorhouse; Harrison, Astley y Reilly en duda.",
+    "Bajas de Dundee: Mullen, Baccus, Ayunga y Moorhouse; el portero Goodman, expulsado con Rangers; Harrison, Astley y Reilly en duda.",
     "Bajas de Dundee United: Lyall Cameron, operado, y Farrugia; Iqbal en duda."
    ],
    "datos": "alta",
-   "cambios": [],
+   "cambios": [
+    {
+     "fecha": "2026-12-30T23:42:43Z",
+     "texto": "Los dos perdieron el miércoles y Dundee se quedó sin su portero, Goodman, por expulsión. El pick sigue en LV.",
+     "antes": {
+      "L": 33.5,
+      "E": 25.6,
+      "V": 40.9
+     },
+     "ahora": {
+      "L": 33.5,
+      "E": 25.6,
+      "V": 40.9
+     }
+    }
+   ],
    "espn": {
     "liga": "sco.1",
     "id": "401878290",
@@ -515,19 +558,19 @@
    "fuente": "Bet365 vía Gainblers (momios 1.91 / 3.80 / 3.25) del 29 de diciembre o antes, sin ajuste mío",
    "razon": "Rangers es líder y manda en casa, pero los momios no lo ven tan claro: Celtic gana mucho fuera.",
    "analisis": [
-    "L va primero porque Rangers llega encendido: 6 triunfos seguidos, líder con 4 puntos de ventaja y 8 ganados de 9 en su cancha. Naderi suma 13 goles. Esta temporada ya le ganó dos veces a Celtic, 3-0 aquí y 1-0 en su casa.",
-    "Ya encontré momios y le dan 48%, menos que mi estimación. Por eso deja de ser sencillo. Cubro a Celtic, con 28%, porque ganó 7 de 9 fuera. Puede llegar sin McGregor y Johnston, y eso le resta.",
-    "El riesgo es el empate, con 24%: es un clásico y los dos anteriores aquí, en marzo, terminaron iguales. Los dos juegan antes el miércoles 30, así que lo reviso después."
+    "L va primero porque Rangers llega encendido: 6 triunfos seguidos, líder con 4 puntos de ventaja y 9 ganados de 10 en su cancha. Naderi suma 13 goles. Esta temporada ya le ganó dos veces a Celtic, 3-0 aquí y 1-0 en su casa.",
+    "Ya encontré momios y le dan 48%, menos que mi estimación. Por eso deja de ser sencillo. Cubro a Celtic, con 28%, porque ganó 8 de 10 fuera; el miércoles venció 2-1 a Dundee United. No tiene a Johnston y McGregor está en duda, y eso le resta.",
+    "El riesgo es el empate, con 24%: es un clásico y los dos anteriores aquí, en marzo, terminaron iguales. Los dos ganaron el miércoles, así que nada cambió entre ellos."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Rangers es 1.º (48 pts) y Celtic 2.º (44).",
+    "Necesidad: Rangers es 1.º (51 pts) y Celtic 2.º (47).",
     "Forma: Rangers 6-0-0 en los últimos 6; Celtic 4-1-1.",
-    "Localía: Rangers 8-0-1 en casa, 22 goles a favor y 7 en contra.",
-    "Visitante: Celtic 7-0-2 fuera, 19 goles a favor y 9 en contra.",
+    "Localía: Rangers 9-0-1 en casa, 25 goles a favor y 7 en contra.",
+    "Visitante: Celtic 8-0-2 fuera, 21 goles a favor y 10 en contra.",
     "Historial: sep 2026: Celtic 0 - Rangers 1; sep 2026: Rangers 3 - Celtic 0; may 2026: Celtic 3 - Rangers 1; mar 2026: Rangers 0 - Celtic 0.",
-    "Bajas de Rangers: Chermiti y Daniel Neil; Yokota, cerca de volver.",
-    "Bajas de Celtic: McGregor, Osmand, Baur y Johnston aparecen como bajas; Nygren y Høgh en duda."
+    "Bajas de Rangers: Chermiti, Daniel Neil y Yokota.",
+    "Bajas de Celtic: Johnston, Osmand, Baur y Tounekti; McGregor, Nygren y Høgh en duda."
    ],
    "datos": "alta",
    "cambios": [
@@ -921,15 +964,15 @@
    "liga": "España",
    "fecha": "3 ene",
    "p": {
-    "L": 48.4,
-    "E": 27.4,
-    "V": 24.2
+    "L": 49.4,
+    "E": 27.0,
+    "V": 23.6
    },
    "pick": "LE",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 1.95 / 3.45 / 3.90), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 1.91 / 3.50 / 4.00), sin ajuste mío",
    "razon": "Celta es favorito por la localía, pero no gana hace 6 y empata mucho: LE.",
    "analisis": [
-    "L va primero por jugar en casa y por los momios, que le dan 48%. No es un favorito confiable: lleva 6 partidos sin ganar y en su cancha solo ganó 2 de 9.",
+    "L va primero por jugar en casa y por los momios, que le dan 49%. No es un favorito confiable: lleva 6 partidos sin ganar y en su cancha solo ganó 2 de 9.",
     "Cubro el empate, con 27%, porque Celta empató 8 de sus 17 partidos y Deportivo 7. Los dos últimos derbis en esta cancha fueron 1-1. Son de 2016 y 2018, así que solo confirman que suele ser un partido cerrado.",
     "Celta puede llegar sin Aspas y con Borja Iglesias en duda, justo sus hombres de gol. El riesgo es Deportivo: tiene 5 puntos más y a Aubameyang con 7 goles. Si faltan los dos delanteros de Celta, hay que revisarlo."
    ],
@@ -967,9 +1010,9 @@
     "hora": "2027-01-03T20:00Z"
    },
    "mom": {
-    "L": 48.4,
-    "E": 27.4,
-    "V": 24.2
+    "L": 49.4,
+    "E": 27.0,
+    "V": 23.6
    }
   },
   {
@@ -978,22 +1021,22 @@
    "liga": "Premier League",
    "fecha": "2 ene",
    "p": {
-    "L": 57.1,
-    "E": 22.1,
-    "V": 20.7
+    "L": 54.0,
+    "E": 22.7,
+    "V": 23.3
    },
    "pick": "L",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 1.67 / 4.30 / 4.60), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 1.77 / 4.20 / 4.10), sin ajuste mío",
    "razon": "Brighton casi no recibe goles en casa y Manchester United no ha ganado fuera.",
    "analisis": [
-    "L va primero con claridad. Brighton es 3.º y en casa ganó 6 de 8, con 21 goles a favor y solo 3 en contra. Lleva 6 sin perder y metió 8 goles en dos partidos antes de empatar 1-1 en Tottenham.",
+    "L va primero, con 54% en los momios. Brighton es 3.º y en casa ganó 6 de 8, con 21 goles a favor y solo 3 en contra. Lleva 6 sin perder y metió 8 goles en dos partidos antes de empatar 1-1 en Tottenham.",
     "Manchester United no ha ganado de visita: 3 empates y 6 derrotas, con 19 goles en contra. Brighton ya le ganó 3-2 en septiembre, en su propia cancha.",
-    "United ganó 3-0 aquí en mayo, pero llega en otra situación, peleando el descenso. El riesgo es el cansancio: Brighton jugó el martes con Tottenham. Aun así, es de los más confiables."
+    "United ganó 3-0 aquí en mayo, pero llega en otra situación, apenas saliendo de la zona de descenso. Eso sí, viene de dos triunfos seguidos sin recibir gol, y por eso los momios bajaron a Brighton de 57% a 54%. El riesgo es el cansancio: Brighton jugó el martes con Tottenham. Sigue siendo favorito, pero ya no es un fijo cómodo: si te sobra un doble, aquí tiene sentido."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Brighton es 3.º (34 pts) y Manchester United 17.º (14).",
-    "Forma: Brighton 3-3-0 en los últimos 6; Manchester United 2-0-4.",
+    "Necesidad: Brighton es 3.º (34 pts) y Manchester United 15.º (17).",
+    "Forma: Brighton 3-3-0 en los últimos 6; Manchester United 3-0-3.",
     "Localía: Brighton 6-1-1 en casa, 21 goles a favor y 3 en contra.",
     "Visitante: Manchester United 0-3-6 fuera, 8 goles a favor y 19 en contra.",
     "Historial: sep 2026: Manchester United 2 - Brighton & Hove Albion 3; may 2026: Brighton & Hove Albion 0 - Manchester United 3; ene 2026: Manchester United 1 - Brighton & Hove Albion 2; oct 2025: Manchester United 4 - Brighton & Hove Albion 2.",
@@ -1015,6 +1058,20 @@
       "E": 23.1,
       "V": 21.0
      }
+    },
+    {
+     "fecha": "2026-12-30T23:42:43Z",
+     "texto": "Manchester United ganó 2-0 a Sunderland, su segundo triunfo seguido, y Brighton baja a 54%. El pick sigue en L.",
+     "antes": {
+      "L": 57.1,
+      "E": 22.1,
+      "V": 20.7
+     },
+     "ahora": {
+      "L": 54.0,
+      "E": 22.7,
+      "V": 23.3
+     }
     }
    ],
    "espn": {
@@ -1024,9 +1081,9 @@
     "hora": "2027-01-02T12:30Z"
    },
    "mom": {
-    "L": 57.1,
-    "E": 22.1,
-    "V": 20.7
+    "L": 54.0,
+    "E": 22.7,
+    "V": 23.3
    }
   },
   {
@@ -1035,26 +1092,26 @@
    "liga": "Premier League",
    "fecha": "3 ene",
    "p": {
-    "L": 51.7,
-    "E": 24.0,
-    "V": 24.3
+    "L": 53.4,
+    "E": 23.0,
+    "V": 23.6
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 1.83 / 3.95 / 3.90), sin ajuste mío",
-   "razon": "Chelsea es favorito, pero João Pedro está en duda y Newcastle ganó 5 de 8 fuera.",
+   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 1.77 / 4.10 / 4.00), sin ajuste mío",
+   "razon": "Chelsea llega goleando y es favorito, pero Newcastle ganó 5 de 8 fuera.",
    "analisis": [
-    "L va primero porque Chelsea ganó 5 de 9 en casa y viene de vencer 3-1 a Coventry. Tiene más plantel y los momios le dan 52%.",
-    "Cubro a Newcastle porque es de los mejores visitantes: 5 triunfos y 2 derrotas en 8, con un 4-1 en Brentford y un 3-0 en Ipswich hace poco. Además João Pedro, con 8 goles en 8 partidos, salió con molestia en la rodilla. Un reporte dice que el estudio no mostró daño serio, pero el club no lo confirma.",
-    "Newcastle ganó 1-0 aquí en marzo, pero Chelsea ya cambió de técnico y dirige Xabi Alonso. El riesgo es el empate, que en los momios vale lo mismo que Newcastle, 24%, y Chelsea juega antes en Ipswich."
+    "L va primero porque Chelsea ganó 5 de 9 en casa y viene de ganar 3-1 en Coventry y 4-0 en Ipswich. Tiene más plantel y los momios le dan 53%.",
+    "Cubro a Newcastle porque es de los mejores visitantes: 5 triunfos y 2 derrotas en 8, con un 4-1 en Brentford y un 3-0 en Ipswich hace poco. João Pedro, con 8 goles, no fue titular en Ipswich por cuidar la rodilla, pero no es nada serio.",
+    "Newcastle ganó 1-0 aquí en marzo, pero Chelsea ya cambió de técnico y dirige Xabi Alonso. El riesgo es el empate, que en los momios vale lo mismo que Newcastle, cerca de 23%. Newcastle viene de empatar 2-2 con Nottingham Forest."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Chelsea es 8.º (26 pts) y Newcastle 10.º (25).",
-    "Forma: Chelsea 3-1-2 en los últimos 6; Newcastle 4-0-2.",
+    "Necesidad: Chelsea es 7.º (29 pts) y Newcastle 9.º (26).",
+    "Forma: Chelsea 4-1-1 en los últimos 6; Newcastle 3-1-2.",
     "Localía: Chelsea 5-1-3 en casa, 19 goles a favor y 15 en contra.",
     "Visitante: Newcastle 5-1-2 fuera, 15 goles a favor y 10 en contra.",
     "Historial: mar 2026: Chelsea 0 - Newcastle United 1; dic 2025: Newcastle United 2 - Chelsea 2; may 2025: Newcastle United 2 - Chelsea 0; oct 2024: Newcastle United 2 - Chelsea 0.",
-    "Bajas de Chelsea: Reece James, Hato, Emegha y Anselmino; João Pedro en duda por la rodilla.",
+    "Bajas de Chelsea: Reece James, Hato, Emegha y Anselmino; João Pedro, cuidado por la rodilla, sin lesión seria.",
     "Bajas de Newcastle: Livramento, hasta algún momento de enero; Dedić y Burn, en duda; Jaouen aparece como baja."
    ],
    "datos": "media",
@@ -1072,6 +1129,20 @@
       "E": 24.2,
       "V": 24.5
      }
+    },
+    {
+     "fecha": "2026-12-30T23:42:43Z",
+     "texto": "Chelsea ganó 4-0 en Ipswich y la rodilla de João Pedro no es nada serio. Sube a 53%. El pick sigue en LV.",
+     "antes": {
+      "L": 51.7,
+      "E": 24.0,
+      "V": 24.3
+     },
+     "ahora": {
+      "L": 53.4,
+      "E": 23.0,
+      "V": 23.6
+     }
     }
    ],
    "espn": {
@@ -1081,9 +1152,9 @@
     "hora": "2027-01-03T14:00Z"
    },
    "mom": {
-    "L": 51.7,
-    "E": 24.0,
-    "V": 24.3
+    "L": 53.4,
+    "E": 23.0,
+    "V": 23.6
    }
   },
   {
@@ -1106,7 +1177,7 @@
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
-    "Necesidad: Manchester City es 2.º (35 pts) y Tottenham 11.º (24).",
+    "Necesidad: Manchester City es 2.º (35 pts) y Tottenham 12.º (24).",
     "Forma: Manchester City 3-3-0 en los últimos 6; Tottenham 1-3-2.",
     "Localía: Manchester City 6-2-1 en casa, 19 goles a favor y 12 en contra.",
     "Visitante: Tottenham 2-2-4 fuera, 6 goles a favor y 9 en contra.",
