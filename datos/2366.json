@@ -1,8 +1,8 @@
 {
  "numero": 2366,
  "cierre": "2027-01-01T21:00:00-06:00",
- "actualizado": "2026-12-30T23:42:43Z",
- "resumen": "Los 21 son de liga y se juegan del 2 al 4 de enero. Los porcentajes ya son los momios de hoy, sin ajustes míos. Los más confiables son Manchester City, Atlético y Athletic; el más parejo es Cagliari–Genoa. El orden coincide en dos páginas, no en la oficial: compáralo con tu boleto.",
+ "actualizado": "2026-12-31T18:47:05Z",
+ "resumen": "Los 21 son de liga y se juegan del 2 al 4 de enero. Los porcentajes ya son los momios del 31 de diciembre, sin ajustes míos. Los más confiables son Manchester City, Atlético y Athletic; el más parejo es Cagliari–Genoa. El orden coincide en dos páginas, no en la oficial: compáralo con tu boleto.",
  "progol": [
   {
    "local": "Levante",
@@ -10,15 +10,15 @@
    "liga": "España",
    "fecha": "2 ene",
    "p": {
-    "L": 36.7,
-    "E": 28.5,
-    "V": 34.7
+    "L": 35.9,
+    "E": 28.8,
+    "V": 35.2
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.60 / 3.35 / 2.75), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.65 / 3.30 / 2.70), sin ajuste mío",
    "razon": "Muy parejo: Levante es apenas favorito en casa y Valencia rinde mucho mejor fuera.",
    "analisis": [
-    "L va primero por poco, con 37% en los momios contra 35% de Valencia. Levante en casa sí mete goles, 18 en 8 partidos. No es un favorito confiable: lleva 6 sin ganar y recibió 19 en su cancha.",
+    "L va primero por poco, con 36% en los momios contra 35% de Valencia. Levante en casa sí mete goles, 18 en 8 partidos. No es un favorito confiable: lleva 6 sin ganar y recibió 19 en su cancha.",
     "Cubro a Valencia porque de visita es otro equipo: 4 triunfos y solo 2 derrotas en 8, cuando en su casa no ha ganado. También ganó los dos derbis de la temporada pasada, 1-0 y 2-0, aunque eso ayuda más de lo que decide. Hugo Duro ya cumplió su sanción y puede volver.",
     "El riesgo es el empate: Levante empató 7 de 17, los dos pelean abajo y un derbi así suele jugarse con miedo a perder. Si te alcanza, es buen candidato a triple."
    ],
@@ -29,7 +29,7 @@
     "Localía: Levante 2-3-3 en casa, 18 goles a favor y 19 en contra.",
     "Visitante: Valencia 4-2-2 fuera, 11 goles a favor y 8 en contra.",
     "Historial: feb 2026: Levante 0 - Valencia 2; nov 2025: Valencia 1 - Levante 0; abr 2022: Valencia 1 - Levante 1; dic 2021: Levante 3 - Valencia 4.",
-    "Bajas de Levante: Oriol Rey, Nacho Pérez y Manu Sánchez; Toljan, Mandi y Víctor García en duda.",
+    "Bajas de Levante: Manu Sánchez y Nacho Pérez; Toljan en duda. Oriol Rey puede ir convocado, pero no para todo el partido. Prpić, defensa nuevo, espera su inscripción.",
     "Bajas de Valencia: Aliou Dieng y Diego López. Hugo Duro ya cumplió su sanción."
    ],
    "datos": "alta",
@@ -70,9 +70,9 @@
     "hora": "2027-01-02T15:15Z"
    },
    "mom": {
-    "L": 36.7,
-    "E": 28.5,
-    "V": 34.7
+    "L": 35.9,
+    "E": 28.8,
+    "V": 35.2
    }
   },
   {
@@ -81,15 +81,15 @@
    "liga": "España",
    "fecha": "3 ene",
    "p": {
-    "L": 49.4,
-    "E": 24.8,
-    "V": 25.8
+    "L": 49.7,
+    "E": 24.6,
+    "V": 25.6
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 1.91 / 3.80 / 3.65), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 1.91 / 3.85 / 3.70), sin ajuste mío",
    "razon": "Villarreal gana casi siempre en su casa, pero Sevilla lleva 6 sin perder y ya ganó aquí en mayo.",
    "analisis": [
-    "L va primero porque Villarreal ganó 5 de sus últimos 6 y en esa racha metió 2 o más goles en todos. Mikautadze suma 8. En casa solo ha recibido 8 goles en 8 partidos. Los momios le dan 49%.",
+    "L va primero porque Villarreal ganó 5 de sus últimos 6 y en esa racha metió 2 o más goles en todos. Mikautadze suma 8. En casa solo ha recibido 8 goles en 8 partidos. Los momios le dan 50%.",
     "Para el segundo resultado, Sevilla y el empate están casi iguales: 26% contra 25%. Cubro a Sevilla porque lleva 6 sin perder, ganó 3-2 aquí en mayo y tiene dos puntos más en la tabla.",
     "El riesgo es el empate: Sevilla empató 3 de sus últimos 6 y 3 de 8 salidas. Cada uno pierde a un mediocampista por suspensión, Comesaña y Agoumé, así que eso se compensa."
    ],
@@ -101,7 +101,7 @@
     "Visitante: Sevilla 3-3-2 fuera, 14 goles a favor y 14 en contra.",
     "Historial: may 2026: Villarreal 2 - Sevilla 3; sep 2025: Sevilla 1 - Villarreal 2; may 2025: Villarreal 4 - Sevilla 2; ago 2024: Sevilla 1 - Villarreal 2.",
     "Bajas de Villarreal: Comesaña, suspendido; Diatta, Renato Veiga, Buchanan y Saliba, lesionados.",
-    "Bajas de Sevilla: Agoumé, suspendido; Alfon, Peque y Carmona, en duda; Marcão y Sierra ya avanzan en su recuperación."
+    "Bajas de Sevilla: Agoumé, suspendido; Alfon, Peque, Carmona y Sierra, lesionados. Una fuente también da a Isaac Romero por suspendido."
    ],
    "datos": "alta",
    "cambios": [
@@ -118,6 +118,20 @@
       "E": 24.8,
       "V": 25.8
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Una fuente da por suspendido a Isaac Romero, goleador de Sevilla con 5. Falta confirmarlo. El pick sigue en LV.",
+     "antes": {
+      "L": 49.4,
+      "E": 24.8,
+      "V": 25.8
+     },
+     "ahora": {
+      "L": 49.7,
+      "E": 24.6,
+      "V": 25.6
+     }
     }
    ],
    "espn": {
@@ -127,9 +141,9 @@
     "hora": "2027-01-03T13:00Z"
    },
    "mom": {
-    "L": 49.4,
-    "E": 24.8,
-    "V": 25.8
+    "L": 49.7,
+    "E": 24.6,
+    "V": 25.6
    }
   },
   {
@@ -138,16 +152,16 @@
    "liga": "España",
    "fecha": "3 ene",
    "p": {
-    "L": 37.8,
-    "E": 26.6,
-    "V": 35.6
+    "L": 37.4,
+    "E": 26.5,
+    "V": 36.0
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.50 / 3.55 / 2.65), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.55 / 3.60 / 2.65), sin ajuste mío",
    "razon": "Los momios los ponen casi iguales: Málaga no ha ganado en la liga y Elche lleva 6 sin ganar.",
    "analisis": [
-    "L va apenas adelante en los momios, 38% contra 36%, por jugar en casa. Es un favorito muy flojo: Málaga es último, con cero triunfos en 17 partidos, perdió sus 6 más recientes y en casa le metieron 22 goles en 8 juegos.",
-    "Por eso cubro a Elche, que fuera ha perdido solo 3 de 9. Tampoco convence: lleva 6 sin ganar. Adrián Niño, goleador de Málaga con 9, está en duda; si no juega, V gana fuerza.",
+    "L va apenas adelante en los momios, 37% contra 36%, por jugar en casa. Es un favorito muy flojo: Málaga es último, con cero triunfos en 17 partidos, perdió sus 6 más recientes y en casa le metieron 22 goles en 8 juegos.",
+    "Por eso cubro a Elche, que fuera ha perdido solo 3 de 9. Tampoco convence: lleva 6 sin ganar. Adrián Niño, goleador de Málaga con 9, ya aparece como probable titular, y eso ayuda a Málaga.",
     "El riesgo es el empate: Elche empató 4 de 9 salidas y Málaga sacó 3 empates en su cancha. El historial es de segunda división y pesa poco. No pagaría L sola aquí."
    ],
    "notas": [
@@ -157,8 +171,8 @@
     "Localía: Málaga 0-3-5 en casa, 9 goles a favor y 22 en contra.",
     "Visitante: Elche 2-4-3 fuera, 11 goles a favor y 11 en contra.",
     "Historial: may 2025: Elche 2 - Málaga 0; sep 2024: Málaga 0 - Elche 3; feb 2020: Elche 2 - Málaga 0; nov 2019: Málaga 3 - Elche 3.",
-    "Bajas de Málaga: Dotor, Calero, Murillo y Juanpe; Aarón Ochoa, baja; Diarra y Adrián Niño, en duda.",
-    "Bajas de Elche: Yago Santiago; Diangana en duda."
+    "Bajas de Málaga: Dotor, Salinas, Rafita, Dani Lorenzo, Aarón Ochoa y Lobete aparecen lesionados. Adrián Niño, probable titular.",
+    "Bajas de Elche: Bigas, Villar, Lemar y Yago Santiago."
    ],
    "datos": "alta",
    "cambios": [
@@ -175,6 +189,20 @@
       "E": 26.6,
       "V": 35.6
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Adrián Niño, goleador de Málaga, apunta a titular; Elche pierde a Bigas, Villar y Lemar. El pick sigue en LV.",
+     "antes": {
+      "L": 37.8,
+      "E": 26.6,
+      "V": 35.6
+     },
+     "ahora": {
+      "L": 37.4,
+      "E": 26.5,
+      "V": 36.0
+     }
     }
    ],
    "espn": {
@@ -184,9 +212,9 @@
     "hora": "2027-01-03T17:30Z"
    },
    "mom": {
-    "L": 37.8,
-    "E": 26.6,
-    "V": 35.6
+    "L": 37.4,
+    "E": 26.5,
+    "V": 36.0
    }
   },
   {
@@ -200,7 +228,7 @@
     "V": 24.2
    },
    "pick": "LE",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.05 / 3.30 / 3.95), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.05 / 3.30 / 3.95), sin ajuste mío",
    "razon": "Los dos vienen de perder; Hull llega con muchas bajas y Sunderland casi no anota en casa: L con cobertura de empate.",
    "analisis": [
     "L va primero porque Hull llega muy golpeado, con más de 10 ausentes y sin su goleador McBurnie, y acaba de perder 5-0 en su casa con Leeds. Los momios subieron a Sunderland de 45% a 47%. Sunderland tampoco llega bien: perdió 2-0 en Manchester United. A Hull ya le ganó 1-0 en septiembre.",
@@ -214,7 +242,7 @@
     "Localía: Sunderland 2-3-3 en casa, 6 goles a favor y 10 en contra.",
     "Visitante: Hull 3-1-4 fuera, 10 goles a favor y 10 en contra.",
     "Historial: sep 2026: Sunderland 1 - Hull City 0; feb 2025: Sunderland 0 - Hull City 1; oct 2024: Hull City 0 - Sunderland 1; ene 2024: Sunderland 0 - Hull City 1.",
-    "Bajas de Sunderland: Xhaka y Brobbey. Le Fée ya estuvo en la banca y Angulo cumplió su suspensión.",
+    "Bajas de Sunderland: Brobbey, unas tres semanas fuera, y Diarra; Xhaka, muy en duda. Sobre Angulo, las fuentes no coinciden en si sigue suspendido. Ballard y Le Fée ya volvieron.",
     "Bajas de Hull: McBurnie, Coyle, Targett, Stroud, Matazo, Iroegbunam y Morita; Mendy y Giles en duda."
    ],
    "datos": "alta",
@@ -271,10 +299,10 @@
     "V": 32.8
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 2.30 / 3.70 / 2.90), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.30 / 3.70 / 2.90), sin ajuste mío",
    "razon": "Bournemouth volvió a ganar y Villa viene de recibir 5, pero de visita Villa es fuerte: sigue abierto.",
    "analisis": [
-    "L va primero, con 41% en los momios contra 33% de Villa. Bournemouth ganó 2-0 en Palace y cortó 5 partidos sin ganar. En casa perdió solo 2 de 9 y le ganó 3-0 a Villa ahí mismo en octubre, así que ese dato sí cuenta.",
+    "L va primero, con 41% en los momios contra 33% de Villa. Bournemouth ganó 2-0 en Palace y cortó una mala racha. En casa perdió solo 2 de 9 y le ganó 3-0 a Villa ahí mismo en octubre, así que ese dato sí cuenta.",
     "Cubro a Villa porque de visita es de los mejores: 4 triunfos y 1 derrota en 8. El miércoles perdió 5-2 con Liverpool, pero iba ganando 2-0 y jugó con uno menos desde el minuto 40, así que esa goleada engaña. Mings fue expulsado y será baja; João Gomes regresa.",
     "El riesgo es el empate: Bournemouth empató 4 de 9 en casa y Villa 3 de 8 fuera. Además Hill y Disasi, de Bournemouth, salieron golpeados de la cabeza en Palace."
    ],
@@ -285,8 +313,8 @@
     "Localía: Bournemouth 3-4-2 en casa, 10 goles a favor y 7 en contra.",
     "Visitante: Aston Villa 4-3-1 fuera, 18 goles a favor y 12 en contra.",
     "Historial: oct 2026: AFC Bournemouth 3 - Aston Villa 0; feb 2026: AFC Bournemouth 1 - Aston Villa 1; nov 2025: Aston Villa 4 - AFC Bournemouth 0; may 2025: AFC Bournemouth 0 - Aston Villa 1.",
-    "Bajas de Bournemouth: Toth, Juanlu, Araujo y Milosavljevic; Hill y Disasi, en duda por golpes en la cabeza. Truffert ya cumplió su suspensión.",
-    "Bajas de Aston Villa: Mings, expulsado con Liverpool; Onana y Goretzka, lesionados; Lindelöf en duda. João Gomes ya cumplió su suspensión."
+    "Bajas de Bournemouth: Toth, Juanlu, Araujo y Milosavljevic; Hill, en duda por golpe en la cabeza. Una fuente da a Christie por suspendido.",
+    "Bajas de Aston Villa: Mings, suspendido 3 partidos; Onana y Goretzka, lesionados; Lindelöf en duda. João Gomes ya cumplió su suspensión."
    ],
    "datos": "alta",
    "cambios": [
@@ -342,7 +370,7 @@
     "V": 33.5
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.65 / 2.90 / 2.75), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.65 / 2.90 / 2.75), sin ajuste mío",
    "razon": "Los tres resultados están casi iguales: es el mejor candidato a triple del concurso.",
    "analisis": [
     "Es el más parejo de todos: 35% Cagliari, 32% empate y 33% Genoa. L va primero apenas, porque Cagliari en casa casi no recibe goles, 5 en 7 partidos, y Genoa perdió 5 de 7 salidas.",
@@ -394,16 +422,16 @@
    "liga": "Italia",
    "fecha": "3 ene",
    "p": {
-    "L": 24.7,
-    "E": 28.5,
-    "V": 46.8
+    "L": 24.0,
+    "E": 28.1,
+    "V": 47.9
    },
    "pick": "EV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 3.70 / 3.20 / 1.95), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 3.80 / 3.25 / 1.91), sin ajuste mío",
    "razon": "Juventus tiene más plantel y viene de golear a Roma; Bologna en casa empata y recibe poco.",
    "analisis": [
-    "V va primero porque Juventus llega fuerte: acaba de ganar 3-0 en la cancha de Roma. Además se espera de vuelta a Yildiz, que se perdió ese juego por gripe. Los momios también la ponen adelante, con 47%.",
-    "Cubro el empate porque Bologna no es el mismo en casa: ganó 2, empató 3 y perdió 2, con solo 8 goles. Le faltan Ferguson y Holm, y Orsolini y Dovbyk están en duda. Le alcanza para cerrar el partido más que para ganarlo.",
+    "V va primero porque Juventus llega fuerte: acaba de ganar 3-0 en la cancha de Roma. Además Yildiz ya entrena con el grupo, tras perderse ese juego por gripe. Los momios también la ponen adelante, con 48%.",
+    "Cubro el empate porque Bologna no es el mismo en casa: ganó 2, empató 3 y perdió 2, con solo 8 goles. Le faltan Ferguson y Holm, y Dovbyk está en duda. Orsolini ya entrena, pero saldría de la banca. Le alcanza para cerrar el partido más que para ganarlo.",
     "Bologna no le gana a Juventus en los últimos 5, con 3 empates. El riesgo es que Juventus es irregular: perdió en casa con Monza y 3-0 en Como, y Bologna le ganó 1-0 a Roma aquí."
    ],
    "notas": [
@@ -413,8 +441,8 @@
     "Localía: Bologna 2-3-2 en casa, 8 goles a favor y 9 en contra.",
     "Visitante: Juventus 3-2-3 fuera, 11 goles a favor y 11 en contra.",
     "Historial: abr 2026: Juventus 2 - Bologna 0; dic 2025: Bologna 0 - Juventus 1; may 2025: Bologna 1 - Juventus 1; dic 2024: Juventus 2 - Bologna 2.",
-    "Bajas de Bologna: Holm, Ferguson y Enem; Orsolini y Dovbyk en duda.",
-    "Bajas de Juventus: Thuram, Cabal, Locatelli y Grabara; se espera el regreso de Yildiz."
+    "Bajas de Bologna: Holm, Ferguson y Enem; Dovbyk en duda. Orsolini ya puede ser convocado.",
+    "Bajas de Juventus: Thuram, Cabal, Locatelli y Grabara. Yildiz ya entrena con el grupo."
    ],
    "datos": "alta",
    "cambios": [],
@@ -425,9 +453,9 @@
     "hora": "2027-01-03T19:45Z"
    },
    "mom": {
-    "L": 24.7,
-    "E": 28.5,
-    "V": 46.8
+    "L": 24.0,
+    "E": 28.1,
+    "V": 47.9
    }
   },
   {
@@ -436,15 +464,15 @@
    "liga": "Francia",
    "fecha": "2 ene",
    "p": {
-    "L": 36.3,
-    "E": 26.0,
-    "V": 37.7
+    "L": 34.6,
+    "E": 26.5,
+    "V": 38.9
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.65 / 3.70 / 2.55), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.75 / 3.60 / 2.45), sin ajuste mío",
    "razon": "Marsella gana mucho fuera, pero los momios están casi iguales y Brest pesa en casa.",
    "analisis": [
-    "V va primero por muy poco, 38% contra 36%. Marsella es 2.º y de visita ganó 5 de 7, Gouiri lleva 11 goles y el equipo viene de ganar 2-1 en Lyon. Su técnico, Genesio, espera recuperar a casi todo el grupo.",
+    "V va primero, 39% contra 35%. Marsella es 2.º y de visita ganó 5 de 7, Gouiri lleva 11 goles y el equipo viene de ganar 2-1 en Lyon. Solo le faltan Cornelius y Ulisses Garcia.",
     "Cubro a Brest porque juega en casa y venía de 4 triunfos seguidos antes de perder los dos últimos. En esta cancha le ganó a Marsella 2-0 en febrero y 1-0 en 2024, aunque también recibió un 5-1.",
     "El riesgo es el empate, con 26%. Marsella no ha empatado en 14 partidos, pero eso no quiere decir que no pueda pasar. Además vuelven del parón: Marsella volvió a entrenar apenas el 29."
    ],
@@ -456,7 +484,7 @@
     "Visitante: Marsella 5-0-2 fuera, 13 goles a favor y 7 en contra.",
     "Historial: feb 2026: Brest 2 - Marseille 0; nov 2025: Marseille 3 - Brest 0; abr 2025: Marseille 4 - Brest 1; ago 2024: Brest 1 - Marseille 5.",
     "Bajas de Brest: Diambou y Le Guen; Chardonnet ya regresó.",
-    "Bajas de Marsella: Emerson, en duda. Ulisses Garcia dice que estará listo y se espera al resto del grupo."
+    "Bajas de Marsella: Cornelius y Ulisses Garcia. El resto del grupo está disponible."
    ],
    "datos": "alta",
    "cambios": [
@@ -473,6 +501,20 @@
       "E": 25.9,
       "V": 37.8
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Marsella confirmó las bajas de Cornelius y Ulisses Garcia, pero sube a 39%. El pick sigue en LV.",
+     "antes": {
+      "L": 36.3,
+      "E": 26.0,
+      "V": 37.7
+     },
+     "ahora": {
+      "L": 34.6,
+      "E": 26.5,
+      "V": 38.9
+     }
     }
    ],
    "espn": {
@@ -482,9 +524,9 @@
     "hora": "2027-01-02T16:00Z"
    },
    "mom": {
-    "L": 36.3,
-    "E": 26.0,
-    "V": 37.7
+    "L": 34.6,
+    "E": 26.5,
+    "V": 38.9
    }
   },
   {
@@ -493,15 +535,15 @@
    "liga": "Escocia",
    "fecha": "2 ene",
    "p": {
-    "L": 33.5,
-    "E": 25.6,
-    "V": 40.9
+    "L": 31.8,
+    "E": 26.4,
+    "V": 41.7
    },
    "pick": "LV",
-   "fuente": "Bet365 (momios 2.75 / 3.60 / 2.25) del 29 de diciembre o antes, sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.95 / 3.55 / 2.25), sin ajuste mío",
    "razon": "Es un derbi: United está mejor y Dundee, con muchas bajas, se hace fuerte en casa.",
    "analisis": [
-    "V va primero, con 41%, porque Dundee United es 4.º, y ganó 5 de 10 fuera, aunque acaba de perder 2-1 con Celtic. Dundee viene de caer 3-0 con Rangers, dirige con técnico interino y tiene una lista larga de lesionados. Además expulsaron a su portero, Goodman.",
+    "V va primero, con 42%, porque Dundee United es 4.º y ganó 5 de 10 fuera, aunque acaba de perder 2-1 con Celtic. Dundee viene de caer 3-0 con Rangers, dirige con técnico interino y tiene una lista larga de lesionados. Además expulsaron a su portero, Goodman.",
     "Cubro a Dundee porque en casa ganó 5 de 10 y perdió 3, y porque ya ganó el derbi de esta temporada, 2-0 en agosto. En los derbis recientes casi siempre ganó alguien: 4 de los últimos 5.",
     "United no tiene a Cameron, operado, y Iqbal se perdió el partido con Celtic por una molestia. El riesgo es el empate: el último en esta cancha fue 2-2."
    ],
@@ -539,9 +581,9 @@
     "hora": "2027-01-02T12:30Z"
    },
    "mom": {
-    "L": 33.5,
-    "E": 25.6,
-    "V": 40.9
+    "L": 31.8,
+    "E": 26.4,
+    "V": 41.7
    }
   },
   {
@@ -550,17 +592,17 @@
    "liga": "Escocia",
    "fecha": "3 ene",
    "p": {
-    "L": 47.9,
-    "E": 24.0,
-    "V": 28.1
+    "L": 53.0,
+    "E": 24.1,
+    "V": 22.9
    },
-   "pick": "LV",
-   "fuente": "Bet365 vía Gainblers (momios 1.91 / 3.80 / 3.25) del 29 de diciembre o antes, sin ajuste mío",
-   "razon": "Rangers es líder y manda en casa, pero los momios no lo ven tan claro: Celtic gana mucho fuera.",
+   "pick": "LE",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 1.77 / 3.90 / 4.10), sin ajuste mío",
+   "razon": "Rangers es líder y manda en casa; Celtic llega con muchas bajas. El empate es el riesgo principal.",
    "analisis": [
     "L va primero porque Rangers llega encendido: 6 triunfos seguidos, líder con 4 puntos de ventaja y 9 ganados de 10 en su cancha. Naderi suma 13 goles. Esta temporada ya le ganó dos veces a Celtic, 3-0 aquí y 1-0 en su casa.",
-    "Ya encontré momios y le dan 48%, menos que mi estimación. Por eso deja de ser sencillo. Cubro a Celtic, con 28%, porque ganó 8 de 10 fuera; el miércoles venció 2-1 a Dundee United. No tiene a Johnston y McGregor está en duda, y eso le resta.",
-    "El riesgo es el empate, con 24%: es un clásico y los dos anteriores aquí, en marzo, terminaron iguales. Los dos ganaron el miércoles, así que nada cambió entre ellos."
+    "Los momios de hoy lo subieron de 48% a 53%, y tiene sentido: a Celtic le faltan Johnston, Osmand, Baur y Tounekti, y ahora Nygren volvió a lastimarse. McGregor, Høgh y Donovan también están en duda.",
+    "Cubro el empate porque ya quedó arriba del triunfo de Celtic, 24% contra 23%, y los dos anteriores aquí, en marzo, terminaron iguales. El riesgo es Celtic de visita: ganó 8 de 10 fuera. Si no te alcanza para doble, L."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -570,7 +612,7 @@
     "Visitante: Celtic 8-0-2 fuera, 21 goles a favor y 10 en contra.",
     "Historial: sep 2026: Celtic 0 - Rangers 1; sep 2026: Rangers 3 - Celtic 0; may 2026: Celtic 3 - Rangers 1; mar 2026: Rangers 0 - Celtic 0.",
     "Bajas de Rangers: Chermiti, Daniel Neil y Yokota.",
-    "Bajas de Celtic: Johnston, Osmand, Baur y Tounekti; McGregor, Nygren y Høgh en duda."
+    "Bajas de Celtic: Johnston, Osmand, Baur y Tounekti; Nygren, McGregor, Høgh y Donovan en duda."
    ],
    "datos": "alta",
    "cambios": [
@@ -587,6 +629,20 @@
       "E": 24.0,
       "V": 28.1
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Nygren volvió a lastimarse y Rangers sube a 53% con los momios de hoy. El pick pasó de LV a LE.",
+     "antes": {
+      "L": 47.9,
+      "E": 24.0,
+      "V": 28.1
+     },
+     "ahora": {
+      "L": 53.0,
+      "E": 24.1,
+      "V": 22.9
+     }
     }
    ],
    "espn": {
@@ -596,9 +652,9 @@
     "hora": "2027-01-03T12:00Z"
    },
    "mom": {
-    "L": 47.9,
-    "E": 24.0,
-    "V": 28.1
+    "L": 53.0,
+    "E": 24.1,
+    "V": 22.9
    }
   },
   {
@@ -612,7 +668,7 @@
     "V": 34.2
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.50 / 3.20 / 2.70), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.55 / 3.25 / 2.75), sin ajuste mío",
    "razon": "Está casi igual para los dos: Moreirense juega en casa y Académico tiene mejor temporada.",
    "analisis": [
     "L va adelante por un pelo y por la localía: así lo ven los momios. Moreirense cortó 3 derrotas seguidas con dos empates, 2-2 y 1-1.",
@@ -664,17 +720,17 @@
    "liga": "Portugal",
    "fecha": "4 ene",
    "p": {
-    "L": 44.8,
-    "E": 28.2,
-    "V": 27.0
+    "L": 44.9,
+    "E": 26.3,
+    "V": 28.8
    },
-   "pick": "LE",
-   "fuente": "Una sola página de pronósticos, sin casa identificada (momios 2.05 / 3.25 / 3.40) del 29 de diciembre o antes, sin ajuste mío",
-   "razon": "Los dos últimos de la tabla y con poco gol: Estoril en casa, con el empate muy cerca.",
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.05 / 3.50 / 3.20), sin ajuste mío",
+   "razon": "Los dos últimos de la tabla: Estoril es favorito solo por jugar en casa, y los momios ponen a Marítimo arriba del empate.",
    "analisis": [
-    "L va primero porque Estoril mejoró en casa: ahí ganó 2-0 a Santa Clara y empató 0-0 con Vitória. Todos sus puntos los sacó en su cancha. Marítimo llega peor: perdió 2-0 con Braga, suma 6 partidos sin ganar y solo ganó 1 de 7 salidas.",
-    "El empate queda segundo, con 28%, casi igual que Marítimo. Son los dos últimos de la tabla y los dos anotan poco: Estoril lleva 9 goles en 14 partidos, y en casa empató 3 de 7. En un partido así nadie quiere perder.",
-    "El historial es de hace más de 3 años y no cuenta. El riesgo es que Estoril es último y solo ganó una vez en toda la liga, así que tampoco es un favorito confiable. Marítimo jugó parejo el primer tiempo con Braga. Los momios vienen de una sola página, así que tómalos con cuidado."
+    "L va primero, con 45%, porque Estoril mejoró en casa: ahí ganó 2-0 a Santa Clara y empató 0-0 con Vitória. Todos sus puntos los sacó en su cancha. Marítimo llega peor: perdió 2-0 con Braga, suma 6 partidos sin ganar y solo ganó 1 de 7 salidas.",
+    "Cubro a Marítimo porque ya hay momios de DraftKings y lo ponen en 29%, arriba del empate. Estoril es último y solo ganó una vez en toda la liga, así que no es un favorito confiable.",
+    "El riesgo es el empate, con 26%: Estoril lleva 9 goles en 14 partidos y en casa empató 3 de 7. La diferencia entre E y V es corta. El historial es de hace más de 3 años y no cuenta."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -715,6 +771,20 @@
       "E": 28.2,
       "V": 27.0
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Ya hay momios de DraftKings y ponen a Marítimo arriba del empate. El pick pasó de LE a LV.",
+     "antes": {
+      "L": 44.8,
+      "E": 28.2,
+      "V": 27.0
+     },
+     "ahora": {
+      "L": 44.9,
+      "E": 26.3,
+      "V": 28.8
+     }
     }
    ],
    "espn": {
@@ -724,9 +794,9 @@
     "hora": "2027-01-04T20:15Z"
    },
    "mom": {
-    "L": 44.8,
-    "E": 28.2,
-    "V": 27.0
+    "L": 44.9,
+    "E": 26.3,
+    "V": 28.8
    }
   },
   {
@@ -735,16 +805,16 @@
    "liga": "España 2",
    "fecha": "3 ene",
    "p": {
-    "L": 36.9,
-    "E": 28.4,
-    "V": 34.8
+    "L": 36.6,
+    "E": 28.3,
+    "V": 35.2
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 2.50 / 3.25 / 2.65), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 2.55 / 3.30 / 2.65), sin ajuste mío",
    "razon": "Cádiz juega en casa, pero es penúltimo; Albacete llega mejor. Está casi igual para los dos.",
    "analisis": [
-    "L va primero por la localía y por poco: 37% contra 34%. Albacete ganó solo 1 de 10 salidas. Antonio Cordero lleva 7 goles y Cádiz anota seguido, aunque le meten muchos.",
-    "Cubro a Albacete porque los momios lo ponen cerca y Cádiz no es confiable: es penúltimo, ganó solo 2 de 10 en casa y perdió la mitad. En los últimos 5 duelos siempre ganó uno. En contra, Albacete puede llegar sin San Bartolomé, Valverde e Higinio.",
+    "L va primero por la localía y por poco: 37% contra 35%. Albacete ganó solo 1 de 10 salidas. Antonio Cordero lleva 7 goles y Cádiz anota seguido, aunque le meten muchos.",
+    "Cubro a Albacete porque los momios lo ponen cerca y Cádiz no es confiable: es penúltimo, ganó solo 2 de 10 en casa y perdió la mitad. En los últimos 5 duelos siempre ganó uno. En contra, Albacete no tendrá a Higinio, y es difícil que lleguen San Bartolomé y Valverde.",
     "El riesgo es el empate: Albacete lleva 3 seguidos y 4 partidos sin perder. Le alcanza para no perder. Si te alcanza, es buen candidato a triple."
    ],
    "notas": [
@@ -755,7 +825,7 @@
     "Visitante: Albacete 1-3-6 fuera, 9 goles a favor y 19 en contra.",
     "Historial: ene 2026: Albacete 1 - Cádiz 0; ago 2025: Cádiz 2 - Albacete 1; mar 2025: Albacete 3 - Cádiz 0; dic 2024: Cádiz 1 - Albacete 0.",
     "Bajas de Cádiz: Falta confirmar: lo último publicado es de septiembre.",
-    "Bajas de Albacete: Obeng, hasta marzo; San Bartolomé y Valverde, muy difícil que lleguen; Higinio, en duda."
+    "Bajas de Albacete: Obeng, hasta marzo; Higinio, con lesión seria; San Bartolomé y Valverde, muy difícil que lleguen."
    ],
    "datos": "media",
    "cambios": [
@@ -781,9 +851,9 @@
     "hora": "2027-01-03T15:15Z"
    },
    "mom": {
-    "L": 36.9,
-    "E": 28.4,
-    "V": 34.8
+    "L": 36.6,
+    "E": 28.3,
+    "V": 35.2
    }
   },
   {
@@ -792,12 +862,12 @@
    "liga": "España 2",
    "fecha": "3 ene",
    "p": {
-    "L": 25.5,
-    "E": 26.9,
-    "V": 47.6
+    "L": 25.3,
+    "E": 26.7,
+    "V": 48.0
    },
    "pick": "EV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 3.65 / 3.45 / 1.95), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 3.70 / 3.50 / 1.95), sin ajuste mío",
    "razon": "Castellón es líder y muy superior en la tabla, pero los momios le dan 48%: no es un fijo.",
    "analisis": [
     "V va primero con claridad. Castellón es líder con 46 puntos, 20 más que Oviedo, y fuera ganó 7 de 10 y perdió solo 1. En toda la liga ha recibido 6 goles.",
@@ -852,9 +922,9 @@
     "hora": "2027-01-03T17:30Z"
    },
    "mom": {
-    "L": 25.5,
-    "E": 26.9,
-    "V": 47.6
+    "L": 25.3,
+    "E": 26.7,
+    "V": 48.0
    }
   }
  ],
@@ -870,12 +940,12 @@
     "V": 56.4
    },
    "pick": "V",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 4.80 / 4.00 / 1.69), sin ajuste mío",
-   "razon": "Atlético ganó 8 de 10 fuera y no ha empatado de visita, aunque llega con muchas bajas.",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 4.80 / 4.00 / 1.69), sin ajuste mío",
+   "razon": "Atlético ganó 8 de 10 fuera y recupera a Julián Alvarez, aunque todavía le faltan varios.",
    "analisis": [
     "V va primero, con 56% en los momios, porque Atlético es muy fuerte de visita: 8 triunfos, ningún empate y 2 derrotas. Viene de ganar 2-0 en Celta y Grimaldo suma 8 goles.",
     "Rayo es de extremos. En casa ganó 5 de 9, pero recibió 16 goles, y el Athletic le metió 5 ahí hace poco. También le falta su portero, Batalla.",
-    "El riesgo son las bajas: Julián Alvarez, Baena, Lookman, Sorloth y Hjulmand aparecen lesionados. Son muchos hombres de ataque, y Rayo ganó 3-0 el último aquí, en febrero. Si se confirman todas, podría pasar a doble."
+    "Julián Alvarez ya se recuperó y apunta a titular, buena noticia porque siguen fuera Sorloth, Hjulmand, Lookman y Baena. El riesgo es Rayo en su cancha: ganó 3-0 el último aquí, en febrero."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -885,10 +955,25 @@
     "Visitante: Atlético de Madrid 8-0-2 fuera, 20 goles a favor y 9 en contra.",
     "Historial: feb 2026: Rayo Vallecano 3 - Atlético Madrid 0; sep 2025: Atlético Madrid 3 - Rayo Vallecano 2; abr 2025: Atlético Madrid 3 - Rayo Vallecano 0; sep 2024: Rayo Vallecano 1 - Atlético Madrid 1.",
     "Bajas de Rayo Vallecano: Batalla, Lejeune y Luiz Felipe. Falta confirmar: si P. Díaz está sancionado.",
-    "Bajas de Atlético de Madrid: Julián Alvarez, Baena, Hjulmand, Lookman y Sorloth."
+    "Bajas de Atlético de Madrid: Sorloth, Hjulmand, Lookman y Baena; Hancko en duda. Julián Alvarez, recuperado."
    ],
    "datos": "alta",
-   "cambios": [],
+   "cambios": [
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Julián Alvarez se recuperó y apunta a titular con Atlético. El pick sigue en V.",
+     "antes": {
+      "L": 19.8,
+      "E": 23.8,
+      "V": 56.4
+     },
+     "ahora": {
+      "L": 19.8,
+      "E": 23.8,
+      "V": 56.4
+     }
+    }
+   ],
    "espn": {
     "liga": "esp.1",
     "id": "401882750",
@@ -907,16 +992,16 @@
    "liga": "España",
    "fecha": "3 ene",
    "p": {
-    "L": 22.5,
-    "E": 22.5,
-    "V": 55.1
+    "L": 22.2,
+    "E": 22.2,
+    "V": 55.6
    },
    "pick": "V",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 4.20 / 4.20 / 1.71), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 4.30 / 4.30 / 1.71), sin ajuste mío",
    "razon": "Athletic es mejor equipo y los momios subieron a su favor, aunque viaja con muchas bajas.",
    "analisis": [
-    "V va primero porque Athletic lleva 5 sin perder, con triunfos como el 5-0 en Rayo, y solo perdió 2 de 8 salidas. Los momios le dan 55%, un punto más que antes, aun con sus bajas ya conocidas.",
-    "Esas bajas son muchas: Iñaki Williams está suspendido y faltan Guruzeta, Prados, Galarreta y Gerenabarrena. Pero Racing tampoco llega completo: Mantilla se perdió la temporada y otros cuatro venían recuperándose. Además perdió 4-0 en Sevilla y lleva 3 sin ganar.",
+    "V va primero porque Athletic lleva 5 sin perder, con triunfos como el 5-0 en Rayo, y solo perdió 2 de 8 salidas. Los momios le dan 56%, aun con sus bajas ya conocidas.",
+    "Esas bajas son muchas: Iñaki Williams está suspendido y faltan Guruzeta, Prados, Galarreta y Gerenabarrena. Pero Racing tampoco llega completo: Mantilla se perdió la temporada y otros cuatro siguen aparte, e Íñigo Vicente está suspendido. Además perdió 4-0 en Sevilla y lleva 3 sin ganar.",
     "El riesgo es Racing en su cancha, donde ganó 4 de 8, con Zabiri y sus 13 goles. El empate está igual de cerca. Si te sobra un doble, cualquiera de los dos vale lo mismo."
    ],
    "notas": [
@@ -926,7 +1011,7 @@
     "Localía: Racing 4-2-2 en casa, 15 goles a favor y 15 en contra.",
     "Visitante: Athletic 3-3-2 fuera, 14 goles a favor y 10 en contra.",
     "Historial: dic 2016: Athletic Club 3 - Racing Santander 0; dic 2016: Racing Santander 1 - Athletic Club 2; abr 2012: Racing Santander 0 - Athletic Club 1; dic 2011: Athletic Club 1 - Racing Santander 1.",
-    "Bajas de Racing: Mantilla, toda la temporada; Gueye, Andrés Martín, Pablo García y Pablo Ramón se recuperan.",
+    "Bajas de Racing: Mantilla, toda la temporada; Íñigo Vicente, suspendido; Gueye, Andrés Martín, Pablo García y Pablo Ramón entrenan aparte.",
     "Bajas de Athletic: Iñaki Williams, suspendido; Guruzeta, Prados, Egiluz, Galarreta y Gerenabarrena, lesionados; Laporte y Yeray en duda."
    ],
    "datos": "alta",
@@ -944,6 +1029,20 @@
       "E": 22.5,
       "V": 55.1
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Racing también pierde a Íñigo Vicente por suspensión. El pick sigue en V.",
+     "antes": {
+      "L": 22.5,
+      "E": 22.5,
+      "V": 55.1
+     },
+     "ahora": {
+      "L": 22.2,
+      "E": 22.2,
+      "V": 55.6
+     }
     }
    ],
    "espn": {
@@ -953,9 +1052,9 @@
     "hora": "2027-01-03T17:30Z"
    },
    "mom": {
-    "L": 22.5,
-    "E": 22.5,
-    "V": 55.1
+    "L": 22.2,
+    "E": 22.2,
+    "V": 55.6
    }
   },
   {
@@ -969,12 +1068,12 @@
     "V": 23.6
    },
    "pick": "LE",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 1.91 / 3.50 / 4.00), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 1.91 / 3.50 / 4.00), sin ajuste mío",
    "razon": "Celta es favorito por la localía, pero no gana hace 6 y empata mucho: LE.",
    "analisis": [
     "L va primero por jugar en casa y por los momios, que le dan 49%. No es un favorito confiable: lleva 6 partidos sin ganar y en su cancha solo ganó 2 de 9.",
     "Cubro el empate, con 27%, porque Celta empató 8 de sus 17 partidos y Deportivo 7. Los dos últimos derbis en esta cancha fueron 1-1. Son de 2016 y 2018, así que solo confirman que suele ser un partido cerrado.",
-    "Celta puede llegar sin Aspas y con Borja Iglesias en duda, justo sus hombres de gol. El riesgo es Deportivo: tiene 5 puntos más y a Aubameyang con 7 goles. Si faltan los dos delanteros de Celta, hay que revisarlo."
+    "Aspas y Borja Iglesias, justo sus hombres de gol, tienen muy difícil llegar. El riesgo es Deportivo: tiene 5 puntos más y a Aubameyang con 7 goles. Los momios no se movieron con esas bajas, así que ya las tomaban en cuenta."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -983,8 +1082,8 @@
     "Localía: Celta 2-3-4 en casa, 10 goles a favor y 10 en contra.",
     "Visitante: Deportivo 2-3-3 fuera, 10 goles a favor y 12 en contra.",
     "Historial: may 2018: Celta Vigo 1 - Deportivo 1; dic 2017: Deportivo 1 - Celta Vigo 3; mar 2017: Deportivo 0 - Celta Vigo 1; oct 2016: Celta Vigo 4 - Deportivo 1.",
-    "Bajas de Celta: Aspas, casi descartado; Borja Iglesias, Cáceres y Starfelt en duda; Álvaro Núñez se recupera de una operación.",
-    "Bajas de Deportivo: Noé Carrillo en duda; Bright Ede podría volver."
+    "Bajas de Celta: Starfelt, descartado; Aspas, Borja Iglesias y Cáceres, muy en duda; Álvaro Núñez se recupera de una operación.",
+    "Bajas de Deportivo: Eddahchouri, lesión muscular; Noé Carrillo en duda."
    ],
    "datos": "alta",
    "cambios": [
@@ -1021,17 +1120,17 @@
    "liga": "Premier League",
    "fecha": "2 ene",
    "p": {
-    "L": 54.0,
+    "L": 52.9,
     "E": 22.7,
-    "V": 23.3
+    "V": 24.4
    },
    "pick": "L",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 1.77 / 4.20 / 4.10), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 1.80 / 4.20 / 3.90), sin ajuste mío",
    "razon": "Brighton casi no recibe goles en casa y Manchester United no ha ganado fuera.",
    "analisis": [
-    "L va primero, con 54% en los momios. Brighton es 3.º y en casa ganó 6 de 8, con 21 goles a favor y solo 3 en contra. Lleva 6 sin perder y metió 8 goles en dos partidos antes de empatar 1-1 en Tottenham.",
+    "L va primero, con 53% en los momios. Brighton es 3.º y en casa ganó 6 de 8, con 21 goles a favor y solo 3 en contra. Lleva 6 sin perder y metió 8 goles en dos partidos antes de empatar 1-1 en Tottenham.",
     "Manchester United no ha ganado de visita: 3 empates y 6 derrotas, con 19 goles en contra. Brighton ya le ganó 3-2 en septiembre, en su propia cancha.",
-    "United ganó 3-0 aquí en mayo, pero llega en otra situación, apenas saliendo de la zona de descenso. Eso sí, viene de dos triunfos seguidos sin recibir gol, y por eso los momios bajaron a Brighton de 57% a 54%. El riesgo es el cansancio: Brighton jugó el martes con Tottenham. Sigue siendo favorito, pero ya no es un fijo cómodo: si te sobra un doble, aquí tiene sentido."
+    "United ganó 3-0 aquí en mayo, pero llega en otra situación, apenas saliendo de la zona de descenso. Eso sí, viene de dos triunfos seguidos sin recibir gol, y por eso los momios bajaron a Brighton de 57% a 53%. El riesgo es el cansancio: Brighton jugó el martes con Tottenham. Sigue siendo favorito, pero ya no es un fijo cómodo: si te sobra un doble, aquí tiene sentido."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -1081,9 +1180,9 @@
     "hora": "2027-01-02T12:30Z"
    },
    "mom": {
-    "L": 54.0,
+    "L": 52.9,
     "E": 22.7,
-    "V": 23.3
+    "V": 24.4
    }
   },
   {
@@ -1092,17 +1191,17 @@
    "liga": "Premier League",
    "fecha": "3 ene",
    "p": {
-    "L": 53.4,
-    "E": 23.0,
-    "V": 23.6
+    "L": 54.0,
+    "E": 23.3,
+    "V": 22.7
    },
-   "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre en la tarde (momios 1.77 / 4.10 / 4.00), sin ajuste mío",
-   "razon": "Chelsea llega goleando y es favorito, pero Newcastle ganó 5 de 8 fuera.",
+   "pick": "LE",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 1.77 / 4.10 / 4.20), sin ajuste mío",
+   "razon": "Chelsea llega goleando y es favorito claro; el empate y Newcastle quedan casi iguales detrás.",
    "analisis": [
-    "L va primero porque Chelsea ganó 5 de 9 en casa y viene de ganar 3-1 en Coventry y 4-0 en Ipswich. Tiene más plantel y los momios le dan 53%.",
-    "Cubro a Newcastle porque es de los mejores visitantes: 5 triunfos y 2 derrotas en 8, con un 4-1 en Brentford y un 3-0 en Ipswich hace poco. João Pedro, con 8 goles, no fue titular en Ipswich por cuidar la rodilla, pero no es nada serio.",
-    "Newcastle ganó 1-0 aquí en marzo, pero Chelsea ya cambió de técnico y dirige Xabi Alonso. El riesgo es el empate, que en los momios vale lo mismo que Newcastle, cerca de 23%. Newcastle viene de empatar 2-2 con Nottingham Forest."
+    "L va primero porque Chelsea ganó 5 de 9 en casa y viene de ganar 3-1 en Coventry y 4-0 en Ipswich. Tiene más plantel y los momios le dan 54%.",
+    "Cubro el empate porque quedó un pelo arriba de Newcastle, 23.3% contra 22.7%. En la práctica valen lo mismo. Newcastle viene de empatar 2-2 con Nottingham Forest y su duelo pasado con Chelsea en diciembre de 2025 también fue 2-2. João Pedro, con 8 goles, no fue titular en Ipswich por cuidar la rodilla, pero no es nada serio.",
+    "Newcastle ganó 1-0 aquí en marzo, pero Chelsea ya cambió de técnico y dirige Xabi Alonso. El riesgo es Newcastle de visita: 5 triunfos y 2 derrotas en 8. Si no te alcanza para doble, L."
    ],
    "notas": [
     "Tipo: partido de liga, no amistoso.",
@@ -1143,6 +1242,20 @@
       "E": 23.0,
       "V": 23.6
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Chelsea sube a 54% y el empate queda apenas arriba de Newcastle. Es una diferencia mínima. El pick pasó de LV a LE.",
+     "antes": {
+      "L": 53.4,
+      "E": 23.0,
+      "V": 23.6
+     },
+     "ahora": {
+      "L": 54.0,
+      "E": 23.3,
+      "V": 22.7
+     }
     }
    ],
    "espn": {
@@ -1152,9 +1265,9 @@
     "hora": "2027-01-03T14:00Z"
    },
    "mom": {
-    "L": 53.4,
-    "E": 23.0,
-    "V": 23.6
+    "L": 54.0,
+    "E": 23.3,
+    "V": 22.7
    }
   },
   {
@@ -1163,12 +1276,12 @@
    "liga": "Premier League",
    "fecha": "3 ene",
    "p": {
-    "L": 56.3,
-    "E": 22.3,
-    "V": 21.3
+    "L": 56.5,
+    "E": 22.2,
+    "V": 21.2
    },
    "pick": "L",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 1.67 / 4.20 / 4.40), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 1.69 / 4.30 / 4.50), sin ajuste mío",
    "razon": "Manchester City lleva 6 sin perder y es fuerte en casa; Tottenham anota poco fuera.",
    "analisis": [
     "L va primero porque City es 2.º, lleva 6 sin perder y en casa ganó 6 de 9. Haaland suma 16 goles, aunque City viene de un 0-0 en Everton. Tottenham fuera solo ha metido 6 goles en 8 partidos.",
@@ -1183,7 +1296,7 @@
     "Visitante: Tottenham 2-2-4 fuera, 6 goles a favor y 9 en contra.",
     "Historial: feb 2026: Tottenham Hotspur 2 - Manchester City 2; ago 2025: Manchester City 0 - Tottenham Hotspur 2; feb 2025: Tottenham Hotspur 0 - Manchester City 1; nov 2024: Manchester City 0 - Tottenham Hotspur 4.",
     "Bajas de Manchester City: Kovacic.",
-    "Bajas de Tottenham: Xavi Simons, Odobert, Mudryk, Savio, Tosin y Dubravka. Tonali y Kudus se perdieron el partido del martes por enfermedad y lesión. Maddison, con minutos medidos."
+    "Bajas de Tottenham: Xavi Simons, Odobert, Mudryk, Savio, Tosin y Dubravka; Marmoush no puede jugar contra City. Tonali y Kudus deben volver."
    ],
    "datos": "alta",
    "cambios": [
@@ -1200,6 +1313,20 @@
       "E": 21.5,
       "V": 21.0
      }
+    },
+    {
+     "fecha": "2026-12-31T18:47:05Z",
+     "texto": "Marmoush no puede jugar contra City, pero Tottenham recupera a Tonali y Kudus. El pick sigue en L.",
+     "antes": {
+      "L": 56.3,
+      "E": 22.3,
+      "V": 21.3
+     },
+     "ahora": {
+      "L": 56.5,
+      "E": 22.2,
+      "V": 21.2
+     }
     }
    ],
    "espn": {
@@ -1209,9 +1336,9 @@
     "hora": "2027-01-03T16:30Z"
    },
    "mom": {
-    "L": 56.3,
-    "E": 22.3,
-    "V": 21.3
+    "L": 56.5,
+    "E": 22.2,
+    "V": 21.2
    }
   },
   {
@@ -1220,15 +1347,15 @@
    "liga": "Italia",
    "fecha": "3 ene",
    "p": {
-    "L": 28.5,
-    "E": 26.0,
-    "V": 45.5
+    "L": 28.6,
+    "E": 26.2,
+    "V": 45.3
    },
    "pick": "LV",
-   "fuente": "DraftKings vía ESPN, 30 de diciembre (momios 3.20 / 3.50 / 2.00), sin ajuste mío",
+   "fuente": "DraftKings vía ESPN, 31 de diciembre (momios 3.25 / 3.55 / 2.05), sin ajuste mío",
    "razon": "Atalanta es favorita ante un Udinese muy flojo en casa, pero no aplasta de visita.",
    "analisis": [
-    "V va primero porque Udinese es de los peores locales: 1 triunfo y 6 derrotas en 8, con 17 goles en contra. Atalanta lleva 6 sin perder y Krstovic suma 11 goles. Los momios le dan 46%.",
+    "V va primero porque Udinese es de los peores locales: 1 triunfo y 6 derrotas en 8, con 17 goles en contra. Atalanta lleva 6 sin perder y Krstovic suma 11 goles. Los momios le dan 45%.",
     "Cubro a Udinese porque los momios lo ponen arriba del empate, 29% contra 26%. Viene de ganar 2-0 en Genoa, podría recuperar a Davis y ganó 1-0 el duelo de noviembre de 2025 aquí. Atalanta fuera solo ganó 2 de 7.",
     "El riesgo es el empate: Atalanta empató 3 de sus últimos 6 y antes empataron 0-0 en esta cancha. La diferencia entre L y E es corta."
    ],
@@ -1266,9 +1393,9 @@
     "hora": "2027-01-03T14:00Z"
    },
    "mom": {
-    "L": 28.5,
-    "E": 26.0,
-    "V": 45.5
+    "L": 28.6,
+    "E": 26.2,
+    "V": 45.3
    }
   }
  ]
