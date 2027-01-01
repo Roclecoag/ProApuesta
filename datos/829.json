@@ -1,0 +1,378 @@
+{
+ "numero": 829,
+ "tipo": "MS",
+ "cierre": "2027-01-05T13:00:00-06:00",
+ "actualizado": "2027-01-01T23:43:41Z",
+ "resumen": "Primera versión: varios equipos juegan antes, el fin de semana, así que esto puede cambiar. Siete son de liga y dos de copa, y los de copa aún no tienen momios. El orden viene de una sola página: compáralo con tu boleto.",
+ "progol": [
+  {
+   "local": "Everton",
+   "visitante": "Aston Villa",
+   "liga": "Premier League",
+   "fecha": "5 ene",
+   "p": {
+    "L": 31.1,
+    "E": 26.7,
+    "V": 42.2
+   },
+   "mom": {
+    "L": 31.1,
+    "E": 26.7,
+    "V": 42.2
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN, 1 de enero (momios 3.05 / 3.55 / 2.25), sin ajuste mío",
+   "razon": "Villa llega mejor y es fuerte de visita, pero sin Mings y tras recibir 5 goles: V con cobertura de Everton.",
+   "analisis": [
+    "V va adelante, con 42% en los momios, porque Villa ganó 4 de sus 8 salidas y solo perdió una. Everton, en cambio, no gana desde hace 6 partidos y viene de perder 3-1 en Leeds con una primera mitad muy mala.",
+    "Cubro a Everton porque la defensa de Villa llega tocada: Mings está suspendido, Lindelöf es duda y Liverpool le acaba de meter 5. Además, Everton descansa un día más, porque Villa todavía juega el sábado en Bournemouth.",
+    "El historial sí pesa: Villa le ganó 2-1 hace apenas un mes. El riesgo es el empate, porque Everton empató 4 de sus 9 partidos en casa y le sacó el 0-0 al City."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Everton es 14.º con 19 pts, cerca del fondo; Villa es 8.º con 28 y busca Europa.",
+    "Forma: Everton 0-2-4 en los últimos 6; Villa 4-1-1.",
+    "Localía: Everton 3-4-2 en casa, 11 goles a favor y 10 en contra.",
+    "Visitante: Aston Villa 4-3-1 fuera, 18 goles a favor y 12 en contra.",
+    "Historial: Villa ganó 2-1 el 2 de diciembre. En los últimos 5 van 3 triunfos de Villa, 1 de Everton y 1 empate.",
+    "Bajas de Everton: Nørgaard, operado del tendón de Aquiles.",
+    "Bajas de Aston Villa: Mings, suspendido 3 partidos (Villa apeló); Onana y Goretzka, lesionados; Lindelöf en duda."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879174",
+    "dia": "20270105",
+    "hora": "2027-01-05T19:30Z"
+   }
+  },
+  {
+   "local": "Nottingham Forest",
+   "visitante": "Hull",
+   "liga": "Premier League",
+   "fecha": "5 ene",
+   "p": {
+    "L": 60.4,
+    "E": 23.1,
+    "V": 16.5
+   },
+   "mom": {
+    "L": 60.4,
+    "E": 23.1,
+    "V": 16.5
+   },
+   "pick": "L",
+   "fuente": "DraftKings vía ESPN, 1 de enero (momios 1.57 / 4.10 / 5.75), sin ajuste mío",
+   "razon": "Forest es el favorito más claro de la quiniela y Hull llega con muchas bajas.",
+   "analisis": [
+    "L es el pick más firme de los nueve: los momios le dan 60%. Hull viene de perder 5-0 en su propia cancha con Leeds, le falta su goleador, McBurnie, y su lista de lesionados es larga.",
+    "No pago doble porque el empate tiene 23% y Hull 17%: cubrirlos cuesta lo mismo que en un partido parejo y protege menos.",
+    "El riesgo existe: Forest solo ganó 3 de 8 en casa y metió 8 goles ahí, y empató 4 de sus últimos 6. El 1-1 de hace un mes también avisa que Hull sabe cerrarse. Si algo falla aquí, lo más probable es un empate."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Forest es 13.º con 19 pts y necesita alejarse del fondo; Hull es 11.º con 25.",
+    "Forma: Forest 1-4-1 en los últimos 6; Hull 2-2-2.",
+    "Localía: Nottingham Forest 3-2-3 en casa, 8 goles a favor y 7 en contra.",
+    "Visitante: Hull 3-1-4 fuera, 10 goles a favor y 10 en contra.",
+    "Historial: Empataron 1-1 el 2 de diciembre en Hull. En los últimos 5: 2 triunfos de Forest, 1 de Hull y 2 empates.",
+    "Bajas de Nottingham Forest: Ndoye, hasta mediados de enero; Savona podría volver esa semana; Milenković y Muñoz, en duda.",
+    "Bajas de Hull: McBurnie, Coyle, Targett, Stroud, Matazo, Iroegbunam y Morita; Mendy y Giles en duda."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879169",
+    "dia": "20270105",
+    "hora": "2027-01-05T19:30Z"
+   }
+  },
+  {
+   "local": "Ipswich",
+   "visitante": "Coventry",
+   "liga": "Premier League",
+   "fecha": "6 ene",
+   "p": {
+    "L": 44.7,
+    "E": 26.4,
+    "V": 28.9
+   },
+   "mom": {
+    "L": 44.7,
+    "E": 26.4,
+    "V": 28.9
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN, 1 de enero (momios 2.10 / 3.55 / 3.25), sin ajuste mío",
+   "razon": "Los momios dan a Ipswich por su cancha, pero lleva 4 partidos sin anotar: hay que cubrir a Coventry.",
+   "analisis": [
+    "L aparece primero con 45%, sobre todo por jugar en casa y porque Coventry solo ganó 1 de 8 salidas, con 5 goles en total.",
+    "Pero no me fío de Ipswich solo. Es último, tiene técnico interino, perdió a Lukic y lleva 4 partidos seguidos sin meter gol. Por eso cubro a Coventry, que le ganó 2-0 hace un mes.",
+    "Los 4 triunfos anteriores de Ipswich pesan poco: fueron en Championship y copa, con otros planteles. El riesgo es un partido trabado que acabe empatado, con 26%."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Ipswich es último con 13 pts y Coventry es 17.º con 16: juegan por no descender.",
+    "Forma: Ipswich 0-1-5 en los últimos 6; Coventry 1-1-4.",
+    "Localía: Ipswich 2-3-4 en casa, 8 goles a favor y 16 en contra.",
+    "Visitante: Coventry 1-1-6 fuera, 5 goles a favor y 17 en contra.",
+    "Historial: Coventry ganó 2-0 el 1 de diciembre. Antes, Ipswich ganó 4 seguidos, entre Championship y copa.",
+    "Bajas de Ipswich: Lukic, Palacios y Furlong, lesionados. Aluko dirige de interino tras la salida de O'Neil.",
+    "Bajas de Coventry: Haji Wright, hasta mediados de enero; Rudoni, tocado del hombro, en duda. Yirenkyi ya cumplió su suspensión."
+   ],
+   "datos": "media",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879172",
+    "dia": "20270106",
+    "hora": "2027-01-06T19:30Z"
+   }
+  },
+  {
+   "local": "Leeds",
+   "visitante": "Manchester City",
+   "liga": "Premier League",
+   "fecha": "6 ene",
+   "p": {
+    "L": 29.3,
+    "E": 26.0,
+    "V": 44.7
+   },
+   "mom": {
+    "L": 29.3,
+    "E": 26.0,
+    "V": 44.7
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN, 1 de enero (momios 3.20 / 3.60 / 2.10), sin ajuste mío",
+   "razon": "El City es favorito, pero Leeds no pierde en casa: V con cobertura de Leeds.",
+   "analisis": [
+    "V va adelante con 45%: el City tiene a Haaland, con 16 goles, no pierde en sus últimos 6 y le ganó a Leeds los últimos 5 partidos.",
+    "Aun así no lo dejo solo. Leeds no ha perdido en casa: 6 triunfos y 3 empates, con 18 goles a favor y solo 5 en contra. Además llega de meter 8 goles en dos partidos, contra Hull y Everton.",
+    "El historial pesa a medias, porque casi todo es con planteles de otras temporadas, aunque el 2-0 de hace un mes sí cuenta. El empate, con 26%, está casi a la par de Leeds: si te alcanza para un triple, este es buen lugar."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Leeds es 4.º con 33 pts y el City es 2.º con 35: los dos pelean arriba.",
+    "Forma: Leeds 4-1-1 en los últimos 6; City 3-3-0.",
+    "Localía: Leeds 6-3-0 en casa, 18 goles a favor y 5 en contra.",
+    "Visitante: Manchester City 4-3-2 fuera, 15 goles a favor y 10 en contra.",
+    "Historial: El City ganó 2-0 el 2 de diciembre y también los 5 últimos entre ellos.",
+    "Bajas de Leeds: Aaronson y Joseph; Stach, con minutos medidos. Gudmundsson ya volvió.",
+    "Bajas de Manchester City: Kovacic, en duda."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879171",
+    "dia": "20270106",
+    "hora": "2027-01-06T20:15Z"
+   }
+  },
+  {
+   "local": "Manchester United",
+   "visitante": "Newcastle",
+   "liga": "Premier League",
+   "fecha": "7 ene",
+   "p": {
+    "L": 47.1,
+    "E": 25.1,
+    "V": 27.7
+   },
+   "mom": {
+    "L": 47.1,
+    "E": 25.1,
+    "V": 27.7
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN, 1 de enero (momios 2.00 / 3.75 / 3.40), sin ajuste mío",
+   "razon": "United rinde en casa, pero Newcastle es mejor de visita y le gana seguido: L con cobertura de V.",
+   "analisis": [
+    "L va primero con 47%. Lo de United es la cancha: ganó sus últimos 3 en casa, contra Coventry, Forest y Sunderland, mientras que fuera no ha ganado ninguno.",
+    "Newcastle es la cobertura natural: ganó 5 de 8 de visita, tiene a Harvey Barnes con 10 goles y le ganó a United 4 de los últimos 5, el más reciente 2-1 hace un mes.",
+    "A Newcastle le falta Burn, suspendido, y eso ayuda a United por arriba. El riesgo es el empate, con 25%. Los dos juegan antes, este fin de semana, así que las bajas pueden cambiar."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: United es 15.º con 17 pts, muy abajo; Newcastle es 9.º con 26 y mira a Europa.",
+    "Forma: United 3-0-3 en los últimos 6; Newcastle 3-1-2.",
+    "Localía: Manchester United 4-2-3 en casa, 17 goles a favor y 16 en contra.",
+    "Visitante: Newcastle 5-1-2 fuera, 15 goles a favor y 10 en contra.",
+    "Historial: Newcastle ganó 2-1 el 2 de diciembre y 4 de los últimos 5.",
+    "Bajas de Manchester United: Ugarte, Baleba y Šeško; Yoro, De Ligt y Cunha en duda. Andrey Santos cumple su suspensión contra Brighton.",
+    "Bajas de Newcastle: Burn, suspendido 3 partidos; Livramento y Jaouen, lesionados."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879170",
+    "dia": "20270107",
+    "hora": "2027-01-07T20:00Z"
+   }
+  },
+  {
+   "local": "Frosinone",
+   "visitante": "Bologna",
+   "liga": "Serie A",
+   "fecha": "6 ene",
+   "p": {
+    "L": 40.6,
+    "E": 25.0,
+    "V": 34.4
+   },
+   "mom": {
+    "L": 40.6,
+    "E": 25.0,
+    "V": 34.4
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN, 1 de enero (momios 2.25 / 3.65 / 2.65), sin ajuste mío",
+   "razon": "Frosinone golea en casa y Bologna gana de visita: dos estilos que se anulan, LV.",
+   "analisis": [
+    "L va adelante con 41% porque Frosinone es otro en su cancha: 6 triunfos en 9 partidos y 25 goles. Pero también recibe muchos, 16, y viene de perder 6-2 con Lazio ahí mismo.",
+    "Cubro a Bologna porque le va mejor fuera que en casa: 5 triunfos en 9 salidas y solo 9 goles recibidos. Acaba de ganar 3-1 en Florencia.",
+    "El historial casi no cuenta: el último cruce fue en 2024 y los planteles cambiaron. El riesgo es el empate, aunque con 25% es lo menos probable. Los dos juegan antes, el fin de semana."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Frosinone es 7.º con 27 pts y Bologna 8.º con 25: pelean el mismo lugar.",
+    "Forma: Frosinone 2-1-3 en los últimos 6; Bologna 3-2-1.",
+    "Localía: Frosinone 6-1-2 en casa, 25 goles a favor y 16 en contra.",
+    "Visitante: Bologna 5-1-3 fuera, 14 goles a favor y 9 en contra.",
+    "Historial: En los últimos 5: 2 triunfos de Frosinone, 1 de Bologna y 2 empates. El último fue en 2024.",
+    "Bajas de Frosinone: Bîrligea y Oyono, con regreso previsto en enero. Falta confirmar: la lista después del fin de semana.",
+    "Bajas de Bologna: Ferguson, Holm y Enem; Dovbyk en duda."
+   ],
+   "datos": "media",
+   "cambios": [],
+   "espn": {
+    "liga": "ita.1",
+    "id": "401875087",
+    "dia": "20270106",
+    "hora": "2027-01-06T14:00Z"
+   }
+  },
+  {
+   "local": "Lazio",
+   "visitante": "Inter",
+   "liga": "Serie A",
+   "fecha": "6 ene",
+   "p": {
+    "L": 35.4,
+    "E": 26.3,
+    "V": 38.3
+   },
+   "mom": {
+    "L": 35.4,
+    "E": 26.3,
+    "V": 38.3
+   },
+   "pick": "LV",
+   "fuente": "DraftKings vía ESPN, 1 de enero (momios 2.60 / 3.50 / 2.40), sin ajuste mío",
+   "razon": "Líder invicto contra un ataque de 48 goles: cualquiera puede ganar, LV.",
+   "analisis": [
+    "Es el partido más parejo de la quiniela. Los momios ponen a Inter arriba por muy poco, 38% contra 35% de Lazio.",
+    "Los datos hablan bien de Lazio: no ha perdido en la liga, en casa lleva 6 triunfos y 2 empates, y le ganó a Inter 2-1 el 22 de diciembre. Inter responde con 48 goles en 16 partidos, pero ya recibió 25 y en sus últimas salidas empató dos veces 4-4. Le faltaría Dimarco.",
+    "Las derrotas viejas de Lazio pesan menos después de esa victoria. El riesgo es el empate, con 26%: a Lazio le sirve para seguir líder. Es el otro buen candidato a triple."
+   ],
+   "notas": [
+    "Tipo: partido de liga, no amistoso.",
+    "Necesidad: Lazio es líder con 42 pts e Inter es 2.º con 37: es la pelea por el título.",
+    "Forma: Lazio 4-2-0 en los últimos 6; Inter 3-3-0.",
+    "Localía: Lazio 6-2-0 en casa, 17 goles a favor y 8 en contra.",
+    "Visitante: Inter 4-3-1 fuera, 22 goles a favor y 15 en contra.",
+    "Historial: Lazio ganó 2-1 el 22 de diciembre, en un partido que no fue de liga. Antes, Inter ganó 3 y empataron 1.",
+    "Bajas de Lazio: Šutalo y Doekhi, en duda por lesión muscular; Cancellieri, con un golpe.",
+    "Bajas de Inter: Dimarco, casi descartado; Carlos Augusto podría volver."
+   ],
+   "datos": "alta",
+   "cambios": [],
+   "espn": {
+    "liga": "ita.1",
+    "id": "401874778",
+    "dia": "20270106",
+    "hora": "2027-01-06T19:45Z"
+   }
+  },
+  {
+   "local": "Tenerife",
+   "visitante": "Sevilla",
+   "liga": "Copa del Rey",
+   "fecha": "7 ene",
+   "p": {
+    "L": 24,
+    "E": 28,
+    "V": 48
+   },
+   "pick": "EV",
+   "fuente": "Estimación mía: aún no hay momios publicados para este partido",
+   "razon": "Sevilla es superior, pero Tenerife casi no pierde en casa y es copa: V con cobertura de empate.",
+   "analisis": [
+    "V va adelante por categoría: Sevilla es 5.º de Primera y Tenerife es 14.º de Segunda. Sevilla no pierde en sus últimos 6 de liga y en esta copa ya metió 12 goles en 3 rondas.",
+    "Cubro el empate porque Tenerife en casa es muy difícil: en la liga lleva 3 triunfos, 6 empates y 1 derrota, con solo 6 goles recibidos. Además, Sevilla ya empató 1-1 a los 90 minutos en la ronda pasada, en Cartagena.",
+    "El historial es de hace más de 15 años y no cuenta. El riesgo es que Sevilla rote y gane Tenerife. Todavía no hay momios publicados: los porcentajes son mi estimación y los cambio en cuanto salgan."
+   ],
+   "notas": [
+    "Tipo: copa, octavos de final a partido único; no es amistoso.",
+    "Necesidad: Octavos a partido único: el que pierde queda fuera. Progol solo cuenta los 90 minutos.",
+    "Forma: En liga, Tenerife 1-3-2 en los últimos 6; Sevilla 3-3-0.",
+    "Localía: Tenerife 3-6-1 en casa en la liga, 10 goles a favor y 6 en contra.",
+    "Visitante: Sevilla 3-3-2 fuera en la liga, 14 goles a favor y 14 en contra.",
+    "Historial: No se enfrentan desde 2010: Sevilla ganó 3 de los últimos 4 y hubo 1 empate.",
+    "Bajas de Tenerife: José León, lesionado, en duda para este partido.",
+    "Bajas de Sevilla: Alfon, Peque y Carmona, lesionados de larga duración; Agoumé y Sierra, por revisar."
+   ],
+   "datos": "media",
+   "cambios": [],
+   "espn": {
+    "liga": "esp.copa_del_rey",
+    "id": "401945486",
+    "dia": "20270107",
+    "hora": "2027-01-07T19:00Z"
+   }
+  },
+  {
+   "local": "Valencia",
+   "visitante": "Alavés",
+   "liga": "Copa del Rey",
+   "fecha": "7 ene",
+   "p": {
+    "L": 37,
+    "E": 30,
+    "V": 33
+   },
+   "pick": "LV",
+   "fuente": "Estimación mía: aún no hay momios publicados para este partido",
+   "razon": "Valencia es local, pero en la liga no ha ganado en casa: hay que cubrir a Alavés.",
+   "analisis": [
+    "L queda apenas arriba por jugar en Mestalla y porque Valencia ya le ganó a Alavés esta temporada, 1-0 en septiembre.",
+    "No lo dejo solo por un dato fuerte: en la liga, Valencia no ha ganado ni un partido en casa. Lleva 3 empates y 6 derrotas ahí, con 4 goles a favor y 17 en contra. Alavés llega mejor: no pierde en sus últimos 6 y ya ganó en la cancha del Real Madrid.",
+    "El riesgo es el empate a los 90 minutos, muy posible en copa a partido único: Alavés empató 4 de 8 salidas. Todavía no hay momios publicados: los porcentajes son mi estimación y los cambio en cuanto salgan."
+   ],
+   "notas": [
+    "Tipo: copa, octavos de final a partido único; no es amistoso.",
+    "Necesidad: Octavos a partido único: el que pierde queda fuera. Progol solo cuenta los 90 minutos.",
+    "Forma: En liga, Valencia 2-2-2 en los últimos 6; Alavés 3-3-0.",
+    "Localía: Valencia 0-3-6 en casa en la liga, 4 goles a favor y 17 en contra.",
+    "Visitante: Alavés 1-4-3 fuera en la liga, 9 goles a favor y 15 en contra.",
+    "Historial: Valencia ganó 1-0 en Vitoria el 15 de septiembre. En los últimos 5: 2 triunfos de Valencia, 1 de Alavés y 2 empates.",
+    "Bajas de Valencia: Aliou Dieng y Diego López.",
+    "Bajas de Alavés: Garcés, Mikel Rodríguez, Novoa y Pinillos; Boyé en duda."
+   ],
+   "datos": "media",
+   "cambios": [],
+   "espn": {
+    "liga": "esp.copa_del_rey",
+    "id": "401945505",
+    "dia": "20270107",
+    "hora": "2027-01-07T20:00Z"
+   }
+  }
+ ],
+ "revancha": []
+}
